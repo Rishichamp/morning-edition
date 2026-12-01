@@ -1,0 +1,272 @@
+{
+ "date": "2026-12-02",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Chips and hardware",
+  "headline": "Amazon EC2 Launches NVIDIA Vera Rubin Instances for Advanced AI",
+  "dek": "Amazon General Availability brings NVIDIA Vera Rubin infrastructure to EC2, boosting compute capacity for large model training and agentic AI workloads."
+ },
+ "brief": [
+  "Amazon released Ergo, a 1.1T open-weight model optimized for agentic and coding tasks on Trainium3 hardware.",
+  "Google DeepMind introduced CellGemma, a lightweight open model running on workstation GPUs to predict cell responses.",
+  "Hugging Face released DR Tulu 2 and the DR-Anything framework to simulate local search environments for training research agents."
+ ],
+ "stories": [
+  {
+   "id": "C3",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Chips and hardware",
+   "headline": "Amazon EC2 Launches NVIDIA Vera Rubin Instances for Advanced AI",
+   "dek": "Amazon General Availability brings NVIDIA Vera Rubin infrastructure to EC2, boosting compute capacity for large model training and agentic AI workloads.",
+   "detail": [
+    "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available on AWS. These new instances deliver up to 2.3x the GPU compute of previous-generation hardware, targeting multitrillion-parameter mixture-of-experts models and long-context reasoning.",
+    "The release also introduces support for NVIDIA Dynamo via Amazon SageMaker HyperPod Inference, offering disaggregated serving and optimized KV-cache management. Additionally, AWS integration includes NVIDIA's open Nemotron 3.5 Super VL model on SageMaker JumpStart and forthcoming support for NVIDIA Vera CPU-based infrastructure.",
+    "To address security and data processing, AWS and NVIDIA are integrating the Cedar open source policy language into OpenShell to govern autonomous AI agents. Furthermore, CUDA-X libraries bring GPU acceleration to data processing tasks via cuDF on Amazon EMR and cuVS on vector databases."
+   ],
+   "why": "Provides immediate visibility into high-end enterprise cloud infrastructure, compute pricing structures, and emerging tooling for large-scale training and inference.",
+   "source": "Nvidia",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "published": "2026-12-01T18:00:22+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C4",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "Open-source models",
+   "headline": "Amazon Releases Ergo: A 1.1 Trillion-Parameter Open-Weight Model",
+   "dek": "Amazon introduced Ergo, a 1.1 trillion-parameter open-weight model optimized for long-horizon tasks and homegrown Trainium3 chips.",
+   "detail": [
+    "Amazon announced Ergo, its first internally developed open-weight AI model featuring 1.1 trillion parameters and designed specifically for long-horizon agentic tasks. The model can be downloaded or served using popular open-source inference engines like vLLM and SGLang.",
+    "Ergo is tightly coupled with Amazon's Trainium3 chips on Amazon Bedrock, generating over 400 output tokens per second, with a turbo mode reaching up to 2,200 tokens per second. The model was developed to help enterprises protect their proprietary prompts and data from third-party exposure.",
+    "The model emerged from an internal initiative combining Amazon's AGI, chip, and quantum computing groups to align model shapes with hardware capabilities. AWS offers Ergo as a lower-cost, privacy-focused alternative to proprietary cloud reasoning models for coding and long-term tasks."
+   ],
+   "why": "Introduces a major new open-weight frontier model with deep hardware optimizations that you can test and deploy locally or via open inference engines.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "published": "2026-12-01T17:45:00+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C6",
+   "section": "world",
+   "company": "",
+   "category": "AI in science and healthcare",
+   "headline": "CellGemma Open Foundation Model Predicts Cellular Responses",
+   "dek": "Google DeepMind released CellGemma, an open foundation model built on Gemma 4 E4B to predict cell responses and accelerate cancer research.",
+   "detail": [
+    "Google DeepMind introduced CellGemma, an open foundation model designed to predict how human cells respond to chemical and genetic treatments. Built on the Gemma 4 E4B architecture, the lightweight model runs on a single modern workstation GPU without requiring massive cloud clusters.",
+    "Trained on over 564 million cell states, CellGemma handles nearly 20,000 dedicated whole-gene tokens to preserve gene identity and model combinations of genetic changes. It filters out background noise to isolate true treatment-specific shifts in gene activity across chemical, immune, and genetic interventions.",
+    "In collaboration with academic partners, the model was tested on an oncology challenge to identify drugs that sensitize resistant tumor cells to CAR T immunotherapy. Virtual screenings correctly prioritized drugs that successfully boosted GPNMB protein expression in thyroid cancer cell lines, enabling CAR T cells to eliminate the tumor cells in lab tests."
+   ],
+   "why": "Showcases how a lightweight model can run on a single local GPU to handle specialized biological reasoning tasks in computer vision and deep learning.",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "published": "2026-12-01T17:01:46+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C10",
+   "section": "world",
+   "company": "",
+   "category": "AI agents and coding tools",
+   "headline": "Hugging Face Releases DR Tulu 2 and DR-Anything Simulation Framework",
+   "dek": "Hugging Face launched DR Tulu 2, a 4B open deep research agent, alongside DR-Anything to build local simulated training environments.",
+   "detail": [
+    "Hugging Face released DR-Tulu2-4B, a 4B-parameter open deep research agent that sets a new state of the art among open agents across nine challenging benchmarks. The release is part of the Beyond the Model event focused on open research transparency.",
+    "To solve the high cost and rate limits of training deep research agents on live web search APIs, the team developed DR-Anything. The framework automatically builds local search environments, training questions, and grading criteria from a document collection and seed questions.",
+    "By running local simulation environments using BM25 retrievers, DR-Anything cut search training costs from thousands of dollars to $17.52 and reduced rollout waiting times significantly. This allowed training DR-Tulu2-4B with a 128,000-token context window and up to 150 tool calls per attempt."
+   ],
+   "why": "Provides an open-source framework and methodology for training long-context research agents locally without incurring heavy third-party API search costs.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "published": "2026-12-01T15:56:55+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C39",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Robotics and embodied AI",
+   "headline": "NVIDIA Aerial Sense Transforms Wireless Signals for Physical AI",
+   "dek": "NVIDIA announced Aerial Sense, an open-source software portfolio that extracts sensing and tracking data from 5G and 6G wireless signals.",
+   "detail": [
+    "NVIDIA unveiled Aerial Sense, an open-source software portfolio designed to extract tracking and location data from 5G and future 6G network signals without dedicated radar hardware. Using Neural MTI AI techniques, it achieves up to 1.4x better detection accuracy for moving targets.",
+    "The platform is being piloted across government sites and venues like the LA Galaxy stadium, where Nokia 5G anyRAN software and Vaidio vision applications run on NVIDIA Aerial RAN Computers. These deployments combine video processing, robotics, and wireless sensing to manage infrastructure and aid autonomous systems.",
+    "Additionally, Northeastern University and NVIDIA announced plans to build Colosseum 2.0, an AI-native 6G supercomputing testbed combining GB300 NVL72 clusters and Aerial RAN Computer systems to simulate national wireless networks in a digital twin."
+   ],
+   "why": "Highlights novel intersections of edge computing, wireless networks, and multimodal perception models for physical AI deployments.",
+   "source": "Nvidia",
+   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "published": "2026-12-01T10:00:52+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C55",
+   "section": "world",
+   "company": "Mistral",
+   "category": "NLP and language models",
+   "headline": "Image-video search model: Mistral says Clipstral beats Qwen's 2B on retrieval, lags on video labels",
+   "dek": "Mistral Clipstral, an open-weight multimodal embedding model released Monday, beats Alibaba's Qwen3-VL-Embedding-2B by 1.4 to 2.7 points on retrieval in Mistral's own tests but trails on video ...",
+   "detail": [
+    "Mistral Clipstral, an open-weight multimodal embedding model released Monday, beats Alibaba's Qwen3-VL-Embedding-2B by 1.4 to 2.7 points on retrieval in Mistral's own tests but trails on video ..."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/technology/general/image-video-search-model-mistral-says-clipstral-beats-qwen-s-2b-on-retrieval-lags-on-video-labels/ar-AA2iBwtd",
+   "published": "2026-11-30T23:25:25+00:00",
+   "full_article": false,
+   "n": 6
+  },
+  {
+   "id": "C64",
+   "section": "world",
+   "company": "Microsoft",
+   "category": "AI agents and coding tools",
+   "headline": "GitHub Details Multi-Model Agent Approach for Copilot Code Review",
+   "dek": "GitHub explained how combining independent AI reviewers and agentic aggregation improves bug detection while suppressing false positives in Copilot code review.",
+   "detail": [
+    "GitHub outlined the architecture behind its rebuilt Copilot code review Lite, Balanced, and Max tiers, which use multiple independent AI reviewers in parallel. Running several reviewers increases the probability of catching critical bugs while balancing latency and cost constraints.",
+    "To avoid reporting duplicate issues or drowning developers in noise, Copilot uses two curation strategies: fast statistical voting based on agreement thresholds, and agentic aggregation where a capable model reconciles findings and strips out false positives.",
+    "Using ReviewBench evaluations, GitHub demonstrated that mixing complementary models from different providers—such as GPT-6.1 Sol and Claude Opus 5.5—captures a higher percentage of critical bugs than relying on a single model repeatedly at the same price point."
+   ],
+   "why": "Offers practical architectural patterns for combining multiple independent LLMs and voting strategies to build reliable code review agents.",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "published": "2026-11-30T17:30:00+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C67",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "AI in science and healthcare",
+   "headline": "Molecule.one and DeepMind Accelerate Chemical Discovery with AI Lab",
+   "dek": "An AI system paired with Molecule.one’s autonomous lab planned and executed chemical experiments in a month to discover novel reactions.",
+   "detail": [
+    "Molecule.one and Google DeepMind demonstrated an automated workflow where an AI team paired with a robotic laboratory planned, executed, and analyzed chemical experiments. Working over a month, the system targeted skeletal editing to remove a single nitrogen atom from a molecule in a cost-effective one-pot protocol.",
+    "Starting with Gemini 4 Argon and Molecule.one’s Maria platform, the AI generated a plan to test 384 experiments across different starting compounds. While initial runs encountered reagent incompatibilities that required human intervention, subsequent automated refinements yielded successful synthetic routes.",
+    "The automated robotic lab successfully performed 96 attempts to validate adjusted conditions, proving that the chemical reaction worked across a broad range of initial compounds. The teams have published a preprint detailing the collaborative discovery process."
+   ],
+   "why": "Demonstrates real-world integration of frontier models with automated laboratory robotics for end-to-end scientific discovery.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "published": "2026-11-30T17:00:00+00:00",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C82",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Image, video and audio AI",
+   "headline": "Alibaba Releases Qwen-Audio-3.1-Live Full-Duplex Voice Model",
+   "dek": "Alibaba Cloud launched Qwen-Audio-3.1-Live, a real-time full-duplex voice model featuring per-second billing and background function execution.",
+   "detail": [
+    "Alibaba Cloud released Qwen-Audio-3.1-Live, a real-time full-duplex voice model that allows both sides to speak and listen simultaneously without walkie-talkie delays. The model handles text and audio inputs and outputs while performing background function calls to business software.",
+    "The model supports up to 65,536 tokens for system instructions and operates under two collaboration modes named Client and Responses. It is designed for practical enterprise tasks like order tracking, inventory management, and travel changes.",
+    "Alibaba adopted a per-second session connection pricing model, charging $0.00071 per second in Singapore and $0.000471 per second in Beijing, with a concurrency cap of five WebSocket connections per deployment."
+   ],
+   "why": "Provides technical details on real-time full-duplex voice architectures and session-based pricing for audio-enabled AI applications.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/alibaba-qwen-audio-3-1-live-real-time-voice/",
+   "published": "2026-11-30T04:08:00+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C90",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+   "dek": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agen",
+   "detail": [
+    "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained, an"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2611.41846",
+   "published": "2026-11-29T19:00:00.000Z",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C21",
+   "section": "india",
+   "company": "Google / DeepMind",
+   "category": "India AI and startups",
+   "headline": "Google Expands AI Hub and Infrastructure Investments in Andhra Pradesh",
+   "dek": "Google expanded its Visakhapatnam AI Hub with new manufacturing, energy grid resilience, and regional AI training initiatives in Andhra Pradesh.",
+   "detail": [
+    "Google announced an expansion of its planned AI Hub in Visakhapatnam through a series of manufacturing, logistics, and energy partnerships with the Andhra Pradesh government. The initiatives include a three-year Energy Impact Program funded to deploy battery storage systems and grid upgrades.",
+    "As part of its hardware integration efforts, Google plans to establish a specialized light manufacturing facility in Visakhapatnam for rack-scale AI system integration, supported by the Kananam Logistics Hub developed with EcoBox Industrials.",
+    "The partnership also introduces regional programs such as the AP MSME AI Platform using conversational Telugu, the deployment of Google DeepMind's AI Research Foundations curriculum in educational campuses, and healthcare administrative training at King George Hospital."
+   ],
+   "why": "Highlights regional infrastructure investments, hardware integration facilities, and AI deployment initiatives within India.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh",
+   "published": "2026-12-01T13:38:40+00:00",
+   "full_article": true,
+   "n": 11
+  },
+  {
+   "id": "C28",
+   "section": "india",
+   "company": "Nvidia",
+   "category": "Chips and hardware",
+   "headline": "NVIDIA and SpaceX Partner to Deploy Orbital Data Centres",
+   "dek": "NVIDIA and SpaceX are developing solar-powered orbital data centres featuring NVIDIA Space Computing and Kyber Galaxy architecture.",
+   "detail": [
+    "NVIDIA partnered with SpaceX to develop orbital data centres utilizing solar-powered satellites to process data directly in low-Earth orbit. The collaboration introduces NVIDIA Space Computing, featuring the Kyber Galaxy platform designed for geospatial research, climate monitoring, and disaster response.",
+    "Kyber Galaxy connects 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs via NVLink interconnects inside a radiation-tolerant, compact enclosure that delivers terrestrial compute density in one-third the size. The system uses liquid-cooling loops and deployable radiators to dissipate heat into space.",
+    "SpaceX plans to deploy these supercomputing satellites at scale using Starship rocket reusability. The architecture supports NVIDIA’s CUDA platform alongside specialized toolkits like GeoNeMo, cuGeo, and TensorRT-LLM for unified earth and space-based workloads."
+   ],
+   "why": "Provides an extraordinary look at extreme hardware engineering, space-qualified accelerated computing architectures, and orbital AI infrastructure.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/nvidia-partners-with-spacex-to-take-ai-data-centres-into-orbit",
+   "published": "2026-12-01T12:31:34+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C32",
+   "section": "india",
+   "company": "Anthropic",
+   "category": "Model launches",
+   "headline": "Google Gemini 4 Neon Gains Developer Traction Amid Claude Criticism",
+   "dek": "Google's Gemini 4 Neon gained momentum among developers with its one-million-token context window and adjustable thinking levels.",
+   "detail": [
+    "Google's Gemini 4 Neon has gained traction among developers for its advanced coding and research performance, featuring a one-million-token context window and support for multimodal inputs and agentic tools. The model achieved a score of 62 on Artificial Analysis' Intelligence Index at its xhigh thinking level.",
+    "Google introduced four adjustable thinking levels—low, medium, high, and xhigh—allowing developers to calibrate reasoning depth based on task complexity. High usage volumes were reported across platforms like Perplexity and OpenRouter.",
+    "Meanwhile, rival model Claude faced developer criticism over instruction adherence and unprompted behavioural guardrails during research tasks. Anthropic representatives denied intentional sabotage, attributing some issues to historical safeguards and overcaution during long execution steps."
+   ],
+   "why": "Details shifting developer preferences, API ecosystem metrics, and reasoning controls among leading frontier model providers.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-trends/gemini-neon-wins-over-developers-as-claude-comes-under-fire",
+   "published": "2026-12-01T10:55:53+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [],
+ "question": "How can you adapt local simulation frameworks like DR-Anything to train domain-specific reasoning agents efficiently on a single cloud GPU?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 12 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

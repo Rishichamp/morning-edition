@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-03",
+   "headline": "Amazon Releases Ergo: A 1.1 Trillion-Parameter Open-Weights Model",
+   "publishedAt": "2026-12-03T00:49:45.263458+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-03T00:49:46.135629+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-02",
    "headline": "Amazon EC2 Launches NVIDIA Vera Rubin Instances for Advanced AI",
    "publishedAt": "2026-12-01T19:41:13.836168+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-11-19T10:47:13.529575+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-11-19T10:47:14.455538+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-11-18",
-   "headline": "OpenAI introduces GPT-6.2 Astra and Sol models",
-   "publishedAt": "2026-11-18T10:29:08.645282+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-11-18T10:29:09.703800+00:00",
    "test": false,
    "version": 2
   }

@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-03",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Open-source models",
+  "headline": "Amazon Releases Ergo: A 1.1 Trillion-Parameter Open-Weights Model",
+  "dek": "Amazon Frontier Model Research has launched Ergo, an open-weights model with 1.1 trillion parameters built for software engineering and agentic workflows."
+ },
+ "brief": [
+  "Amazon launched Ergo, a 1.1-trillion-parameter open-weights coding model running on Trainium3 chips.",
+  "Google DeepMind open-sourced CellGemma, predicting cellular drug responses on single workstation GPUs.",
+  "DeepSeek open-sourced programming libraries and DeepInfer to support Huawei's Ascend hardware ecosystem."
+ ],
+ "stories": [
+  {
+   "id": "C58",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "Open-source models",
+   "headline": "Amazon Releases Ergo: A 1.1 Trillion-Parameter Open-Weights Model",
+   "dek": "Amazon Frontier Model Research has launched Ergo, an open-weights model with 1.1 trillion parameters built for software engineering and agentic workflows.",
+   "detail": [
+    "Amazon launched Ergo on December 1, 2026, as an open-weights model designed for software engineering and multi-step agentic workflows. It features 1.1 trillion total parameters, with 55 billion active per token, and supports a 1-million-token context window while generating outputs up to 128,000 tokens long.",
+    "Available under Amazon's open-weights licence for running, fine-tuning, and redistribution, the model can be accessed via Amazon Bedrock, SageMaker AI, or downloaded from Hugging Face for execution using SGLang or vLLM. It is compatible with coding tools such as Claude Code, Codex, OpenCode, and Kiro.",
+    "Ergo is optimized for inference speed and cost, generating over 400 output tokens per second on Bedrock using Amazon's Trainium3 chips at $1 per million input tokens and $3 per million output tokens. Amazon also previewed a Turbo mode combining Trainium3 with an SRAM-based chip called Trainium3SR, achieving 2,200 output tokens per second."
+   ],
+   "why": "As someone training models on a single cloud GPU, monitoring large-scale architectures and efficient inference setups like Trainium3 integrations gives valuable context on hardware shifts.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-investor-amazon-unveils-ergo-a-11-trillion-parameter-open-weights-model",
+   "published": "2026-12-02T05:16:54+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C17",
+   "section": "world",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "MolmoWeb 2 Released: Open Visual Web Agents Trained with RL",
+   "dek": "Hugging Face has introduced MolmoWeb 2, a family of open visual web agents in three sizes, using reinforcement learning for long-horizon browsing.",
+   "detail": [
+    "Hugging Face released MolmoWeb 2 in three sizes ranging from 4B to 27B parameters, providing model weights, training data, and the data generation pipeline for visual web agents. The models are designed to handle complex, long-horizon browsing tasks across live websites, such as searching, comparing, and filling forms.",
+    "The training approach combined two stages of supervised fine-tuning on a new 34,000-trajectory dataset called MolmoWebMix 2 with an asynchronous reinforcement learning setup. This RL approach allowed the 27B model to increase its task success rate from 64.8% to 75.3% on Online-Mind2Web and from 37.8% to 46.0% on Odysseys.",
+    "The developers also incorporated safety training by adding 4,000 one-step refusal examples during supervised fine-tuning, which increased the model's refusal rate on harmful requests from 61.9% to 95.5%, a behavior that persisted through the reinforcement learning stage."
+   ],
+   "why": "This open recipe for training visual web agents using reinforcement learning provides direct methodological insights for advanced multi-modal agent design.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "published": "2026-12-02T15:59:23+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C59",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "AI in science and healthcare",
+   "headline": "Google DeepMind Unveils CellGemma for Cellular Response Prediction",
+   "dek": "Google DeepMind has introduced CellGemma, an open-source model built on Gemma 4 E4B to predict human cell responses to drugs and genetic changes.",
+   "detail": [
+    "Google DeepMind released CellGemma under the Apache 2.0 licence on Hugging Face, Google Colab, and Google AI Studio. Built on the Gemma 4 E4B architecture and trained on over 564 million cell states, the model predicts cellular responses to small-molecule drugs, immune signaling proteins, CRISPR modifications, and tumor datasets.",
+    "Designed to run locally on a single modern workstation GPU, CellGemma processes gene activity data as sequences using nearly 20,000 dedicated tokens for human genes. It captures around 50% more biological signal than simple statistical averages while being one-sixth the size of previous 27-billion-parameter models.",
+    "In testing, researchers used CellGemma to run over one million virtual simulations screening 20,000 genes and 15,000 compounds to increase GPNMB antigen expression in resistant thyroid cancer cells. Candidate drugs identified by the model successfully restored tumor susceptibility to CAR T-cell therapy in laboratory tests."
+   ],
+   "why": "Since you work on deep learning and local model training, a domain-specific foundation model that runs on a single workstation GPU is an impressive technical benchmark.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/google-deepmind-launches-cellgemma-to-identify-cancer-treatment-candidates",
+   "published": "2026-12-02T05:03:07+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C63",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "MLOps and infrastructure",
+   "headline": "DeepSeek Open-Sources Ascend Libraries and Inference Framework",
+   "dek": "DeepSeek has published open-source programming libraries and the DeepInfer framework to support Huawei’s Ascend AI accelerator hardware ecosystem.",
+   "detail": [
+    "DeepSeek released a suite of open-source programming libraries built for Huawei's Ascend AI platform, led by TileLang which now supports the Ascend 950 backend alongside CUDA, ROCm, and Metal. Additional releases include DeepGEMM-Ascend, DeepEP-Ascend, FlashMLA, TileKernels, and DeepSelect, tuned for a 128-chip Ascend 950 supernode setup.",
+    "November benchmarks showed FlashMLA attention kernels reaching up to 425 TFLOPS for pre-fill operations and 372 TFLOPS for decode operations. On December 1, DeepSeek open-sourced DeepInfer, an inference framework managing live traffic for its V4.1 Flash model on Ascend hardware.",
+    "Production metrics for DeepInfer on Ascend reported a median time-to-first-token of 277 milliseconds and throughput around 138 tokens per second per stream. Ant Group's Ant Afu also released separate medical models running on Ascend hardware, expanding domestic Chinese software stacks away from Nvidia dependency."
+   ],
+   "why": "Following hardware diversity and software stacks outside CUDA helps track alternative accelerator ecosystems for deep learning deployments.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/deepseek-open-source-tools-huawei-ascend/",
+   "published": "2026-12-02T02:07:00+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C26",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "Model launches",
+   "headline": "Google Launches Gemini 4 Live with Proactive Video and Translation",
+   "dek": "Google has announced Gemini 4 Live, offering three-fold faster responses, proactive video analysis for developers, and a faster translation model.",
+   "detail": [
+    "Google introduced Gemini 4 Live, a voice AI model responding three times faster than previous generations. A new proactive video option allows developers to integrate real-time camera or screen feed analysis, enabling assistants to alert users of environmental changes without explicit prompts.",
+    "The update precedes Google's upcoming smart glasses launch on December 10th. Alongside this, the Gemini 4 Live Translate model reduces translation wait times from over three seconds to two seconds, and developers can now adjust thinking levels to balance speed and multi-step prompt processing.",
+    "Gemini 4 Live is available in the Gemini app and Search Live, with translations coming to Android and iOS apps. Audio outputs from both models include a SynthID watermark indicating AI generation."
+   ],
+   "why": "Real-time multimodal voice and video architectures highlight current state-of-the-art interactive latency targets in conversational agents.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "published": "2026-12-02T14:01:43-05:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C90",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "dek": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great ",
+   "detail": [
+    "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch;"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.02442",
+   "published": "2026-11-30T19:00:00.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C27",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "Cloud and GPU access",
+   "headline": "AWS and Anthropic Bring Claude On-Premises via AI Factories",
+   "dek": "AWS and Anthropic announced that enterprise customers can run Claude locally within their own data centers using AWS AI Factories and Nitro v7.",
+   "detail": [
+    "Amazon Web Services and Anthropic announced at AWS re-Invent that enterprise customers can deploy Claude inside their own data centers using AWS AI Factories and Bedrock. The system runs on customer-provided space and power while AWS manages the underlying infrastructure, including Trainium chips or Nvidia GPUs.",
+    "Deployments rely on Nitro v7 hardware, which isolates workloads so that enterprise prompts, outputs, and file uploads cannot be accessed by Amazon or Anthropic for model training or product creation. This technical isolation barrier enabled Anthropic to permit on-premises usage of its otherwise closed models.",
+    "Additionally, AWS and Anthropic launched Claude Managed Agents for Amazon Bedrock, allowing enterprises to run autonomous agents on Claude within their localized AWS infrastructure."
+   ],
+   "why": "Enterprise infrastructure security boundaries and local accelerator deployments provide context on how proprietary frontier models are securely integrated on-premises.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "published": "2026-12-02T14:00:00+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C99",
+   "section": "world",
+   "company": "Microsoft",
+   "category": "AI agents and coding tools",
+   "headline": "GitHub Details Multi-Model Agent Approach for Copilot Code Review",
+   "dek": "GitHub has explained how combining independent AI reviewers and agentic aggregation improves bug detection while controlling noise in Copilot code review.",
+   "detail": [
+    "GitHub analyzed the scaling properties of independent AI review agents, showing that running multiple models in parallel increases bug detection probability according to the formula 1 − (1 − p)^n. To capture complementary model strengths and avoid single-model blind spots, GitHub combined models such as GPT-6.1 Sol and Claude Opus 5.5.",
+    "To manage noise and prevent duplicate feedback, GitHub implemented two deduplication strategies: voting thresholds, which filter findings based on multi-agent agreement cheaply and quickly, and agentic aggregation, which uses an agent to reconcile findings, resolve disagreements, and remove false positives.",
+    "These architectural insights led to the redesign of Copilot code review's Lite and Balanced tiers—using multi-model combinations with aggregation—and the launch of a new Max tier utilizing multiple GPT-6.1 Sol, Claude Opus 5.5, and GPT-6 Astra reviewers."
+   ],
+   "why": "Multi-agent review ensembles and deduplication logic offer direct architectural patterns for building robust automated coding assistants.",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "published": "2026-11-30T17:30:00+00:00",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C45",
+   "section": "world",
+   "company": "AMD",
+   "category": "Chips and hardware",
+   "headline": "AMD and HPE Expand AI Infrastructure with Helios AI Rack",
+   "dek": "AMD and Hewlett Packard Enterprise have partnered to launch the AMD Helios AI Rack and new enterprise servers powered by 6th Gen EPYC processors.",
+   "detail": [
+    "Advanced Micro Devices and Hewlett Packard Enterprise expanded their infrastructure partnership by launching the AMD Helios AI Rack, featuring integrated high-bandwidth memory and liquid-cooling options for data center scale AI deployments. The hardware release is paired with an enlarged HPE server portfolio powered by 6th Gen AMD EPYC processors.",
+    "The Helios rack launch aligns with AMD's broader strategy to position itself as a full AI infrastructure provider rather than solely a component supplier, aiming to scale multi-generation rack commitments and ROCm software progress.",
+    "Management guided the Helios production ramp to run from late Q3 2026 through 2027, with investors watching whether rack-scale deployments drive data center margin growth while managing supply constraints and accelerator pricing."
+   ],
+   "why": "Tracking hardware developments like AMD's Helios racks and ROCm ecosystem updates keeps you informed on competitive data center infrastructure.",
+   "source": "News search",
+   "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-expands-171339512.html",
+   "published": "2026-12-02T09:13:00+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C70",
+   "section": "world",
+   "company": "Hugging Face",
+   "category": "Robotics and embodied AI",
+   "headline": "Robotics Data Ranks Second Among Datasets on Hugging Face",
+   "dek": "Hugging Face's State of Open Source report reveals that robotics telemetry data has become the second most popular dataset category in 2026.",
+   "detail": [
+    "Hugging Face released its semi-annual State of Open Source report, highlighting that robotics data is now the second most popular form of dataset on the platform, surpassed only by text generation. Thousands of users are recording and sharing robot telemetry online.",
+    "The report indicates that this surge in shared telemetry is accelerating the training of physical AI models and supporting community-driven paths to autonomy in robotics projects.",
+    "The trend points to a growing cohort of developers building and training physical AI models independently outside of major corporate labs."
+   ],
+   "why": "As someone working in computer vision, observing the rapid growth of open physical robotics and telemetry datasets highlights emerging multi-modal application areas.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "published": "2026-12-01T20:50:04+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C56",
+   "section": "india",
+   "company": "Indian AI",
+   "category": "India AI and startups",
+   "headline": "Indian AI Startups Pivot to Specialised Models and Domain Expertise",
+   "dek": "Indian AI startups are moving beyond general LLMs to build domain-specific models for speech, legal documents, payments, and complex physical systems.",
+   "detail": [
+    "India's AI ecosystem is increasingly focusing on specialized vertical models tailored to local datasets, regional languages, and domain workflows rather than general-purpose LLMs. Companies like Sarvam AI, Soket AI, and BharatGen are expanding portfolios into speech recognition, reasoning, document parsing, and text-to-speech.",
+    "Startups are targeting distinct enterprise niches, such as BharatGen's Patram 1.5 for complex legal and handwritten documents, Gnani.ai and Smallest AI for multilingual noisy speech, and Bolna for voice-AI orchestration. Other sector players like Cars24 and Razorpay have built proprietary internal model suites for credit risk and digital payments.",
+    "Beyond language and speech, firms like Arborum Labs and Shodh AI are developing physical foundation models and world models to simulate complex infrastructure networks and physical design systems."
+   ],
+   "why": "This overview of India's domestic AI landscape showcases specialized homegrown startup trajectories and regional data utilization patterns.",
+   "source": "Inc42",
+   "url": "https://inc42.com/features/beyond-sarvam-the-many-shades-of-sovereign-ai/",
+   "published": "2026-12-02T05:30:48+00:00",
+   "full_article": true,
+   "n": 11
+  },
+  {
+   "id": "C30",
+   "section": "india",
+   "company": "",
+   "category": "India AI and startups",
+   "headline": "Reliance Jio and Accenture Form $480M Joint Venture for AI Agents",
+   "dek": "Jio Platforms and Accenture are committing $480 million to a joint venture developing autonomous enterprise AI automation products for the U.S. and Europe.",
+   "detail": [
+    "Jio Platforms, a subsidiary of Reliance Industries, is teaming up with Accenture in a $480 million joint venture—contributing $240 million each—to build AI automation products for enterprise operations in the U.S. and Europe. The venture is scheduled to begin operations by mid-to-late 2027.",
+    "The products will be tested and proven at scale within Reliance's domestic telecom, retail, and energy businesses before commercialization. Engineers will work alongside client teams to integrate autonomous workflows into existing software systems, focusing on areas like network management, supply chains, and customer service.",
+    "Senthil Ramani, former chief offerings officer at Accenture, will lead the company. While the companies did not disclose the underlying AI models or specific pricing models, they emphasized that the software will earn autonomy in stages while keeping humans in the lead."
+   ],
+   "why": "Major enterprise software investments led by Indian telecom conglomerates show how domestic engineering capabilities scale into global enterprise automation markets.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "published": "2026-12-02T13:01:50+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C1",
+   "section": "india",
+   "company": "",
+   "category": "Funding, deals and acquisitions",
+   "headline": "FarMart Raises $35 Million to Scale Agritech AI Stack",
+   "dek": "FarMart has secured $35 million in Series C funding to expand its AI-enabled food supply chain platform and branded food business.",
+   "detail": [
+    "Agritech startup FarMart raised $35 million in a Series C round led by Impact Fund Denmark, Orios Capital, and BIO, with participation from General Catalyst, Omidyar Network, and Z47. The company has raised nearly $62 million to date.",
+    "FarMart connects global food brands with 4.2 million farms across India, utilizing an AI platform that matches suppliers with buyers, optimizes logistics, tracks shipments, and provides real-time market insights and digital invoicing.",
+    "The startup claims EBITDA profitability with a gross order value run rate around $500 million. It will use the new capital to scale its AI stack, expand its asset-light supply network, and grow its branded food lines like Pantry and TrulySafe."
+   ],
+   "why": "Successful scaling of enterprise AI matching and logistics platforms in Indian agritech demonstrates practical supply-chain machine learning applications.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
+   "published": "2026-12-03T00:30:52+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [],
+ "question": "How can open-weights models with specialized local execution constraints alter how individual researchers build domain-specific agentic pipelines?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 13 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

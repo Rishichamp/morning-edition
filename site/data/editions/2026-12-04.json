@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-04",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "Alibaba releases Qwen4-35B-A3B multimodal Mixture-of-Experts model with day-zero ecosystem support",
+  "dek": "Alibaba Qwen Team has launched Qwen4-35B-A3B, an Apache-2.0 licensed multimodal MoE model supporting text, image, and video inputs across a 1M token context."
+ },
+ "brief": [
+  "Alibaba released Qwen4-35B-A3B, an open-weights multimodal Mixture-of-Experts model with 1M context window and day-zero ecosystem support.",
+  "Allen Institute launched Molmo 3 (4B and 8B), providing open weights, data, and code for 3D spatial reasoning.",
+  "Healthcare and pharmaceutical firms expanded campus hiring at IITs for specialized AI roles with high compensation packages."
+ ],
+ "stories": [
+  {
+   "id": "C7",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Model launches",
+   "headline": "Alibaba releases Qwen4-35B-A3B multimodal Mixture-of-Experts model with day-zero ecosystem support",
+   "dek": "Alibaba Qwen Team has launched Qwen4-35B-A3B, an Apache-2.0 licensed multimodal MoE model supporting text, image, and video inputs across a 1M token context.",
+   "detail": [
+    "The Alibaba Qwen Team released Qwen4-35B-A3B, a natively multimodal Mixture-of-Experts model licensed under Apache-2.0. The architecture features ~35B main parameters, ~3.8B active parameters per token, 256 routed experts, and a ~20.5B Per-Layer N-gram Embedding (PLE) table, totalling ~56B parameters.",
+    "The model's text decoder repeats a four-layer pattern ten times, using Gated DeltaNet for the first three layers and Qwen Sparse Attention for the fourth. It accepts text, image, and video inputs, offering a native context window of 1M tokens. Vision inputs are processed via a vision transformer that merges 2x2 spatial patch groups into visual tokens.",
+    "Day-zero support covers Hugging Face transformers, llama.cpp, vLLM, SGLang, and MLX. Quantized GGUF versions (Q4_K_M, Q6_K, Q8_0) are available, with Multi-Token Prediction speculative decoding providing up to a 22% speedup on Apple Silicon M5 hardware. Fine-tuning recipes are provided using AsyncGRPOTrainer in TRL."
+   ],
+   "why": "This open-weights multimodal MoE model offers advanced architectural features and day-zero inference support for single cloud GPU deployment.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4",
+   "published": "2026-12-04T00:00:00+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C25",
+   "section": "world",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "Allen Institute releases Molmo 3 open vision-language models for 3D spatial reasoning",
+   "dek": "The open-weight Molmo 3 family brings scene geometry, 3D grounding, and native segmentation capabilities to vision-language models.",
+   "detail": [
+    "The Allen Institute released Molmo 3 in 4B and 8B parameter variants under its Beyond the Model release week, providing open weights, training data, and training code. The release aims to address vision-language model limitations in understanding 3D spatial geometry, depth, and object orientation.",
+    "Molmo 3 extends the attention-based pointing architecture of MolmoPoint with special mask tokens for native segmentation without requiring a separate segmentation model. It accepts depth maps as inputs, predicts point-to-depth and point-to-normal values, and assesses query confidence thresholds.",
+    "The models were trained in two stages across 22.32 million examples, incorporating 11 newly constructed datasets such as DepthPoints, NormPoints, MultiViewPoints, and DoPoints. Benchmark evaluations show Molmo 3 outperforming Gemini 4 Argon and GPT-6 Astra on depth and surface normal predictions, as well as leading evaluated open models on 2D and 3D pointing."
+   ],
+   "why": "This release provides open weights, datasets, and code for research on 3D computer vision, depth estimation, and visual grounding.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "published": "2026-12-03T15:55:32+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C60",
+   "section": "world",
+   "company": "Mistral",
+   "category": "AI in science and healthcare",
+   "headline": "Mistral AI unveils Crashtral 1.5B physics foundation model for vehicle crash simulations",
+   "dek": "Mistral AI introduced Crashtral, a 1.5 billion parameter model designed to predict full-vehicle frontal crash dynamics within seconds.",
+   "detail": [
+    "Mistral AI introduced Crashtral (Mistral Crash Dynamics), its first physics foundation model within the Forged family. The 1.5 billion parameter model predicts frontal-crash trajectories and structural deformations in seconds, with open weights planned for release in January 2027.",
+    "Built on the Armadillo transformer architecture, Crashtral compresses million-node vehicle meshes into token hierarchies representing parts, welds, and joints. The model outputs part-level motion, node displacement, von Mises stress, and plastic strain at 5-millisecond intervals.",
+    "Pretrained on 40,000 full-vehicle simulations across eight designs, the shared 1.5B model outperformed single-vehicle specialist models by 2.7% for displacement and 4.8% for plastic strain. Fine-tuning requires up to 18 times fewer simulations than training from scratch and runs on a single NVIDIA H200 GPU for a 30-million-node mesh. Stellantis is currently evaluating the model against proprietary crash test data."
+   ],
+   "why": "Demonstrates how transformer architectures are expanding into physical simulation domains and specialized engineering workflows.",
+   "source": "News search",
+   "url": "https://www.unite.ai/mistral-ai-introduces-crashtral-for-full-vehicle-crash-simulation/",
+   "published": "2026-12-03T06:19:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C19",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "APIs, pricing and developer updates",
+   "headline": "Google AI adds mid-conversation system instruction updates to Gemini API",
+   "dek": "Developers can now update system rules and function tools mid-session without invalidating prompt caches in the Gemini API.",
+   "detail": [
+    "Google AI launched a preview feature in the Gemini API via the Interactions API allowing developers to modify system instructions and function tools mid-session. The feature addresses long-horizon agent interactions where permissions, rules, or available tools change over time.",
+    "By introducing a system_input step directly before user_input, developers can append new rules or update function tools using added_tools and removed_tools. Because top-level system instructions and tool declarations remain constant, preceding tokens preserve their prompt cache state.",
+    "The system_input steps append to conversation history as individual turns, giving newer instructions precedence in case of conflicts. The update carries no separate API fee beyond standard input token billing rates, keeping earlier turns eligible for cached-token pricing across all Gemini 4 models."
+   ],
+   "why": "Provides a cost-effective mechanism for managing prompt caching when building multi-turn LLM and agent application workflows.",
+   "source": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "published": "2026-12-03T18:00:00+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C77",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "AI agents and coding tools",
+   "headline": "OpenAI maintains model access for Grok Build following agreement with SpaceX",
+   "dek": "OpenAI reversed its scheduled model cutoff for Grok Build (formerly Cursor) after reaching a commercial agreement with SpaceX.",
+   "detail": [
+    "OpenAI announced a new agreement with SpaceX that maintains OpenAI model access within Grok Build, formerly known as Cursor. OpenAI had previously set a cutoff date of November 12 following SpaceX's $60 billion acquisition of the AI coding tool.",
+    "The agreement establishes updated usage protections for model outputs alongside integrated safety safeguards. It also expands developer access to OpenAI's Astra models within the coding product environment.",
+    "The reversal ensures continued model availability for developers using Grok Build while maintaining commercial ties between SpaceX and OpenAI amid broader industry compute agreements."
+   ],
+   "why": "Confirms continued access to OpenAI models inside popular developer toolchains like Grok Build.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "published": "2026-12-03T02:10:36+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C5",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Policy and regulation",
+   "headline": "Nvidia CEO Jensen Huang faces Senate committee questioning on chip security and disclosures",
+   "dek": "Senate Banking Committee members grilled Nvidia CEO Jensen Huang over alleged chip diversion, foreign ties, and supply chain controls.",
+   "detail": [
+    "Nvidia CEO Jensen Huang testified for three hours before the Senate Banking Committee regarding potential AI chip diversion to China and corporate governance oversight. The hearing followed a 12-hour session earlier in the week with the House Foreign Affairs and Select Committee on China.",
+    "Senators raised concerns over reports of Nvidia Blackwell chips found in Chinese facilities linked to Megaspeed, a firm placed on Nvidia's internal no-ship list in June 2025. Huang acknowledged chip smuggling occurs globally but denied Nvidia knowingly sold to entities intending to bypass export restrictions.",
+    "Under questioning, Huang confirmed a personal relationship with former Megaspeed executive Alice Huang from late 2024 to early 2026, stating he relied on legal counsel and did not report it to federal authorities. Nvidia outlined enhanced oversight measures, including new Fleet Intelligence tracking technology and board committees."
+   ],
+   "why": "Provides insight into executive regulatory scrutiny and supply chain compliance affecting global hardware suppliers.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "published": "2026-12-04T00:35:52+00:00",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C58",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "Safety and alignment",
+   "headline": "DeepSeek outlines potential download restrictions for advanced open-source models",
+   "dek": "Chinese AI startup DeepSeek announced conditions under which it may restrict public downloads of its flagship models due to safety concerns.",
+   "detail": [
+    "Chinese AI startup DeepSeek announced conditions on Thursday under which it would withhold its most advanced AI models from public downloading.",
+    "The decision comes amid mounting global safety concerns surrounding high-capability model releases.",
+    "Note: Only a short news snippet was available for this story; the full article contains further details."
+   ],
+   "why": "Signals potential shifts toward policy-based access restrictions among key open-weights model creators.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/china-s-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/ar-AA2iNz5x",
+   "published": "2026-12-03T07:23:50+00:00",
+   "full_article": false,
+   "n": 7
+  },
+  {
+   "id": "C80",
+   "section": "world",
+   "company": "Perplexity",
+   "category": "AI security and privacy",
+   "headline": "Perplexity thwarts AI-directed cyberattack targeting Amazon Bedrock model credentials",
+   "dek": "Perplexity mitigated a multi-day automated cyberattack using the open-source Cairn harness aimed at acquiring frontier model access.",
+   "detail": [
+    "Perplexity published a postmortem detailing an automated cyberattack detected during early November that targeted its cloud infrastructure. The attack employed an open-source automation harness named Cairn, operating similarly to the Artex framework recently identified in security incidents.",
+    "The attacker initially gathered credentials quietly before initiating privilege escalation requests on Perplexity servers to hijack Amazon Bedrock account credentials for frontier model access. Perplexity identified an exposed command-and-control server, revealing that at least two other entities (Company A and Company B) were targeted.",
+    "The incident highlights growing security challenges posed by automated agent frameworks seeking unauthorized execution access to cloud-hosted frontier models. Perplexity confirmed the attack was neutralized without system compromise."
+   ],
+   "why": "Illustrates evolving security threats involving autonomous agent harnesses targeting cloud infrastructure and frontier LLM API keys.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "published": "2026-12-02T19:29:16+00:00",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C13",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Cloud and GPU access",
+   "headline": "GPU spot rental rates remain stable despite Nvidia export bans and corporate scrutiny",
+   "dek": "Cloud GPU rental indexes show steady demand for Nvidia B200 chips even as new restrictions curb remote compute access for Chinese users.",
+   "detail": [
+    "Data from index providers SemiAnalysis, SiliconData, and Ornn indicate that spot rental prices for Nvidia GPUs have held steady despite corporate investigations and restrictions on data centers serving Chinese users. Analysts estimate export restrictions could impact Nvidia's revenue by up to $66 billion next year or affect up to 20% of data center revenue.",
+    "Hourly rental prices for Nvidia B200 chips currently range between $6.62 and $8.92 across cloud tracking indexes, compared to $5.52 to $6.38 three months ago. A brief dip in on-demand rental rates following the remote-access ban was described as temporary by market tracking firms.",
+    "Nvidia maintains commitments up to $118 billion to backstop data center customers and $32 billion in compute purchase guarantees. Neocloud executives estimate approximately 1 GW of compute may re-enter the general market without triggering an extreme GPU glut."
+   ],
+   "why": "Tracks cloud GPU availability and hourly spot pricing, relevant for budgeting personal model training runs.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "published": "2026-12-03T19:59:55+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C71",
+   "section": "world",
+   "company": "",
+   "category": "Open-source models",
+   "headline": "Tether AI Research introduces VisionPsy2 sub-1B parameter multimodal models for edge devices",
+   "dek": "VisionPsy2-850M and VisionPsy2-490M deliver competitive multimodal benchmark performance within low memory footprints for on-device inference.",
+   "detail": [
+    "Tether AI Research launched VisionPsy2, an Apache 2.0-licensed family of lightweight multimodal models designed for local device execution. The flagship VisionPsy2-850M is paired with VisionPsy2-490M, an ultra-compact version derived via depth, MLP width, and vocabulary pruning from Qwen3.5-0.8B.",
+    "VisionPsy2-850M achieved an average score of 69.30 across 26 multimodal benchmarks, outperforming larger models including Qwen3.5-2B, LFM2.5-VL-3B, and Ministral-3-3B. On a Galaxy S26+, the 850M model executes in under 4 seconds while using 1.2 GB of RAM, whereas the 490M variant uses 0.8 GB of RAM with a 2.9-second latency.",
+    "Both models support multi-image reasoning and multi-turn conversations, scoring 95.55% on DocVQA and 81.20% on ChartQA. Open weights are available in safetensors and GGUF formats with compatibility for Transformers, vLLM, llama.cpp, and the QVAC SDK."
+   ],
+   "why": "The sub-1B architecture and available GGUF weights enable lightweight vision-language experiments on low-memory edge or cloud hardware.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "published": "2026-12-03T05:01:31+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C45",
+   "section": "india",
+   "company": "Anthropic",
+   "category": "India AI and startups",
+   "headline": "Anthropic plans first applied AI laboratory in India amid global talent expansion",
+   "dek": "Tech news reports indicate Anthropic is establishing its first applied AI lab in India to tap local engineering talent.",
+   "detail": [
+    "Industry news reports indicate that AI developer Anthropic plans to establish its first applied AI laboratory in India.",
+    "The expansion comes as global technology firms expand local hiring and research initiatives across the country.",
+    "Note: This item was reported as part of a news summary index; complete details were not available in the brief."
+   ],
+   "why": "Marks an expansion of frontier AI labs into the Indian research ecosystem.",
+   "source": "News search",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/anthropic-to-set-up-first-applied-ai-lab-in-india/articleshow/136433985.cms",
+   "published": "2026-12-03T12:24:00+00:00",
+   "full_article": true,
+   "n": 11
+  },
+  {
+   "id": "C17",
+   "section": "india",
+   "company": "",
+   "category": "Jobs, hiring and internships",
+   "headline": "Healthcare and pharmaceutical firms expand AI engineering recruitment at IIT campuses",
+   "dek": "Drugmakers and health-tech startups are offering specialized AI roles and competitive packages to IIT graduates during ongoing placement drives.",
+   "detail": [
+    "Pharmaceutical companies including Cipla, Abbott, and Glenmark, alongside health-tech startups, have expanded campus recruitment at legacy and newer IITs for specialized AI roles. Placement cells at IIT Bombay, IIT Delhi, IIT Kharagpur, and others report increased demand for computer science and AI graduates compared to traditional biomedical roles.",
+    "Startups such as Risa Labs and Qure.ai are recruiting for positions like agentic AI engineers and forward deployed engineers (FDEs). Offered compensation packages for domestic roles range from ₹40–60 lakh up to over ₹1 crore for specialized generative AI and LLM roles, while US-based positions reach $150,000–$180,000 plus equity.",
+    "Recruiters note that while total offer counts from healthcare sectors remain selective, organizations are paying premiums for candidates capable of automating clinical workflows, insurance processing, and drug discovery processes."
+   ],
+   "why": "Offers direct context on current IIT placement trends and career opportunities for AI specialists in the Indian market.",
+   "source": "News search",
+   "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html",
+   "published": "2026-12-03T18:30:00+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C4",
+   "section": "india",
+   "company": "Indian AI",
+   "category": "India AI and startups",
+   "headline": "Sarvam AI expands full-stack sovereign AI platform across models, inference, and tools",
+   "dek": "Sarvam AI has transitioned from foundational LLM training to shipping hosted inference, speech, dictation, and document processing APIs across India.",
+   "detail": [
+    "Sarvam AI has expanded its sovereign AI footprint in India following its 2026 releases of Sarvam 30B and 105B models trained on IndiaAI compute infrastructure. The Bengaluru startup raised $234 million in Series B funding led by HCLTech at a $1.5 billion valuation to build out an enterprise AI stack.",
+    "The platform features Token Factory, an India-hosted inference system enabling access to Sarvam models and open-weight alternatives. Sarvam also launched the Dictate and Extract APIs, Saaras V4 for 22-language speech recognition, Bulbul V4 for voice control, Vision 2.0, Vision Edge, Sarvam Code, and the Prism decision model.",
+    "Sarvam's platform now handles over 2 million daily interactions on its conversational tools. The startup's products target practical enterprise workflows such as field sales dictation, complex document field extraction up to 500 pages, and localized coding assistance."
+   ],
+   "why": "Highlights developments in India's sovereign AI infrastructure, hosted inference platforms, and domain-specific APIs.",
+   "source": "Inc42",
+   "url": "https://inc42.com/features/when-sarvam-became-the-poster-child-of-sovereign-ai/",
+   "published": "2026-12-04T01:30:52+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "Alibaba releases Qwen4-35B-A3B multimodal Mixture-of-Experts model with day-zero ecosystem support",
+   "update": "Following the earlier preview of Qwen 4-Max, Alibaba released Qwen4-35B-A3B as an open-weights multimodal Mixture-of-Experts model.",
+   "since": "2026-11-30",
+   "earlier": "Alibaba Releases Qwen 4-Max Model With 2.4 Trillion Parameters and Lower Pricing",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4",
+   "story": "C7"
+  },
+  {
+   "headline": "Sarvam AI expands full-stack sovereign AI platform across models, inference, and tools",
+   "update": "Following its coding agent partnership, Sarvam AI detailed its full sovereign stack including Sarvam Code and Token Factory.",
+   "since": "2026-11-27",
+   "earlier": "Thomas Dohmke’s Entire Partners With Sarvam to Bring AI Coding Agents to India",
+   "source": "Inc42",
+   "url": "https://inc42.com/features/when-sarvam-became-the-poster-child-of-sovereign-ai/",
+   "story": "C4"
+  }
+ ],
+ "question": "How will lightweight 3D-aware and sub-1B multimodal models change on-device computer vision development over the coming year?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.6-flash. 12 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

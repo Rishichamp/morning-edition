@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-05",
+   "headline": "Alibaba releases Qwen4-35B-A3B multimodal mixture-of-experts model",
+   "publishedAt": "2026-12-05T10:59:52.836782+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-05T10:59:53.986094+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-04",
    "headline": "Alibaba releases Qwen4-35B-A3B multimodal Mixture-of-Experts model with day-zero ecosystem support",
    "publishedAt": "2026-12-04T03:29:34.465597+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-11-21T10:03:20.410497+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-11-21T10:03:21.640548+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-11-20",
-   "headline": "Google Introduces Tool Retrieval in the Gemini API",
-   "publishedAt": "2026-11-20T10:17:55.346508+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-11-20T10:17:56.508303+00:00",
    "test": false,
    "version": 2
   }

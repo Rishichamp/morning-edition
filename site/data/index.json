@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-06",
+   "headline": "Alibaba releases Qwen4-35B-A3B hybrid multimodal model with open Apache-2.0 licence",
+   "publishedAt": "2026-12-06T10:41:50.261521+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-06T10:41:51.364616+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-05",
    "headline": "Alibaba releases Qwen4-35B-A3B multimodal mixture-of-experts model",
    "publishedAt": "2026-12-05T10:59:52.836782+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-11-22T10:02:11.754564+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-11-22T10:02:13.668779+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-11-21",
-   "headline": "OpenAI Models Assist AMD Flagship GPU Design",
-   "publishedAt": "2026-11-21T10:03:20.410497+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-11-21T10:03:21.640548+00:00",
    "test": false,
    "version": 2
   }

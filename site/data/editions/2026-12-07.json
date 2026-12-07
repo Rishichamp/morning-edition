@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-07",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Open-source models",
+  "headline": "DeepSeek outlines safety framework to hold back frontier open-weight models",
+  "dek": "DeepSeek's new safety policy restricts open-weight releases for models matching top global capabilities in four critical risk areas."
+ },
+ "brief": [
+  "DeepSeek's new safety policy restricts open-weight releases for models meeting frontier risk thresholds across four critical domains.",
+  "Alibaba's open Qwen4-35B-A3B matched Claude Sonnet 5.5 on routine accounting tasks at $0.0013 per query.",
+  "Multiverse Computing compressed the π0.5 robotics model by 60% while increasing benchmark task accuracy on edge hardware."
+ ],
+ "stories": [
+  {
+   "id": "C35",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "Open-source models",
+   "headline": "DeepSeek outlines safety framework to hold back frontier open-weight models",
+   "dek": "DeepSeek's new safety policy restricts open-weight releases for models matching top global capabilities in four critical risk areas.",
+   "detail": [
+    "DeepSeek has published a formal risk management policy that could halt the open-weight release of its most capable artificial intelligence models. Under the framework reported by Bloomberg, any system that reaches frontier performance levels in cyberattacks, biological threats, human manipulation, or autonomous escape will remain closed unless a safety margin is formally documented.",
+    "The policy categorises candidate models into three tiers evaluated independently across each risk domain. Models performing below top existing open-weight rivals will be published under standard open licences, whereas systems matching or exceeding current open benchmarks undergo red-line evaluations requiring approval from a seven-member ethics committee.",
+    "Candidate models will undergo evaluations with online safety filters disabled to simulate local hardware deployment. DeepSeek stated that open weights remain core to its research philosophy, but noted that post-release monitoring remains indirect and that clear consensus on frontier risk thresholds is still lacking across the industry."
+   ],
+   "why": "This safety policy signals that future state-of-the-art weights from DeepSeek may no longer be available for local download and inspection on your single-GPU setups.",
+   "source": "News search",
+   "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models",
+   "published": "2026-12-06T07:59:00+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C31",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "Benchmarks and leaderboards",
+   "headline": "Alibaba's open Qwen4 model matches Claude Sonnet 5.5 in accounting benchmark",
+   "dek": "Alibaba's free Qwen4-35B-A3B model matched Claude Sonnet 5.5 on routine accounting tasks at a fraction of a cent per query.",
+   "detail": [
+    "Alibaba's open-weight Qwen4-35B-A3B model achieved parity with Anthropic's Claude Sonnet 5.5 on routine tasks in DualEntry's Accounting AI Benchmark. The benchmark evaluated 31 models across 101 accounting cases, where Qwen matched Sonnet's output while operating at $0.0013 per task compared to Sonnet's $0.217.",
+    "Despite its cost efficiency on standard tasks, Qwen4-35B-A3B showed performance gaps on complex financial reasoning. It scored 64.3% on hard tasks and 50% on accounts receivable operations, where Google's leading models achieved 91.7%. DualEntry noted that understanding failure points remains a primary challenge for enterprise adoption.",
+    "The competitive pricing of open-weight alternatives creates financial pressure on commercial API providers like Anthropic, whose gross margin stood at 31.7% in the September quarter. Meanwhile, cloud platforms like Amazon Web Services continue to offer open-weight models alongside commercial APIs, recording a nearly 17-fold year-over-year increase in Bedrock token volume."
+   ],
+   "why": "Capable open-weight models matching closed APIs on targeted benchmarks provide affordable choices for orchestrating local or cloud-based workflows.",
+   "source": "News search",
+   "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-qwen4-matched-claude-sonnet-210528823.html",
+   "published": "2026-12-06T13:05:00+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C47",
+   "section": "world",
+   "company": "Mistral",
+   "category": "Model launches",
+   "headline": "Mistral AI introduces Crashtral physics foundation model for crash simulation",
+   "dek": "Mistral AI's 1.5-billion-parameter Crashtral model predicts vehicle deformation during head-on collisions in seconds with millimeter-level precision.",
+   "detail": [
+    "Mistral AI announced a physics foundation model named Mistral Crash Dynamics, or Crashtral, designed to simulate structural vehicle deformation during head-on collisions. Trained on over 40,000 simulations across eight vehicle models, the largest 1.5-billion-parameter variant reduces simulation times from up to 24 hours down to several seconds.",
+    "The model demonstrates that scaling laws seen in natural language processing extend into physical mechanics, offering millimeter-level deformation accuracy. This allows automotive engineers to evaluate large numbers of candidate vehicle designs early in development before initiating computationally heavy finite element method simulations or physical crash testing.",
+    "Weights for Crashtral are scheduled for public release on Hugging Face in January 2027, with automotive group Stellantis currently testing the architecture on proprietary data. The initial release focuses solely on head-on impacts, and official vehicle safety certifications will continue to depend on physical testing and traditional software frameworks."
+   ],
+   "why": "It illustrates how deep learning scaling principles apply directly to physical simulation and computer vision domain problems.",
+   "source": "News search",
+   "url": "https://note.com/ritu_ai_news/n/n9eedf253ab91?hl=en",
+   "published": "2026-12-05T01:48:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C43",
+   "section": "world",
+   "company": "Intel",
+   "category": "Chips and hardware",
+   "headline": "Intel launches Arc Pro B65 Super GPU with 32GB ECC memory",
+   "dek": "Intel quieted launched the Arc Pro B65 Super graphics card, offering higher clock speeds and 32 GB of ECC VRAM for local AI workloads.",
+   "detail": [
+    "Intel has added the Arc Pro B65 Super to its workstation graphics family. Based on the Battlemage architecture, the card maintains the 20 Xe2 execution core configuration of the standard B65 while boosting clock speeds and power allowances to serve local AI inference tasks.",
+    "The graphics card features 32 GB of GDDR6 ECC memory running on a 256-bit bus with 608 GB/s bandwidth, helping prevent memory corruption during extended compute jobs. Peak GPU clock frequency has been increased from 2.4 GHz to 2.75 GHz, accompanied by a total board power limit increase from 200 watts to 260 watts.",
+    "Intel states that the B65 Super delivers up to 91% of the AI inference performance of the higher-end Arc Pro B70 despite containing 37.5% fewer cores. Supported software frameworks include OpenVINO and PyTorch with Intel extensions, with partner cards from manufacturers like ASUS listed at approximately €1,800."
+   ],
+   "why": "High VRAM capacity with ECC memory on budget workstation GPUs offers accessible local hardware options for running larger deep learning models.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/intel-arc-pro-b65-super-ai-card/",
+   "published": "2026-12-05T10:05:00+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C55",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "Multiverse Computing compresses π0.5 robot model into edge-ready Ash VLA",
+   "dek": "Using tensor-network compression, Multiverse Computing reduced the size of Physical Intelligence's π0.5 robotics model by 60% while improving benchmark scores.",
+   "detail": [
+    "Multiverse Computing has introduced Ash, a compressed vision-language-action robotics model family derived from Physical Intelligence's open-source π0.5 checkpoint. Built using CompactifAI technology, the 1.51-billion-parameter Ash-Droid model achieves a 60% reduction in size, allowing it to run directly on embedded edge hardware.",
+    "The compression pipeline employs tensor-network analysis to reduce component dimensions, followed by teacher-student distillation and fine-tuning on identified weak performance areas. Running on NVIDIA JetPack 6.2.1 hardware with TensorRT, Ash executes 40% to 50% faster while requiring half the memory of its uncompressed parent.",
+    "In evaluations on the MolmoSpaces simulation harness, Ash-Droid recorded a 30.8% mean success rate over π0.5 DROID's 20.5%. Furthermore, on NVIDIA's 120-task RoboLab benchmark, Ash-Droid attained a 41.8% success rate, outperforming larger vision-language-action models including HiDream-O1-Embodied."
+   ],
+   "why": "Developments in vision-language-action model compression show how high-parameter embodied AI models can be adapted to fit strict edge compute and memory constraints.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "published": "2026-12-04T15:30:06+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C58",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+   "dek": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-unit",
+   "detail": [
+    "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA wit"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.07395",
+   "published": "2026-12-03T19:00:00.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C59",
+   "section": "world",
+   "company": "",
+   "category": "Image, video and audio AI",
+   "headline": "CodeV: Taming Video Generation via Agentic Coding",
+   "dek": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, ",
+   "detail": [
+    "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generati"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.07890",
+   "published": "2026-12-03T19:00:00.000Z",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C64",
+   "section": "world",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+   "dek": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-langua",
+   "detail": [
+    "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (VLA) paradigm. This raises two questions: Does stronger VLM performance correlate with better VLA performance? Do VLM capabilities persist through adaptation to influence action predictions? To answer"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.05699",
+   "published": "2026-12-02T19:00:00.000Z",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C30",
+   "section": "world",
+   "company": "Apple",
+   "category": "AI agents and coding tools",
+   "headline": "Apple could build an App Store for AI agents",
+   "dek": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
+   "detail": [
+    "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg’s Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into.",
+    "This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a “legacy approach to software.”",
+    "He says the HomeView is a perfect example of how the company is failing to be forward-thinking enough:",
+    "The HomeView would be considerably more interesting if it were built around AI agents, serving as an autonomous household manager capable of proactively providing users with relevant information throughout the day and getting things done on their behalf, in part by sensing what’s happening around it. Instead, the HomeView’s operating system is a mashup of iOS, tvOS and CarPlay, complete with a home screen grid of apps, widgets and iPhone-like touch app interfaces."
+   ],
+   "why": "",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "published": "2026-12-06T14:11:59-05:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C12",
+   "section": "world",
+   "company": "TSMC",
+   "category": "Chips and hardware",
+   "headline": "TSMC breaks ground on fifth Arizona fab as advanced node plans take shape",
+   "dek": "TSMC broke ground on its fifth Arizona fabrication facility, outlining deployment plans for 3nm, 2nm, and A14 process nodes.",
+   "detail": [
+    "TSMC held a groundbreaking ceremony on 4 December for its fifth advanced semiconductor plant in Phoenix, Arizona. Spanning a 2,000-acre campus designed for ten fabrication facilities and two packaging bases, the project represents an official investment plan of $265 billion.",
+    "The campus currently manufactures 4-nanometer chips in its initial plant, with 3-nanometer mass production expected at its second facility in the second half of 2027. TSMC also plans to introduce 2-nanometer and next-generation A14 nodes, which use nanosheet transistors to provide up to 15% higher speeds or 30% lower power usage compared to 2-nanometer processes.",
+    "Key commercial customers confirmed ongoing chip production from the site. Apple Board Chairman Tim Cook noted that locally produced Apple chips will top 100 million units this year, while AMD Chief Executive Lisa Su confirmed local production and shipment of several million server processors."
+   ],
+   "why": "Tracking global semiconductor manufacturing facilities provides visibility into future chip availability and process technology advances for deep learning hardware.",
+   "source": "News search",
+   "url": "https://www.digitaltoday.co.kr/en/view/135660/tsmc-breaks-ground-on-fifth-us-chip-plant-as-481-trillion-won-investment-plan-takes-shape",
+   "published": "2026-12-07T03:33:00+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C2",
+   "section": "india",
+   "company": "",
+   "category": "India AI and startups",
+   "headline": "Adani Group to Invest ₹1 Lakh Crore in Telangana Data Centres Over 5 Years",
+   "dek": "Speaking at the Telangana Global Summit 2026, Jeet Adani said that as of September, the conglomerate has invested more than ₹16,000 crore in the state.",
+   "detail": [
+    "Speaking at the Telangana Global Summit 2026, Jeet Adani said that as of September, the conglomerate has invested more than ₹16,000 crore in the state."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-over-five-years",
+   "published": "2026-12-07T11:31:47+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C1",
+   "section": "india",
+   "company": "",
+   "category": "India AI and startups",
+   "headline": "Vibe Coding Startup Anything Shuts AI App Builder, To Take Hosted Apps Offline on January 4",
+   "dek": "Founders Dhruv Amin and Marcus Lowe, along with investors including Footwork and Bessemer Venture Partners, raised $11 million at a $100 million valuation in",
+   "detail": [
+    "Founders Dhruv Amin and Marcus Lowe, along with investors including Footwork and Bessemer Venture Partners, raised $11 million at a $100 million valuation in"
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/vibe-coding-startup-anything-shuts-ai-app-builder-takes-hosted-apps-offline-on-january-4",
+   "published": "2026-12-07T11:44:42+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C15",
+   "section": "india",
+   "company": "OpenAI",
+   "category": "Jobs, hiring and internships",
+   "headline": "IIT is not the only route: Meet the Indian engineers making their mark in AI",
+   "dek": "From Rahul Patil at Anthropic to Uday Ruddarraju at OpenAI, graduates of non-IIT colleges are making their mark in AI, raising questions about India's long-standing obsession with the IIT tag.",
+   "detail": [
+    "From Rahul Patil at Anthropic to Uday Ruddarraju at OpenAI, graduates of non-IIT colleges are making their mark in AI, raising questions about India's long-standing obsession with the IIT tag."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.msn.com/en-in/news/other/iit-is-not-the-only-route-meet-the-indian-engineers-making-their-mark-in-ai/ar-AA2j0YzM",
+   "published": "2026-12-07T02:08:31+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "DeepSeek outlines safety framework to hold back frontier open-weight models",
+   "update": "Details have emerged on DeepSeek's specific four risk domains and the seven-member ethics committee required to approve open-weight releases.",
+   "since": "2026-12-06",
+   "earlier": "DeepSeek establishes safety evaluation thresholds for public open-weight model downloads",
+   "source": "News search",
+   "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models",
+   "story": "C35"
+  },
+  {
+   "headline": "Alibaba's open Qwen4 model matches Claude Sonnet 5.5 in accounting benchmark",
+   "update": "Benchmark results from DualEntry show Qwen4-35B-A3B matches Claude Sonnet 5.5 performance on routine accounting tasks at a lower operating cost.",
+   "since": "2026-12-06",
+   "earlier": "Alibaba releases Qwen4-35B-A3B hybrid multimodal model with open Apache-2.0 licence",
+   "source": "News search",
+   "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-qwen4-matched-claude-sonnet-210528823.html",
+   "story": "C31"
+  },
+  {
+   "headline": "Mistral AI introduces Crashtral physics foundation model for crash simulation",
+   "update": "Mistral confirmed Crashtral was trained on 40,000 simulations and plans to release the model weights on Hugging Face in January 2027.",
+   "since": "2026-12-06",
+   "earlier": "Mistral AI releases Crashtral physics foundation model for vehicle crash simulations",
+   "source": "News search",
+   "url": "https://note.com/ritu_ai_news/n/n9eedf253ab91?hl=en",
+   "story": "C47"
+  }
+ ],
+ "question": "How will the compression of multimodal and physical foundation models alter the balance between cloud-based APIs and edge-based local inference?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.6-flash. 10 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

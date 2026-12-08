@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-08",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "AI agents and coding tools",
+  "headline": "GitHub Copilot Fusion Dynamically Routes Coding Tasks Across Models",
+  "dek": "GitHub's new agentic coding system chooses models and workflows turn by turn, ranking first on the Artificial Analysis Coding Agent Index at a fraction of frontier costs."
+ },
+ "brief": [
+  "GitHub Copilot Fusion ranks first on the Artificial Analysis Coding Agent Index by dynamically routing multi-model workflows.",
+  "NVIDIA introduced block-based text generation model Nemotron-Labs-Sigma and open reasoning models at NeurIPS.",
+  "Cohere released Transcribe 2 and lightweight local speech model Nano, topping the Hugging Face OpenASR leaderboard."
+ ],
+ "stories": [
+  {
+   "id": "C40",
+   "section": "world",
+   "company": "Microsoft",
+   "category": "AI agents and coding tools",
+   "headline": "GitHub Copilot Fusion Dynamically Routes Coding Tasks Across Models",
+   "dek": "GitHub's new agentic coding system chooses models and workflows turn by turn, ranking first on the Artificial Analysis Coding Agent Index at a fraction of frontier costs.",
+   "detail": [
+    "GitHub has launched Copilot Fusion, an agentic coding system that dynamically selects models, workflows, and reasoning effort for every turn of a task. It grew out of the Project HydraFusion research preview and is now generally available across all Copilot plans with three user-selectable effort levels: Standard, High, and Max.",
+    "On the Artificial Analysis Coding Agent Index, Copilot Fusion Max ranks first, achieving a 71.2% resolution rate on Terminal-Bench 4.1. It beats leading frontier models like Claude Opus 5.5 and Fable 5.2 while reducing costs significantly, including an 88% cost reduction compared to Fable 5.2.",
+    "The system handles routine steps with efficient models and routes harder steps to powerful ones using workflow patterns such as cascades and critique loops. To protect performance, it maintains conversation cache stability by letting a root model own the conversation while external judges and critics provide feedback without taking over the main context."
+   ],
+   "why": "It is a prime example of multi-model orchestration and efficient prompt caching—crucial engineering patterns when building and deploying agents on restricted hardware.",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "published": "2026-12-07T16:54:29+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C27",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Open-source models",
+   "headline": "NVIDIA Releases Open Models and Physical AI Tools at NeurIPS",
+   "dek": "At NeurIPS in Sydney, NVIDIA showcased open models like Nemotron-Labs-Sigma and Nemotron-Cascade, alongside physical AI platforms and data simulation tools.",
+   "detail": [
+    "NVIDIA is showcasing open models, tools, and research at NeurIPS, featuring more than 150 papers, talks, and workshops. Among the highlights is the first live demonstration of NVIDIA Nemotron-Labs-Sigma, a text generation model that writes entire blocks of tokens simultaneously from noise.",
+    "Nemotron-Labs-Sigma generates over 16 tokens per pass on math and coding, speeding up agentic workflows where every step traditionally waits on sequential word generation. The model family has already surpassed 40,000 downloads on Hugging Face within two weeks of release.",
+    "Additionally, NVIDIA highlighted Nemotron-Cascade, an award-winning open reasoning model trained domain by domain, and expanded its physical AI ecosystem with updates to NVIDIA Cosmos, Alpamayo 2 Edge, and GR00T 2 for robotic manipulation and navigation."
+   ],
+   "why": "Block-based generation and domain-progressive training offer novel architectural ideas for accelerating inference on single-GPU setups.",
+   "source": "Nvidia",
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "published": "2026-12-07T22:09:17+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C28",
+   "section": "world",
+   "company": "Cohere",
+   "category": "Image, video and audio AI",
+   "headline": "Cohere Launches Open-Source Transcribe 2 and Lightweight Nano",
+   "dek": "Cohere's new 2-billion-parameter speech model tops the Hugging Face OpenASR leaderboard, while its 450-million-parameter Nano model runs locally on consumer devices.",
+   "detail": [
+    "Cohere has introduced Transcribe 2, a 2-billion-parameter open-source speech recognition model, alongside Nano, an ultra-lightweight 450-million-parameter version designed for local execution. Transcribe 2 achieves top ranking on the Hugging Face OpenASR leaderboard, surpassing commercial models like Scribe v3.",
+    "The speech model features enhanced acoustic robustness under heavy noise and far-field conditions. It includes word-level timestamps, automatic language detection, and two specific output modes: 'verbatim' for exact transcriptions and 'clean' for formatted voice input.",
+    "The 450M Nano variant is tailored for consumer laptops and smartphones, enabling privacy-focused local voice typing and enterprise edge deployment without relying on cloud APIs."
+   ],
+   "why": "The 450M Nano model demonstrates how highly distilled local architectures can provide low-latency voice integration directly on consumer hardware.",
+   "source": "News search",
+   "url": "https://note.com/gifted_snail5503/n/nf88fcb2fe4a6?hl=en",
+   "published": "2026-12-07T22:08:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C30",
+   "section": "world",
+   "company": "",
+   "category": "Cloud and GPU access",
+   "headline": "AWS Adds Training, Deployment, and Observability to SageMaker Studio",
+   "dek": "Amazon SageMaker HyperPod EKS integration in SageMaker Studio now brings distributed training submissions, model deployments, and log observability into a unified web IDE.",
+   "detail": [
+    "AWS has introduced new developer experience features for Amazon SageMaker HyperPod, integrating training job submission, model deployment, and observability directly into SageMaker Studio. Data scientists can now submit PyTorch and Ray training jobs using single-page forms with live YAML previews.",
+    "The update removes the need to manually write Kubernetes manifests or execute kubectl commands for HyperPod clusters configured with Amazon EKS orchestration. Compute configurations can be saved as validated cluster-wide presets, and workload priorities are managed through task governance queues.",
+    "The new HyperPod Observability add-on aggregates metrics, Kubernetes events, and CloudWatch logs directly within Studio detail pages, allowing teams to diagnose distributed failures without switching between monitoring consoles."
+   ],
+   "why": "Streamlined Kubernetes-backed infrastructure control improves how machine learning engineers orchestrate distributed training jobs on enterprise clusters.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "published": "2026-12-07T21:20:42+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C50",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "MLOps and infrastructure",
+   "headline": "Nasuni Integrates Permitted File Access with Amazon Bedrock AgentCore",
+   "dek": "Nasuni's AI Activate connects unstructured enterprise file data to AI agents via the Model Context Protocol while strictly enforcing user permissions pre-query.",
+   "detail": [
+    "Nasuni has launched AI Activate, a hosted add-on to its file data platform built on Amazon Bedrock AgentCore and the open Model Context Protocol (MCP). The system allows MCP-compatible AI agents to query petabytes of file data stored in Amazon S3 without duplicating files or breaking security governance.",
+    "The architecture applies each user's existing file-level permissions before returning search results. By leveraging AgentCore runtime for managed MCP server hosting, token validation, and session isolation, Nasuni brought the product from proof-of-concept to general availability in eight months.",
+    "The setup integrates AWS edge services, Lambda, DynamoDB, and an indexing pipeline built on Amazon EKS and OpenSearch to maintain secure identity flows across enterprise data systems."
+   ],
+   "why": "It provides a clear architectural blueprint for connecting LLM agents to secure enterprise document stores using open protocol standards.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+   "published": "2026-12-07T16:16:39+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C77",
+   "section": "world",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "dek": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never ",
+   "detail": [
+    "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with v"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.11222",
+   "published": "2026-12-06T19:00:00.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C12",
+   "section": "world",
+   "company": "xAI",
+   "category": "Lawsuits and copyright",
+   "headline": "The New York Times Sues SpaceX Over Grok Copyright Infringement",
+   "dek": "The New York Times filed a federal lawsuit against SpaceX, alleging unauthorized use of its articles to train and operate the Grok AI chatbot.",
+   "detail": [
+    "The New York Times has initiated a copyright infringement lawsuit against Elon Musk’s SpaceX in a San Francisco federal court. The publication claims SpaceX uses its news articles without permission or compensation to train and run the AI chatbot Grok.",
+    "According to the lawsuit, Grok frequently produces verbatim extracts or close paraphrases of Times content, diverting traffic away from the publisher's website and undermining subscription demand. The paper argues that this systemic scraping threatens the entire news publishing industry.",
+    "This legal action expands the media company's ongoing courtroom battles against major AI firms, following earlier lawsuits filed against OpenAI, Microsoft, Perplexity, and web browser developers."
+   ],
+   "why": "It highlights ongoing legal tensions surrounding web scraping, copyright protection, and data acquisition practices across the AI industry.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "published": "2026-12-08T06:35:34-05:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C13",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "AI agents and coding tools",
+   "headline": "OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together",
+   "dek": "The initiative, called Interoperable Context, aims to develop common formats and protocols that let different AI agents access shared information.",
+   "detail": [
+    "The initiative, called Interoperable Context, aims to develop common formats and protocols that let different AI agents access shared information."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together",
+   "published": "2026-12-08T05:23:41+00:00",
+   "full_article": false,
+   "n": 8
+  },
+  {
+   "id": "C20",
+   "section": "world",
+   "company": "TSMC",
+   "category": "Chips and hardware",
+   "headline": "TSMC Breaks Ground on Fifth Arizona Chip Fab and Expands Campus",
+   "dek": "TSMC has broken ground on its fifth advanced semiconductor plant in Phoenix, committing an additional $100 billion to expand its US manufacturing ecosystem.",
+   "detail": [
+    "Taiwanese chipmaker TSMC has broken ground on its fifth advanced semiconductor fabrication plant in Arizona and officially opened its expanded South Campus in Phoenix. The combined 2,000-acre site is designed to manufacture 4nm, 3nm, 2nm, and upcoming A14 process technologies.",
+    "During the groundbreaking ceremony, TSMC chairman and CEO C C Wei announced an additional $100 billion investment in the United States, bringing the company's total US capital commitment to $365 billion.",
+    "The multi-year manufacturing project is projected to generate tens of thousands of construction and on-site operational jobs, providing scaled foundry capacity for artificial intelligence, high-performance computing, and mobile hardware."
+   ],
+   "why": "Massive expansions in advanced fabrication nodes directly influence global hardware availability, pricing, and infrastructure planning for deep learning workloads.",
+   "source": "News search",
+   "url": "https://finance.yahoo.com/technology/articles/tsmc-breaks-ground-fifth-arizona-122559300.html",
+   "published": "2026-12-08T04:25:00+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C83",
+   "section": "world",
+   "company": "Apple",
+   "category": "AI agents and coding tools",
+   "headline": "Apple could build an App Store for AI agents",
+   "dek": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
+   "detail": [
+    "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg’s Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into.",
+    "This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a “legacy approach to software.”",
+    "He says the HomeView is a perfect example of how the company is failing to be forward-thinking enough:",
+    "The HomeView would be considerably more interesting if it were built around AI agents, serving as an autonomous household manager capable of proactively providing users with relevant information throughout the day and getting things done on their behalf, in part by sensing what’s happening around it. Instead, the HomeView’s operating system is a mashup of iOS, tvOS and CarPlay, complete with a home screen grid of apps, widgets and iPhone-like touch app interfaces."
+   ],
+   "why": "",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "published": "2026-12-06T14:11:59-05:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C10",
+   "section": "india",
+   "company": "Anthropic",
+   "category": "NLP and language models",
+   "headline": "AIM Research Publishes the Indic Token Tax, a Benchmark of What Indian Languages Cost on AI Models",
+   "dek": "AIM Research benchmark: 19 AI tokenizer families on 12 Indian languages. Chariot Indic Shift 1.17x English, Param-1 7B 1.18x, GPT 1.84x, Claude 2.82x.",
+   "detail": [
+    "AIM Research benchmark: 19 AI tokenizer families on 12 Indian languages. Chariot Indic Shift 1.17x English, Param-1 7B 1.18x, GPT 1.84x, Claude 2.82x."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark",
+   "published": "2026-12-08T09:34:58+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C11",
+   "section": "india",
+   "company": "Mistral",
+   "category": "AI in science and healthcare",
+   "headline": "TCS Becomes First Systems Integrator to Build Solutions With Mistral's Crash AI",
+   "dek": "The collaboration will test whether physics AI can accelerate automotive engineering simulations, starting with vehicle crash performance and safety.",
+   "detail": [
+    "The collaboration will test whether physics AI can accelerate automotive engineering simulations, starting with vehicle crash performance and safety."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
+   "published": "2026-12-08T08:59:56+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C9",
+   "section": "india",
+   "company": "",
+   "category": "NLP and language models",
+   "headline": "Meesho Finds Its Data 'Genie' in Databricks",
+   "dek": "Genie handled over 1,40,000 queries in September, with monthly query volumes growing more than 140 times in less than six months.",
+   "detail": [
+    "Genie handled over 1,40,000 queries in September, with monthly query volumes growing more than 140 times in less than six months."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/meesho-finds-its-data-genie-in-databricks",
+   "published": "2026-12-08T10:46:12+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [],
+ "question": "How can multi-model routing and block-based text generation change the latency and hardware limits of running AI agents on single-GPU setups?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 9 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

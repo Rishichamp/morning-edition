@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-08",
+   "headline": "GitHub Copilot Fusion Dynamically Routes Coding Tasks Across Models",
+   "publishedAt": "2026-12-08T13:30:17.746016+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-08T13:30:18.909426+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-07",
    "headline": "DeepSeek outlines safety framework to hold back frontier open-weight models",
    "publishedAt": "2026-12-07T11:57:35.252097+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-11-24T12:46:38.337700+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-11-24T12:46:39.452124+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-11-23",
-   "headline": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-   "publishedAt": "2026-11-23T11:00:11.457530+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-11-23T11:00:12.756899+00:00",
    "test": false,
    "version": 2
   }

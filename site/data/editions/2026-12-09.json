@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-09",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Open-source models",
+  "headline": "Alibaba’s open Qwen4-35B-A3B model achieves fast local decoding on consumer GPUs",
+  "dek": "Alibaba’s 35-billion-parameter Mixture-of-Experts model hits up to 710 tokens per second on consumer graphics cards."
+ },
+ "brief": [
+  "Alibaba's open-weights Qwen4-35B-A3B model achieves 77 tokens per second locally on a 12 GB RTX 3060 GPU.",
+  "Cohere released Transcribe 2 and the 450M local model Nano for high-accuracy open-source speech recognition.",
+  "GitHub detailed Copilot Fusion's multi-model dynamic routing, which tops coding benchmarks while cutting execution costs."
+ ],
+ "stories": [
+  {
+   "id": "C70",
+   "section": "world",
+   "company": "",
+   "category": "Open-source models",
+   "headline": "Alibaba’s open Qwen4-35B-A3B model achieves fast local decoding on consumer GPUs",
+   "dek": "Alibaba’s 35-billion-parameter Mixture-of-Experts model hits up to 710 tokens per second on consumer graphics cards.",
+   "detail": [
+    "Alibaba's Qwen team released Qwen4-35B-A3B on 4 December 2026 under an Apache 2.0 licence. Benchmark results published on 8 December 2026 demonstrate local decoding speeds of 710 tokens per second on an Nvidia RTX 5090 and 77 tokens per second on a 12 GB RTX 3060. The tests used Magnitude 0.3.20 with a 4-bit quantized version of the model.",
+    "The model uses a Mixture-of-Experts architecture with 35 billion total parameters, of which roughly 3 billion are active for any given token. It features a native context window of 1 million tokens and accepts text, image, and video inputs.",
+    "Alternative test setups produced different speeds; single-stream decoding using SGLang with RadixArk DFlash2 speculative decoding reached approximately 512 tokens per second on the RTX 5090. The release includes support for llama.cpp, vLLM, SGLang, and MLX, targeting agentic coding and long-context work."
+   ],
+   "why": "High decoding throughput on consumer GPUs allows you to run long-context multimodal experiments locally without relying heavily on cloud budgets.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/alibaba-qwen4-710-tokens-rtx-5090/",
+   "published": "2026-12-08T09:47:00+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C64",
+   "section": "world",
+   "company": "",
+   "category": "Image, video and audio AI",
+   "headline": "Google DeepMind launches Nano Banana 3 image generation and editing model",
+   "dek": "The new model brings object isolation, multi-turn character consistency, and native layer splitting to image tools.",
+   "detail": [
+    "Google DeepMind has introduced Nano Banana 3, an image model engineered to provide fine-grained spatial control over visual creations. Users can isolate objects using taps or prompts, separate flat images into editable background, object, and text layers, and apply adaptive scene effects such as shifting shadows and realistic surface reflections.",
+    "The model supports exact hex-code recolouring, font restyling, transparent background exports, and multi-turn character consistency. It generates native 1K and 2K visual outputs with optional upscaling up to 4K and 8K.",
+    "To verify origin, all generated and edited media incorporates imperceptible SynthID watermarks and C2PA Content Credentials. Nano Banana 3 is rolling out across the Gemini app, Google AI Studio, Google Flow, the Gemini API, and platforms such as Adobe, Figma, Comfy, and Unreal Engine."
+   ],
+   "why": "Precise spatial object isolation and automatic image layering provide actionable architecture ideas for vision and editing workflows.",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "published": "2026-12-08T14:20:38+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C85",
+   "section": "world",
+   "company": "Cohere",
+   "category": "NLP and language models",
+   "headline": "Cohere releases open-source Transcribe 2 and lightweight Nano speech models",
+   "dek": "Cohere’s 2B parameter Transcribe 2 tops open ASR benchmarks, accompanied by a 450M parameter local variant.",
+   "detail": [
+    "Cohere released its 2-billion-parameter open-source speech recognition model Transcribe 2 alongside a 450-million-parameter distilled version called Nano on 7 December 2026. Transcribe 2 took top rank among open models on Hugging Face’s OpenASR leaderboard and outperformed commercial models such as ElevenLabs Scribe v3 under noisy and far-field conditions.",
+    "The architecture introduces word-level timestamps, automatic language detection, and dual output modes. Users can toggle between 'verbatim' mode for exact spoken text including fillers and 'clean' mode for auto-formatted text ready for document insertion.",
+    "The lightweight Nano model runs entirely locally on laptops and smartphones, eliminating cloud latency and privacy risks associated with transmitting voice data to external servers."
+   ],
+   "why": "Lightweight open-source models like Nano provide low-latency, privacy-focused voice interfaces that run locally on standard hardware.",
+   "source": "News search",
+   "url": "https://note.com/gifted_snail5503/n/nf88fcb2fe4a6?hl=en",
+   "published": "2026-12-07T22:08:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C94",
+   "section": "world",
+   "company": "Microsoft",
+   "category": "AI agents and coding tools",
+   "headline": "GitHub outlines Copilot Fusion architecture for cost-effective dynamic model routing",
+   "dek": "Copilot Fusion dynamically selects workflows, models, and reasoning efforts to top coding benchmarks efficiently.",
+   "detail": [
+    "GitHub has shared design details for Copilot Fusion, an agentic coding architecture that routes each step of a task to the most suitable model and reasoning level. On the Artificial Analysis Coding Agent Index, Copilot Fusion Max ranked first while operating at approximately one-third the cost of Claude Code with Claude Opus 5.5. On Terminal-Bench 4.1, it reached a 71.2% resolution rate.",
+    "The platform offers Standard, High, and Max effort levels. Depending on task requirements, it selects execution patterns including Cascade (where an efficient draft is verified by a judge model) and Critique (where multiple critics review drafts from a different model family).",
+    "To preserve prompt-cache stability across model switches, Copilot Fusion maintains a single root model to hold main context while judges and critics evaluate work separately. This approach achieved a 95% cache hit rate on benchmark index evaluations."
+   ],
+   "why": "Understanding agentic routing strategies and prompt-cache preservation is directly useful when building multi-model LLM pipelines.",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "published": "2026-12-07T16:54:29+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C38",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "Cloud and GPU access",
+   "headline": "AWS and Odyssey optimize real-time world model inference on Nvidia Blackwell",
+   "dek": "Engineering optimizations increased Odyssey-2 Max frame rates from 10.0 to 13.3 FPS in native precision on EC2 P6-B200.",
+   "detail": [
+    "AWS Forward Deployed Engineering collaborated with AI lab Odyssey to optimize inference for the Odyssey-2 Max diffusion world model on Nvidia B200 GPUs (Amazon EC2 P6-B200 instances). The model requires 6x more FLOPs per step than its predecessor and initially ran at 6.3 FPS on H100 GPUs, falling short of its 16 FPS real-time target.",
+    "Initial porting to B200 yielded 10.0 FPS due to kernel launch overheads causing 18% GPU idle time, missed layer-normalization fusions in Torch Compile, and unoptimized attention kernels.",
+    "By applying CUDA Graphs via Torch Compile 'reduce-overhead' mode (cutting idle time to 0.4%), enabling fused AdaLN kernels from SGLang Diffusion, and adopting FlashAttention-4, the team reduced end-to-end latency by 24.6% to reach 13.3 FPS in native precision. Subsequent Phase 2 work used MXFP8 kernels to achieve the final 16 FPS goal."
+   ],
+   "why": "Deep-dive GPU profiling and kernel optimizations such as CUDA Graphs and FlashAttention-4 directly apply to your work training and optimizing models on cloud GPUs.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+   "published": "2026-12-08T21:36:23+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C59",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "AI security and privacy",
+   "headline": "Anthropic updates policy to block Claude from cryptography-breaking research",
+   "dek": "Policy changes restrict Claude models from discovering new ways to break standard and post-quantum encryption algorithms.",
+   "detail": [
+    "Anthropic updated its usage policy to block Claude models (Opus 5.5, Fable 5.2, and Mythos 5.2) from developing new or improved methods to break cryptography. The safeguard targets attacks on widely used standard algorithms, post-quantum replacements, and secure communication protocol designs.",
+    "The decision follows recent disclosures that unreleased models from OpenAI and Anthropic discovered flaws in current cryptographic systems. Anthropic clarified that implementing standard encryption, non-cryptographic quantum algorithms, and fixing code bugs remain permitted.",
+    "The company noted that the safeguard might temporarily restrict non-violative mathematics or cryptographic design research, but stated it will refine the rules based on user feedback."
+   ],
+   "why": "Highlights evolving safety policies and restriction boundaries surrounding frontier AI model research capabilities.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "published": "2026-12-08T16:31:00-05:00",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C36",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Chips and hardware",
+   "headline": "Intel introduces Arc GPU Super series featuring 32GB VRAM",
+   "dek": "Intel revealed its Arc Super workstation graphics card with higher clock speeds and a 260W power budget.",
+   "detail": [
+    "Intel has launched its first Super-branded Arc GPU line, offering higher clock speeds, 32GB of VRAM, and a 260W power budget.",
+    "Final pricing details for the graphics card have not yet been announced. The full article contains further details."
+   ],
+   "why": "Higher VRAM capacities on workstation GPUs broaden options for running and fine-tuning larger deep learning models locally.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/news/other/nvidia-look-away-intel-just-launched-a-super-gpu-before-you-did/ar-AA2ja4Lt",
+   "published": "2026-12-08T22:32:00+00:00",
+   "full_article": false,
+   "n": 7
+  },
+  {
+   "id": "C88",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "Sophon-Realtime v2 introduces anchor-producer architecture for voice models",
+   "dek": "A single 27B parameter model balances instant streaming response with multi-second reasoning capabilities.",
+   "detail": [
+    "Researchers introduced Sophon-Realtime v2, a 27-billion-parameter full-duplex audio-language model running on a single GPU.",
+    "The architecture uses an anchor-producer division of labour: an anchor mechanism maintains continuous audio interaction with sub-second latency while an executive producer mechanism conducts deeper background reasoning over several seconds.",
+    "This design enables the system to evaluate when a user has finished speaking and compose complex answers without generating dead air."
+   ],
+   "why": "Architectures that decouple low-latency interaction from background reasoning offer practical solutions for real-time multimodal audio models.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.12517",
+   "published": "2026-12-07T19:00:00.000Z",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C79",
+   "section": "world",
+   "company": "AMD",
+   "category": "Robotics and embodied AI",
+   "headline": "AMD acquires robotics simulation startup Robotec.ai",
+   "dek": "AMD expands physical AI capabilities by buying Warsaw-based simulation and digital twin software developer.",
+   "detail": [
+    "AMD announced the acquisition of Robotec.ai on 7 December 2026 to expand its physical AI and robotics testing tooling. Based in Warsaw, Poland, Robotec.ai develops software linking open-source and commercial engines for digital twins, physics simulation, and hardware-in-the-loop testing.",
+    "The deal follows AMD's acquisition of World Labs in November 2026. The simulation software enables developers to test robotic control code on virtual AMD hardware configurations before committing to chip purchasing decisions.",
+    "Financial terms and employee numbers were not disclosed by AMD in the announcement."
+   ],
+   "why": "Demonstrates major chipmakers buying simulation software ecosystems to influence hardware choices in physical AI and robotics.",
+   "source": "News search",
+   "url": "https://247wallst.com/investing/2026/12/08/amd-is-betting-on-robots-and-self-driving-cars-with-robotec-ai-its-second-physical-ai-deal/",
+   "published": "2026-12-08T05:37:00+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C78",
+   "section": "world",
+   "company": "xAI",
+   "category": "Lawsuits and copyright",
+   "headline": "New York Times sues SpaceX alleging Grok copyright infringement",
+   "dek": "The newspaper files suit in federal court claiming Grok unlawfully regurgitates its copyrighted news articles.",
+   "detail": [
+    "The New York Times filed a lawsuit against SpaceX on 7 December 2026 in a San Francisco federal court, alleging that the Grok chatbot unlawfully used its copyrighted articles for model training and user queries.",
+    "The filing claims Grok reproduces verbatim passages or close paraphrases of Times coverage, which diverts site traffic and undermines subscription revenues.",
+    "This legal challenge follows previous copyright lawsuits brought by the Times against OpenAI, Microsoft, Perplexity, and Brave."
+   ],
+   "why": "Copyright precedent and web-scraping litigation directly impact dataset compilation standards for training models.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "published": "2026-12-08T06:35:34-05:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C72",
+   "section": "india",
+   "company": "Anthropic",
+   "category": "Benchmarks and leaderboards",
+   "headline": "AIM Research publishes Indic Token Tax benchmark across Indian languages",
+   "dek": "New research measures tokenization efficiency across 19 model families for 12 Indian languages.",
+   "detail": [
+    "AIM Research published the Indic Token Tax benchmark evaluating 19 tokenizer families across 12 Indian languages.",
+    "The report details token overhead relative to English, citing token multipliers such as 1.17x for Chariot Indic Shift, 1.18x for Param-1 7B, 1.84x for GPT, and 2.82x for Claude. The full article provides further details."
+   ],
+   "why": "Tokenizer efficiency data across Indian languages helps optimize context limits and API costs for Indic NLP work.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark",
+   "published": "2026-12-08T09:34:58+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C5",
+   "section": "india",
+   "company": "",
+   "category": "Chips and hardware",
+   "headline": "Mindgrove targets commercial chip shipments of Secure IoT SoC by March 2027",
+   "dek": "The IIT Madras-incubated startup expects to ship up to 500,000 microcontrollers in FY27.",
+   "detail": [
+    "Mindgrove Technologies, an IIT Madras-incubated fabless semiconductor startup, expects to start commercial volume shipments of its Secure IoT system-on-chip (SoC) between January and March 2027, according to CEO Shashwath TR. The company targets shipping 1.5 to 5 lakh (150,000 to 500,000) chips in FY27, with initial TSMC production runs ending this month.",
+    "Secure IoT is a microcontroller aimed at edge devices, smart locks, biometric hardware, robotics, and drones. Mindgrove is also prototyping a camera-focused Vision SoC targeted for market entry in early-to-mid 2027.",
+    "The startup recorded ₹6 Cr in income for FY26 via government Design Linked Incentive (DLI) reimbursements alongside a net loss of ₹9.8 Cr. Mindgrove has raised $10.3 million to date and maintains roughly 20 months of cash runway."
+   ],
+   "why": "Tracks commercial milestone progress within India's fabless semiconductor and edge hardware ecosystem.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/",
+   "published": "2026-12-09T13:43:38+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C12",
+   "section": "india",
+   "company": "Indian AI",
+   "category": "India AI and startups",
+   "headline": "BHASHINI partners with LIC for Indic language AI integration",
+   "dek": "Digital India BHASHINI Division will deploy speech and translation tech across insurance platforms.",
+   "detail": [
+    "The Digital India BHASHINI Division has partnered with the Life Insurance Corporation of India (LIC) to integrate speech recognition and language translation AI into insurance platforms.",
+    "The effort aims to lower regional language barriers across customer touchpoints. The full article contains further details."
+   ],
+   "why": "Illustrates institutional adoption of Indic speech and translation models in major public sector systems.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/bhashini-signs-mou-with-lic-to-bring-indic-language-ai-to-insurance",
+   "published": "2026-12-09T10:19:35+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "Alibaba’s open Qwen4-35B-A3B model achieves fast local decoding on consumer GPUs",
+   "update": "New local benchmarks show the open-weights Qwen4-35B-A3B model running at up to 710 tokens per second on an RTX 5090.",
+   "since": "2026-12-04",
+   "earlier": "Alibaba releases Qwen4-35B-A3B multimodal Mixture-of-Experts model with day-zero ecosystem support",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/alibaba-qwen4-710-tokens-rtx-5090/",
+   "story": "C70"
+  },
+  {
+   "headline": "GitHub outlines Copilot Fusion architecture for cost-effective dynamic model routing",
+   "update": "GitHub released full technical architecture details showing how Copilot Fusion's dynamic routing cuts costs while topping agentic coding benchmarks.",
+   "since": "2026-12-08",
+   "earlier": "GitHub Copilot Fusion Dynamically Routes Coding Tasks Across Models",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "story": "C94"
+  },
+  {
+   "headline": "Cohere releases open-source Transcribe 2 and lightweight Nano speech models",
+   "update": "Technical details reveal Transcribe 2 outperforms commercial APIs on OpenASR while Nano enables real-time local execution on laptops and phones.",
+   "since": "2026-12-08",
+   "earlier": "Cohere Launches Open-Source Transcribe 2 and Lightweight Nano",
+   "source": "News search",
+   "url": "https://note.com/gifted_snail5503/n/nf88fcb2fe4a6?hl=en",
+   "story": "C85"
+  }
+ ],
+ "question": "How will high decoding speeds on consumer GPUs change developer reliance on cloud APIs for real-time model inference?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.6-flash. 10 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

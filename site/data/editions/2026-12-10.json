@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-10",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "How to Run Alibaba Qwen 4 Locally on Your Mac Studio M4 Max",
+  "dek": "Host Alibaba Qwen 4 on a Mac Studio M4 Max using LM Studio or Ollama. Running local AI models with 64 GB of memory keeps financial data private."
+ },
+ "brief": [
+  "How to Run Alibaba Qwen 4 Locally on Your Mac Studio M4 Max",
+  "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+  "AlphaFold Kinome: Mapping the internal wiring of the cell"
+ ],
+ "stories": [
+  {
+   "id": "C39",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Model launches",
+   "headline": "How to Run Alibaba Qwen 4 Locally on Your Mac Studio M4 Max",
+   "dek": "Host Alibaba Qwen 4 on a Mac Studio M4 Max using LM Studio or Ollama. Running local AI models with 64 GB of memory keeps financial data private.",
+   "detail": [
+    "A 53-page PDF review put the new Alibaba Qwen 4 to work locally on a Mac Studio with M4 Max. The AI model can process your financial documents without uploading them to a cloud service, although internet searches still send requests outside your Mac. LM Studio helps you find models that fit your machine’s memory and provides a chat window to use them. Discover how model selection affects the experience and how to keep local document work separate from web research, as Klein Projects takes a closer look at the setup.",
+    "Alibaba released the open-weight Qwen4-35B-A3B on December 4, 2026, under the Apache 2.0 license.",
+    "Qwen4-35B-A3B has 35 billion parameters, approximately 3 billion active parameters and a native context length of 1,048,576 tokens.",
+    "The Mac Studio used for the local setup had 64GB of memory and, by the presenter’s figure, cost $3,599."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.geeky-gadgets.com/alibaba-qwen-4-mac-studio/",
+   "published": "2026-12-10T03:15:00+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C1",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "AI agents and coding tools",
+   "headline": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+   "dek": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two go",
+   "detail": [
+    "Building an AI agent is getting more streamlined. Governing one is not. Who approved this agent? What is it allowed to reach? Who can pause it, and who can stop it for good? And when the agent changes, does the approval still hold?",
+    "The answers matter because agents act. They summarize case records, sort incoming cases, and route documents, often with no person checking each step. Approval means little if nothing enforces it when the agent acts.",
+    "As Hyland, a content intelligence company, brings AI agents to its customers, it wanted those answers built in from the start. Hyland and Amazon Web Services (AWS) worked together to design, build, and test a prototype on Amazon Bedrock AgentCore, the service to build, connect, and optimize AI agents at scale with any framework and any model. In the prototype, AgentCore provided the enforcement points. AgentCore Gateway, a capability of Amazon Bedrock AgentCore, supplied the two checkpoints, a small interceptor function at each verified the agent’s approval, and Policy in Amazon Bedrock AgentCore (Policy in AgentCore) decided whether each call could run.",
+    "A person’s sign-in can’t answer those questions. It says who the person is, not which agent is acting on their behalf, or whether anyone approved what that agent is doing. So, the prototype gives each agent version a passport: a signed document that names the version, lists what it might do, and records who approved it."
+   ],
+   "why": "",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+   "published": "2026-12-10T17:02:23+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C18",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "AI in science and healthcare",
+   "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "dek": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "detail": [
+    "Our new model predicts how kinases switch proteins on and off to coordinate cellular decisions, helping deepen our understanding of disease",
+    "Today, we are introducing AlphaFold Kinome, our new molecular biology model that reveals life’s cellular messaging networks. One of biology's fundamental challenges is to uncover how cells interpret and respond to changing external conditions, like temperature or lack of food, and internal signals, like cell stress and DNA damage. Built on AlphaFold 3, AlphaFold Kinome predicts how a cell’s signaling enzymes — called kinases, and collectively known as the kinome — flip the molecular switches that coordinate its responses, helping us better understand how cells function and the mechanisms of diseases like cancer.",
+    "With EMBL’s European Bioinformatics Institute (EMBL-EBI), we are releasing more than 150 million kinase signaling predictions across six species — humans and five model organisms — in the AlphaFold Database, alongside an AlphaFold Kinome Science Skill for Google Antigravity.",
+    "Kinases act on target proteins by attaching chemical phosphate tags to specific sites. Right now, definitively confirming which kinase modifies a given protein requires a complex and time-consuming wet-lab assay. There is a faster, approximate route, which involves examining kinases one by one and testing them against short protein fragments, called peptides, from which kinase-protein interactions can be predicted."
+   ],
+   "why": "",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "published": "2026-12-10T13:59:25+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C21",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "Safety and alignment",
+   "headline": "Meet the man who designed Anthropic’s wild corporate structure",
+   "dek": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of ",
+   "detail": [
+    "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the company’s employees to override this entire system with a majority vote. All of this was designed to keep Anthropic’s safety mission from being swallowed by profit motives. And now that the company has gone public, we’re about to see if any of it can actually withstand the pressure.",
+    "Noah has a fascinating résumé for this kind of work. He started out in constitutional design, advising on the Iraqi and Tunisian constitutions. About a decade ago, he came up with the idea for Facebook’s Oversight Board, basically a Supreme Court for content moderation, while taking a bike ride in Silicon Valley. And if Noah sounds familiar, you might also recognize him from the first Trump impeachment hearings.",
+    "Noah thinks about companies the way most people think about governments: Who holds the power, and what stops them from abusing it? By his own admission, Anthropic’s setup is an experiment, and I really wanted to know whether it can actually hold up against investors, against the government, and against the founders themselves.",
+    "We also got into a much bigger question that I think a lot of you are asking right now: Why should anyone trust any of these institutions at all?"
+   ],
+   "why": "",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+   "published": "2026-12-10T10:00:00-05:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C22",
+   "section": "world",
+   "company": "",
+   "category": "NLP and language models",
+   "headline": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "dek": "",
+   "detail": [
+    "Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on every test set of the Open ASR Leaderboard, and TranscribePsy2-250M-EU-sub, a 254M model for eight languages that makes a quarter fewer errors than the first generation at the same size. Both run on phones, laptops and workstations as GGUF (0.6B, 250M-EU-sub) with qvac-fabric-speech.cpp, and on GPUs in PyTorch or TensorRT through fast-gpu-asr.",
+    "Two models, one family. TranscribePsy2-0.6B covers 25 European languages; TranscribePsy2-250M-EU-sub covers the 8 languages of Multilingual LibriSpeech at 254M parameters. Both run on phones, laptops and workstations as GGUF, and on GPUs through NVIDIA NeMo or TensorRT (fast-gpu-asr).",
+    "TranscribePsy2-0.6B beats Parakeet-TDT-0.6B-v3 on all 25 Open ASR Leaderboard test sets, with 19% fewer errors in English and 17% fewer in the multilingual track, and makes 20% fewer errors on average across the 24 languages of Common Voice test sets, at the same size and speed.",
+    "TranscribePsy2-250M-EU-sub beats the previous generation on all 25 test sets, with 27% fewer errors in English and 25% fewer in the multilingual track, at the same size."
+   ],
+   "why": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "published": "2026-12-10T09:18:08+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C25",
+   "section": "world",
+   "company": "xAI",
+   "category": "Lawsuits and copyright",
+   "headline": "The New York Times sues SpaceX AI unit over Grok training data",
+   "dek": "The New York Times sued SpaceX Super Intelligence over Grok, seeking billions in damages and destruction of models trained on its articles.",
+   "detail": [
+    "The newspaper wants damages and a court order to destroy Grok models it says were built on its journalism.",
+    "The New York Times has sued SpaceX Super Intelligence LLC, the SpaceX subsidiary formerly known as xAI, over how Elon Musk’s Grok chatbot uses Times articles.",
+    "The paper wants money, and it also wants a judge to order the destruction of the AI models trained on its work.",
+    "The case was filed on December 7, 2026, in the US District Court for the Northern District of California, under docket number 5:26-cv-15533."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/new-york-times-sues-spacex-grok-ai/",
+   "published": "2026-12-10T07:58:00+00:00",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C69",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "Safety and alignment",
+   "headline": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "dek": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "detail": [
+    "People use ChatGPT to find information, think through problems, and get things done. We’re continuing to build safeguards that better account for the context of these wide-ranging conversations and help us respond more effectively when they raise concerns about harm. Today, we’re sharing details about new interventions in ChatGPT that help interrupt potentially harmful interactions earlier, including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access.",
+    "Our recent update on community safety outlined improvements that help ChatGPT respond more carefully to signs of possible violence. We also previewed plans for these interventions, which are designed to interrupt concerning behavioral patterns earlier, reinforce safety boundaries, and encourage safer next steps. They allow us to intervene at different points in a person’s interactions with ChatGPT and work alongside our existing safeguards, including model refusals, account deactivation, and referrals to law enforcement.",
+    "We developed these interventions in partnership with Moonshot⁠(opens in a new window), an organization focused on online safety and violence prevention, drawing on internal expertise in violence threat assessment and input from outside specialists.",
+    "We are introducing automated, in-chat warnings for situations where a person appears to be fixated on violence. These warnings can complement the model’s refusals and give the person a chance to change course."
+   ],
+   "why": "",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published": "2026-12-09T18:00:00+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C85",
+   "section": "world",
+   "company": "AMD",
+   "category": "Robotics and embodied AI",
+   "headline": "AMD makes second physical AI deal, acquires Robotec.ai",
+   "dek": "Advanced Micro Devices (NASDAQ:AMD) is making a calculated move to win influence over which chips go into robots and cars.",
+   "detail": [
+    "Quantum upgrade must not hand Satoshi’s coins to miners, Star Xu says 16 minutes ago News",
+    "Broadridge puts real stock ownership on-chain as Wall Street watches 2 hours ago News",
+    "Anthropic bans Claude users from developing new ways to break cryptography 9 hours ago Tech",
+    "Google launches Nano Banana 3 with editable layers for pro workflows 10 hours ago News"
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.cryptopolitan.com/amd-makes-second-physical-ai-deal-acquires-robotec-ai/",
+   "published": "2026-12-09T01:25:00+00:00",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C92",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+   "dek": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B",
+   "detail": [
+    "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and cura"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.15097",
+   "published": "2026-12-08T19:00:00.000Z",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C112",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "MLOps and infrastructure",
+   "headline": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+   "dek": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore a",
+   "detail": [
+    "Enterprise teams spend hours each day searching through lengthy technical manuals, compliance documents, and image-heavy engineering reports. Consider a 200-page document full of technical diagrams. Engineers need information buried deep inside it, and getting to that information takes manual effort that scales with page count. Conversational document agents help, but conventional implementations re-download, re-extract, re-render, and re-invoke vision models on every follow-up question, even when the document has not changed. By the third or fourth question in a session, each turn adds 5–12 seconds of redundant processing on content the agent already analyzed.",
+    "This post walks through a multi-tiered cache architecture built on Amazon Bedrock AgentCore, a platform to build, connect, and optimize agents at scale, with any framework or model and Amazon ElastiCache that alleviates that repeated work. We process each document once, cache every layer of extracted content, and serve it back on every subsequent turn. In our internal tests, follow-up response times dropped from 3–12 seconds to under 1 millisecond, a targeted question used about one-ninth of the image payload, and sub-millisecond cache reads replaced a 5–6 second vision call, with cost per turn falling as the conversation went on. Your results may vary.",
+    "A conventional document agent runs the same pipeline on every turn, regardless of whether the document changed. For enterprise users running 5–20 question sessions over the same document, four operations repeat on every single question:",
+    "File re-download — raw document fetched from Amazon Simple Storage Service (Amazon S3) on each turn. Tens of megabytes transferred repeatedly for the same unchanged file. Cost: 800–3,000 ms per turn."
+   ],
+   "why": "",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "published": "2026-12-07T17:08:31+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C26",
+   "section": "india",
+   "company": "Indian AI",
+   "category": "India AI and startups",
+   "headline": "Chariot Open-Sources Indic Shift to Reduce Token Use Across 22 Indian Languages",
+   "dek": "Chariot, empanelled under the IndiaAI Mission, has open-sourced the tokenizer to make AI models more efficient when processing Indian languages.",
+   "detail": [
+    "Chariot, empanelled under the IndiaAI Mission, has open-sourced the tokenizer to make AI models more efficient when processing Indian languages."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages",
+   "published": "2026-12-10T07:45:51+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C32",
+   "section": "india",
+   "company": "OpenAI",
+   "category": "APIs, pricing and developer updates",
+   "headline": "Google Brings OpenAI and Anthropic’s Models to Gemini Agent",
+   "dek": "The rollout also introduces minis, which can handle individual and team responsibilities and operate as extensions of an employee’s Gemini agent.",
+   "detail": [
+    "The rollout also introduces minis, which can handle individual and team responsibilities and operate as extensions of an employee’s Gemini agent."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent",
+   "published": "2026-12-10T06:02:30+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C78",
+   "section": "india",
+   "company": "Indian AI",
+   "category": "India AI and startups",
+   "headline": "BHASHINI Partners With LIC to Bring Indic Language AI to Insurance",
+   "dek": "The Digital India BHASHINI Division will explore speech and translation technologies across LIC's platforms to reduce language barriers in insurance.",
+   "detail": [
+    "The Digital India BHASHINI Division will explore speech and translation technologies across LIC's platforms to reduce language barriers in insurance."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/bhashini-signs-mou-with-lic-to-bring-indic-language-ai-to-insurance",
+   "published": "2026-12-09T10:19:35+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [],
+ "question": "Which of today's stories will you look into further?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 10 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

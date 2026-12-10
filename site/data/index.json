@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-10",
+   "headline": "How to Run Alibaba Qwen 4 Locally on Your Mac Studio M4 Max",
+   "publishedAt": "2026-12-10T17:05:23.582107+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-10T17:05:25.230060+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-09",
    "headline": "Alibaba’s open Qwen4-35B-A3B model achieves fast local decoding on consumer GPUs",
    "publishedAt": "2026-12-09T15:15:59.080864+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-11-26T11:15:26.888558+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-11-26T11:15:28.065619+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-11-25",
-   "headline": "OpenAI details intrinsic protein design capabilities in GPT-6 model family",
-   "publishedAt": "2026-11-25T11:32:02.979730+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-11-25T11:32:04.009600+00:00",
    "test": false,
    "version": 2
   }

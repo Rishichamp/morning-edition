@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-11",
+   "headline": "AWS previews Claude Managed Agents to run autonomous loops in Bedrock",
+   "publishedAt": "2026-12-11T18:29:54.815783+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-11T18:29:55.920260+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-10",
    "headline": "How to Run Alibaba Qwen 4 Locally on Your Mac Studio M4 Max",
    "publishedAt": "2026-12-10T17:05:23.582107+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-11-27T11:06:05.541936+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-11-27T11:06:07.392319+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-11-26",
-   "headline": "GPT-6 Models Demonstrate Intrinsic Protein-Design Capabilities via Reasoning",
-   "publishedAt": "2026-11-26T11:15:26.888558+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-11-26T11:15:28.065619+00:00",
    "test": false,
    "version": 2
   }

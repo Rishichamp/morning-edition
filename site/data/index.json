@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-12",
+   "headline": "OpenAI introduces GPT-6.3 Astra model with native audio and video tokenization",
+   "publishedAt": "2026-12-12T17:11:50.601105+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-12T17:11:51.708614+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-11",
    "headline": "AWS previews Claude Managed Agents to run autonomous loops in Bedrock",
    "publishedAt": "2026-12-11T18:29:54.815783+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-11-28T10:45:38.212863+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-11-28T10:45:39.246964+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-11-27",
-   "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "publishedAt": "2026-11-27T11:06:05.541936+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-11-27T11:06:07.392319+00:00",
    "test": false,
    "version": 2
   }

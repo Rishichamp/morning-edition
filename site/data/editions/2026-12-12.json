@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-12",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "OpenAI introduces GPT-6.3 Astra model with native audio and video tokenization",
+  "dek": "OpenAI has launched GPT-6.3 Astra, featuring direct audio and video token processing, persistent execution mode, and a 3x usage limit increase."
+ },
+ "brief": [
+  "OpenAI introduced GPT-6.3 Astra with direct audio-visual tokenization and a multi-hour persistent execution mode.",
+  "Chariot open-sourced Indic Shift, reducing token usage across 22 Indian languages by up to 5x over Llama 3.1.",
+  "AWS detailed the dual-zone architecture and IAM permission controls for Claude Managed Agents on Bedrock."
+ ],
+ "stories": [
+  {
+   "id": "C19",
+   "section": "world",
+   "company": "",
+   "category": "Model launches",
+   "headline": "OpenAI introduces GPT-6.3 Astra model with native audio and video tokenization",
+   "dek": "OpenAI has launched GPT-6.3 Astra, featuring direct audio and video token processing, persistent execution mode, and a 3x usage limit increase.",
+   "detail": [
+    "OpenAI has released GPT-6.3 Astra, a flagship foundation model designed to solve complex multi-domain problems across coding, visual design, and engineering. The model sets higher benchmark scores on Terminal-Bench 4.1 compared to Gemini 4 Neon and Claude Fable 5.2, while operating at one-tenth of Fable's cost per task. OpenAI has expanded ChatGPT Plus, Pro, and Business usage caps by three times over GPT-6.2 Astra and boosted API serving speeds by 25%.",
+    "For the first time, Astra processes motion and sound directly as tokens rather than relying on external transcription tools or static image extraction. This direct encoding allows the model to perceive changes in speaker tone, ambient audio, and visual movement within video streams. OpenAI demonstrated this capability by having Astra process single-camera tennis footage and reconstruct the ball trajectory in three dimensions.",
+    "In addition, OpenAI introduced a persistent mode in Codex and the Responses API, allowing Astra to run autonomously for hours or over a day on single tasks. On coding benchmarks, the model reached 89.6% on the Vals AI Code Migration benchmark and was demonstrated converting DirectX and Vulkan graphics shaders to Apple Metal code. It also supports 3D visual understanding for engineering tasks such as converting 3D models into technical drawings."
+   ],
+   "why": "Native video tokenization and persistent execution modes offer new capabilities for training and executing multimodal computer vision workflows.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C23",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "AI agents and coding tools",
+   "headline": "AWS details architecture for Claude Managed Agents preview on Amazon Bedrock",
+   "dek": "Amazon Web Services has detailed its managed infrastructure for running long-running autonomous Claude agents within Amazon Bedrock.",
+   "detail": [
+    "Amazon Web Services has published structural details for its preview of Claude Managed Agents on Amazon Bedrock, which was first announced on 1 December. The service manages the iterative agent loop, session memory, and sandboxing infrastructure, removing the need for developers to maintain custom orchestration code.",
+    "The platform separates operations into two distinct zones: an AWS-managed service zone that executes the agent loop and calls Claude models, and a customer-controlled environment where tools are run. Tool execution can take place inside isolated Amazon Bedrock AgentCore runtime containers or on user-managed compute instances such as Amazon EC2, EKS, or local machines.",
+    "Security and access permissions are managed using AWS IAM roles tagged with ManagedAgentsExecutionRole. The system supports prompt caching, outbound-only connections for tool runners, and PrivateLink networking to maintain account-level data isolation during autonomous agent sessions."
+   ],
+   "why": "Understanding managed agent infrastructure helps when designing scalable and isolated execution loops for autonomous deep learning tasks.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "published": "2026-12-11T16:12:47+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C98",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Research papers",
+   "headline": "Researchers introduce Qwen-SVG framework for code-based multimodal generation",
+   "dek": "A new research paper proposes executable code as a shared representation across vision, language, and audio models.",
+   "detail": [
+    "A paper published on Hugging Face introduces Qwen-SVG, a framework that uses executable code as a shared representation across language, visual, and audio domains. The approach aims to bridge the semantic gap between explicit text semantics and continuous visual or acoustic representations.",
+    "The authors argue that code elements provide explicit semantic structure that can unify multimodal processing better than compressed latent representations. The full paper provides further details on the specific architecture and benchmark evaluations."
+   ],
+   "why": "Exploring unified code representations offers practical insights into bridging vision and audio modalities within multimodal deep learning research.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "published": "2026-12-08T19:00:00.000Z",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C94",
+   "section": "world",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "Code as Pixels paper explores language model programs for image diffusion control",
+   "dek": "Researchers present Code as Pixels, using language model programs to improve spatial layout and text control in diffusion models.",
+   "detail": [
+    "A Hugging Face paper titled Code as Pixels addresses spatial and text rendering limitations in image diffusion and flow-matching models. The authors propose using language model programs to construct scene layouts and geometry prior to pixel rendering.",
+    "The paper contrasts program-based layout control against traditional latent space steering methods, which often struggle with exact glyph rendering and spatial coordinates. The full paper contains complete implementation details and benchmark comparisons."
+   ],
+   "why": "Programmatic layout control provides computer vision researchers with structured alternatives for steering geometry in generative image models.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.17346",
+   "published": "2026-12-09T19:00:00.000Z",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C93",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "MiDiVLA framework pretrains vision-language-action models from unlabelled web video",
+   "dek": "Researchers propose MiDiVLA to learn multi-scale latent actions from web videos for robotic manipulation without manual teleoperation.",
+   "detail": [
+    "A paper titled MiDiVLA introduces a pretraining framework for vision-language-action (VLA) models using unlabelled internet videos. The method addresses the data bottleneck in robotic manipulation caused by reliance on teleoperated trajectories.",
+    "MiDiVLA models decoupled dynamics across multiple quantization scales based on findings that action information spans multiple representations. The full paper provides complete empirical results and training specifications."
+   ],
+   "why": "Learning latent action dynamics directly from unlabelled video is highly relevant for training vision-language-action models without teleoperation data.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.16918",
+   "published": "2026-12-09T19:00:00.000Z",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C57",
+   "section": "world",
+   "company": "",
+   "category": "Open-source models",
+   "headline": "Nvidia details open datasets and verification pipeline behind Nemotron foundation models",
+   "dek": "Nvidia has published details on 72 open training datasets and synthetic generation checks behind its Nemotron 3 and 3.5 model families.",
+   "detail": [
+    "Nvidia has detailed the open training datasets behind its Nemotron 3 and 3.5 foundation model families, including 72 datasets available on Hugging Face. The model family achieved scores of 83 out of 100 on the Artificial Analysis Openness Index, and Mozilla highlighted Nemotron as the only model family in a September 2026 review to release training data.",
+    "The released corpus includes the 9.1-trillion-token Nemotron-CC dataset used in pretraining Nemotron 3 Ultra, alongside specialized sets for code, STEM reasoning, and law. Post-training datasets released in the Nemotron-Post-Training collection cover supervised fine-tuning and reinforcement learning prompt blends created using NeMo Gym, with 338,000 prompts published across seven blends for Nemotron 3 Ultra.",
+    "Nvidia generates synthetic training data using teacher models such as DeepSeek, GLM, Kimi, Mistral, Qwen, and internal Nemotron models, while Nemotron 3.5 Bolt E4B builds on Google's Gemma model. Generated data undergoes structural filters, automated compiler and numerical verifications, and targeted content filtering before model training. Nvidia also outlined a 26 billion dollar five-year investment plan focused largely on open model development."
+   ],
+   "why": "Access to 72 open pretraining and fine-tuning datasets provides useful resources for fine-tuning open models on single GPU setups.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "published": "2026-12-10T19:15:09+00:00",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C66",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "Safety and alignment",
+   "headline": "Google updates SynthID Detector with C2PA support and Verify AI API launch",
+   "dek": "Google has expanded SynthID Detector to verify C2PA Content Credentials and made its Cloud Verify AI API generally available.",
+   "detail": [
+    "Google has updated its SynthID Detector tool to check uploaded images, videos, and audio for C2PA Content Credentials alongside invisible SynthID watermarks. The tool incorporates watermarking standards from Google and industry partners including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen.",
+    "Additionally, Google Cloud announced the general availability of its Verify AI API for images, which combines C2PA credential detection with general AI image detection into a single endpoint.",
+    "Google also noted that its Playground environment is expanding to additional countries and languages, while Search Live is adding visual responses for voice interactions."
+   ],
+   "why": "Media verification APIs and watermarking standards are increasingly essential when building computer vision systems that detect synthetic media.",
+   "source": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "published": "2026-12-10T17:00:00+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C11",
+   "section": "world",
+   "company": "Intel",
+   "category": "Chips and hardware",
+   "headline": "GUNNIR showcases Intel Arc Pro B70 MXM graphics module for workstation mini-PCs",
+   "dek": "GUNNIR has revealed a compact MXM form factor module featuring Intel's Arc Pro B70 workstation GPU for edge AI and mini-PCs.",
+   "detail": [
+    "At the 2026 Intel AI and Workstation Innovation Conference in China, GUNNIR demonstrated an MXM (Mobile PCI Express Module) graphics module based on Intel's top-tier Battlemage workstation GPU, the Arc Pro B70. The module targets space-constrained deployments such as compact workstations, edge AI systems, embedded vision, and mobile workstations.",
+    "The desktop version of the Arc Pro B70 incorporates the full BMG-G31 GPU with 32 Xe2 cores, 256 XMX engines, and 32GB of GDDR6 ECC VRAM over a 256-bit bus, supplying up to 367 INT8 TOPS and 608 GB/s memory bandwidth. GUNNIR displayed the B70 MXM design alongside B50, B60, and B65 MXM variants.",
+    "GUNNIR also showcased complete compact workstations fitted with Arc Pro B60 and B70 graphics intended for local AI inference and video processing. Clock speeds, board power limits, pricing, and release dates for the B70 MXM module have not yet been announced."
+   ],
+   "why": "High-VRAM compact GPU form factors provide potential hardware configurations for local deep learning inference and edge computer vision.",
+   "source": "News search",
+   "url": "https://videocardz.com/newz/intels-big-battlemage-goes-mobile-gunnir-reveals-arc-pro-b70-mxm-form-factor-for-its-mini-pcs",
+   "published": "2026-12-12T06:15:00+00:00",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C48",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Policy and regulation",
+   "headline": "Nvidia proposes cloud ownership framework to maintain control over advanced AI hardware exports",
+   "dek": "Nvidia CEO Jensen Huang has presented a proposal to US lawmakers requiring licensing and user checks on Vera Rubin systems.",
+   "detail": [
+    "Nvidia Chief Executive Officer Jensen Huang has proposed an export control overhaul to US lawmakers covering the company's upcoming Vera Rubin hardware systems. Under the proposal, Nvidia would retain ownership of hosted cloud hardware.",
+    "The plan includes provisions for user identification verification, regular equipment inspections, and government licensing requirements. The full snippet provides limited additional details on implementation timelines or legislative feedback."
+   ],
+   "why": "Tracking hardware export proposals helps anticipate future cloud GPU availability and licensing compliance requirements.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/news/other/nvidia-floats-chip-export-overhaul-that-would-keep-its-newest-ai-systems-under-its-control/ar-AA2jlQ75",
+   "published": "2026-12-11T03:45:08+00:00",
+   "full_article": false,
+   "n": 9
+  },
+  {
+   "id": "C49",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "AI security and privacy",
+   "headline": "Mozilla identifies 146 Firefox security vulnerabilities using GPT-6 Cyber agent pipeline",
+   "dek": "Mozilla built an agentic testing workflow around OpenAI's GPT-6 Cyber that uncovered 146 bugs in the Firefox browser codebase.",
+   "detail": [
+    "Mozilla built an automated agentic workflow using OpenAI's GPT-6 Cyber model to audit the Firefox browser codebase over a three-week testing period. The system discovered 146 security vulnerabilities, including 17 high-severity bugs, inside code that had undergone decades of conventional security testing.",
+    "The orchestration pipeline uses a thin Python wrapper around the Codex SDK, placing each audit target inside an isolated virtual machine equipped with Firefox source code and Mozilla fuzzing tools. A two-stage verification process uses a primary agent to hypothesize and trigger deterministic crashes, followed by a secondary agent that validates the crash source and severity to eliminate false positives.",
+    "The pipeline also generates candidate patches and test cases for review by human browser engineers. Mozilla applied this system to run variant scans on 198 targets derived from 2023 security fixes, yielding 14 new bugs, and noted that earlier findings from OpenAI helped patch vulnerabilities prior to the 2026 Pwn2Own competition."
+   ],
+   "why": "Demonstrates how combining LLM agents with deterministic verifiers can automate complex software engineering and security auditing tasks.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11T00:00:00+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C80",
+   "section": "india",
+   "company": "Indian AI",
+   "category": "India AI and startups",
+   "headline": "Chariot open-sources Indic Shift tokenizer to lower token usage across 22 Indian languages",
+   "dek": "Indian AI research lab Chariot has released Indic Shift, a shared phonetic tokenizer designed to optimize Indic language processing.",
+   "detail": [
+    "Chariot, an Indian foundation model startup selected under the IndiaAI Mission, has open-sourced its Indic Shift tokenizer under the Apache 2.0 licence. The tool is available on GitHub and Hugging Face to reduce the token overhead associated with processing India's 22 scheduled languages.",
+    "Indic Shift maps shared phonetic units across 10 Brahmic scripts while storing a script marker to ensure bit-for-bit lossless text restoration. On the IN22-Gen benchmark, the 262K vocabulary version averaged 1.73 tokens per word across 22 languages, consuming 50% fewer tokens than Gemma 4, 2.5 times fewer than GPT o200k, and 5 times fewer than Llama 3.1.",
+    "The company released two versions—indic-shift-262k and indic-shift-131k—which can be installed via PyPI. In baseline evaluations, models trained with Indic Shift outperformed Gemma 4 tokenizer baselines across Indic languages, English, and code under equal compute allocations."
+   ],
+   "why": "Lowering Indic token counts directly reduces token tax, context window consumption, and API costs for NLP and multimodal projects in India.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages",
+   "published": "2026-12-10T07:45:51+00:00",
+   "full_article": true,
+   "n": 11
+  },
+  {
+   "id": "C17",
+   "section": "india",
+   "company": "AMD",
+   "category": "India AI and startups",
+   "headline": "Instinct launches standalone apps amid WhatsApp Meta restrictions",
+   "dek": "Personal AI assistant Instinct has released dedicated mobile applications after Meta moved to restrict third-party AI agents on WhatsApp.",
+   "detail": [
+    "Personal AI assistant platform Instinct has launched a live Android app and initiated a gradual iOS rollout after Meta moved to restrict third-party AI agents on WhatsApp starting 14 January 2027. Meta's decision coincides with the planned launch of its native assistant, Muse.",
+    "Instinct CEO Noah Shinn confirmed that the assistant is expanding to Rich Communication Services (RCS) on Android in the United States, alongside existing support on Telegram and Signal. Due to local regulatory interventions, Instinct will remain accessible via WhatsApp in Europe, Brazil, and Turkey.",
+    "The restrictions are expected to affect Indian users where WhatsApp is dominant, forcing them to transition to Instinct's standalone app or alternative messaging services. Industry commentators noted that Meta's actions could attract antitrust scrutiny from the Competition Commission of India (CCI)."
+   ],
+   "why": "Highlights platform reliance risks when building consumer AI agents on third-party messaging ecosystems.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/",
+   "published": "2026-12-11T21:33:05+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C13",
+   "section": "india",
+   "company": "Amazon / AWS",
+   "category": "India AI and startups",
+   "headline": "TCS launches agentic AI system for competitive market analysis in US health insurance",
+   "dek": "Tata Consultancy Services has introduced TCS Payer Competitive Intelligence, an agentic AI system targeting health insurance plan analysis.",
+   "detail": [
+    "Tata Consultancy Services (TCS) demonstrated a multi-agent AI system named TCS Payer Competitive Intelligence at AWS re:Invent 2026. The platform assists US healthcare insurance providers in evaluating competing Medicare Advantage, Medicaid, and Part D plan offerings.",
+    "The system ingests 20 years of historical government health plan data and real-time market signals across enrollment, ratings, and policy updates. TCS stated that multi-agent automation reduces landscape analysis times from two to three weeks down to minutes, replacing manual spreadsheet compilation during the Annual Enrollment Period.",
+    "The tool features a HIPAA-ready architecture that delivers source citations, confidence scores, and audit logs for review by health plan analysts."
+   ],
+   "why": "Enterprise adoption of multi-agent architectures in domain-specific workflows illustrates growing industry deployment patterns.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+   "published": "2026-12-12T02:16:30+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "GUNNIR showcases Intel Arc Pro B70 MXM graphics module for workstation mini-PCs",
+   "update": "GUNNIR has demonstrated an MXM mobile form factor version of Intel's Arc Pro B70 GPU for compact workstations.",
+   "since": "2026-12-11",
+   "earlier": "Intel Arc Pro B70 workstation card reviewed for local AI inference",
+   "source": "News search",
+   "url": "https://videocardz.com/newz/intels-big-battlemage-goes-mobile-gunnir-reveals-arc-pro-b70-mxm-form-factor-for-its-mini-pcs",
+   "story": "C11"
+  },
+  {
+   "headline": "AWS details architecture for Claude Managed Agents preview on Amazon Bedrock",
+   "update": "AWS published technical details on the managed architecture and IAM security boundaries for Claude Managed Agents on Bedrock.",
+   "since": "2026-12-11",
+   "earlier": "AWS previews Claude Managed Agents to run autonomous loops in Bedrock",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "story": "C23"
+  },
+  {
+   "headline": "Nvidia details open datasets and verification pipeline behind Nemotron foundation models",
+   "update": "Nvidia detailed its synthetic data generation checks and open dataset composition across the Nemotron 3 and 3.5 model families.",
+   "since": "2026-12-11",
+   "earlier": "Nvidia open-sources 72 training datasets behind Nemotron 3 and 3.5",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "story": "C57"
+  }
+ ],
+ "question": "How will native multimodal tokenization in models like GPT-6.3 Astra alter traditional pipeline architectures in computer vision?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.6-flash. 12 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

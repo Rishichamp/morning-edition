@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-13",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "OpenAI releases GPT-6.3 Astra with direct audio and motion perception",
+  "dek": "OpenAI has launched GPT-6.3 Astra, tokenising sound directly, speeding up serving, and adding persistent autonomous execution."
+ },
+ "brief": [
+  "OpenAI introduced GPT-6.3 Astra with direct sound and video tokenisation and extended persistent mode execution.",
+  "Nvidia open-sourced 72 datasets behind Nemotron 3 and 3.5, spanning pretraining, SFT, and NeMo Gym blends.",
+  "GUNNIR demonstrated an MXM module based on Intel's 32GB Arc Pro B70 for compact edge workstations."
+ ],
+ "stories": [
+  {
+   "id": "C27",
+   "section": "world",
+   "company": "",
+   "category": "Model launches",
+   "headline": "OpenAI releases GPT-6.3 Astra with direct audio and motion perception",
+   "dek": "OpenAI has launched GPT-6.3 Astra, tokenising sound directly, speeding up serving, and adding persistent autonomous execution.",
+   "detail": [
+    "OpenAI has introduced GPT-6.3 Astra, its latest flagship frontier model targeting coding, visual design, and professional engineering. On Terminal-Bench 4.1, the model scores higher than Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable's cost per task. In the API, standard and fast serving modes are 25 percent faster, while ChatGPT Plus, Pro, and Business tiers receive three times the usage limit compared to GPT-6.2 Astra.",
+    "Astra can perceive motion and sound directly as tokens rather than relying on tools to extract frames or transcribe speech. This enables it to align audio cues with visual action and compress video frames together to lower token costs. OpenAI demonstrated this capability by having the model track racket hits and player movement in a single-angle tennis clip to reconstruct the ball trajectory in three dimensions.",
+    "The model also introduces persistent mode within Codex and the Responses API, allowing it to run independently on complex tasks for hours or more than a day. In technical benchmarks, it scored 89.6 percent on the Vals AI Code Migration test, translating graphics shaders across APIs with single prompts, and showed improved performance across 3D visual understanding and circuit board design."
+   ],
+   "why": "The shift to native audio-visual tokenisation and video compression methods provides direct insight into where frontier multimodal computer vision architectures are heading.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C30",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "AI agents and coding tools",
+   "headline": "AWS details architecture for Claude Managed Agents on Amazon Bedrock",
+   "dek": "Amazon Bedrock has previewed Claude Managed Agents, providing managed execution loops, session state, and sandboxed runtimes.",
+   "detail": [
+    "Amazon Web Services has detailed the architecture for its preview of Claude Managed Agents on Amazon Bedrock, which was initially announced on 1 December. The service manages the cyclic agent loop, session memory, and tool execution orchestration for Claude, removing the need for developers to maintain custom infrastructure between discrete API calls.",
+    "The system splits operational responsibilities across two zones: a managed AWS service that handles agent logic and model calls, and an environment in the customer's domain that executes tools. Tool runners can either execute within managed, isolated containers on the Amazon Bedrock AgentCore runtime or across user-controlled compute such as Amazon EC2, Amazon ECS, or local machines.",
+    "The platform supports integrated prompt caching, session persistence across multiple interactions, and mid-run interruption or steering. Access control and execution parameters are handled directly via AWS Identity and Access Management roles, with tool connections secured using AWS PrivateLink."
+   ],
+   "why": "Understanding how Bedrock manages container sandboxing and agent loops helps in architecting reliable long-running autonomous workflows without managing raw session state.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "published": "2026-12-11T16:12:47+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C65",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "AI security and privacy",
+   "headline": "Google expands SynthID Detector and launches Verify AI API",
+   "dek": "Google's SynthID Detector now checks C2PA Content Credentials, alongside the general availability of the Verify AI API.",
+   "detail": [
+    "Google AI has updated its SynthID Detector to inspect uploaded images, video, and audio for C2PA Content Credentials alongside SynthID digital watermarks. Watermarks supported include those from Google and its partners, which comprise OpenAI, NVIDIA, Kakao, Apple, and newly joined HeyGen.",
+    "Alongside the detector update, Google Cloud has made its Verify AI API generally available for images. The API combines C2PA credential checking and broader AI image detection within a single interface.",
+    "Google also noted that its Playground environment is expanding to additional languages and countries, while Search Live has introduced visual responses during voice interactions."
+   ],
+   "why": "This signals standardisation around provenance verification and watermarking for synthetic media, a crucial domain in computer vision deployment.",
+   "source": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "published": "2026-12-10T17:00:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C20",
+   "section": "world",
+   "company": "Intel",
+   "category": "Chips and hardware",
+   "headline": "GUNNIR displays Intel Arc Pro B70 MXM module for compact workstations",
+   "dek": "GUNNIR has revealed an MXM form-factor module using Intel's Arc Pro B70 Battlemage GPU for edge AI and mini-PCs.",
+   "detail": [
+    "Hardware manufacturer GUNNIR presented a Mobile PCI Express Module (MXM) implementation of Intel's Arc Pro B70 GPU at the 2026 Intel AI and Workstation Innovation Conference in China. The design brings Intel's primary Battlemage workstation processor to compact systems that cannot accommodate standard PCIe expansion cards.",
+    "The Arc Pro B70 desktop baseline is built around the BMG-G31 GPU, featuring 32 Xe2 cores, 256 XMX engines, and 32GB of GDDR6 ECC memory on a 256-bit bus, delivering up to 367 INT8 TOPS and 608 GB/s bandwidth. GUNNIR showcased the B70 MXM module alongside B50 and B60 variants, demonstrating them in mini-workstations targeted at local AI inference, embedded vision, and video processing.",
+    "GUNNIR has not yet confirmed the final operating clock speeds, power limits, memory sizing, pricing, or commercial release dates for the B70 MXM form factor."
+   ],
+   "why": "High-memory MXM modules with 32GB ECC provide a viable small-form-factor option for running local computer vision and deep learning inference on edge systems.",
+   "source": "News search",
+   "url": "https://videocardz.com/newz/intels-big-battlemage-goes-mobile-gunnir-reveals-arc-pro-b70-mxm-form-factor-for-its-mini-pcs",
+   "published": "2026-12-12T06:15:00+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C57",
+   "section": "world",
+   "company": "",
+   "category": "Open-source models",
+   "headline": "Nvidia publishes 72 open training datasets behind Nemotron models",
+   "dek": "Nvidia has detailed the open pretraining and post-training data behind Nemotron 3 and 3.5, releasing 72 datasets on Hugging Face.",
+   "detail": [
+    "Nvidia has released details and resources covering the training data behind its Nemotron 3 and 3.5 models, making 72 datasets publicly accessible on Hugging Face. The company noted that in a September 2026 review by Mozilla, Nemotron was identified as the sole open model family to provide access to its underlying training data.",
+    "Pretraining sets comprise web text like Nemotron-CC (which represents 9.1 trillion tokens of Nemotron 3 Ultra's 20-trillion-token pretraining mix), Nemotron-Pretraining-Code, and focused STEM sets. For post-training, Nvidia shared supervised fine-tuning sets as well as reinforcement learning prompt blends created via NeMo Gym, including 338,000 prompts used across seven public blends for 3 Ultra.",
+    "The company generates substantial volumes of synthetic data using models such as DeepSeek, GLM, Mistral, and Qwen, followed by structural checks, automated compiler or mathematical validation, and content filters. Nvidia also announced plans to allocate the majority of a $26 billion, five-year investment toward open model development."
+   ],
+   "why": "Access to 72 curated pretraining and fine-tuning datasets offers practical resources and recipes for training models on a single GPU budget.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "published": "2026-12-10T19:15:09+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C75",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Image, video and audio AI",
+   "headline": "Qwen-SVG proposes executable code as unified multimodal representation",
+   "dek": "A new paper suggests using executable code rather than latent spaces to unify vision, language, and audio generation.",
+   "detail": [
+    "Researchers have published Qwen-SVG, a paper proposing the use of executable code as a shared, unified representation across vision, language, and audio tasks. The authors note that while text possesses explicit word-level semantics, audio and vision rely on continuous waveforms and pixels.",
+    "Conventional multimodal architectures bridge these modalities by compressing audio and visual inputs into latent representations and aligning them with text tokens. Qwen-SVG argues that these latent spaces leave a semantic gap.",
+    "To resolve this, the framework uses code elements as an intermediate medium, aiming to unify generation across modalities through structured, executable representations. The full paper details the implementation and results."
+   ],
+   "why": "Exploring code as a discrete, structured representation across modalities offers an alternative path to traditional continuous latent embeddings in multimodal vision research.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "published": "2026-12-08T19:00:00.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C71",
+   "section": "world",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "Code as Pixels introduces language model programs for diffusion control",
+   "dek": "Researchers explore using language model code to govern spatial layout, text rendering, and geometry in diffusion models.",
+   "detail": [
+    "A new research paper titled 'Code as Pixels: Language Model Programs for Better Image Diffusion' examines the limitations of standard diffusion and flow-matching approaches in rendering accurate text, numbers, and precise layouts.",
+    "The authors highlight that natural language prompts lack the ability to express coordinate layouts or character glyphs reliably, while latent manipulations suffer from entangled representations. Traditional computer graphics circumvents this by separating geometric layout definition from pixel rendering.",
+    "By using language model programs to explicitly define geometry and spatial structures prior to generation, the approach aims to bring programmatic control to image diffusion. The full paper describes the complete pipeline and methodology."
+   ],
+   "why": "This approach directly addresses fine-grained spatial control and typographic accuracy in image generation, both of which are active hurdles in computer vision.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.17346",
+   "published": "2026-12-09T19:00:00.000Z",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C72",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "MiDiVLA pretrains robot models on multi-scale actions from video",
+   "dek": "MiDiVLA extracts multi-scale decoupled latent actions from internet video to scale vision-language-action pretraining.",
+   "detail": [
+    "The paper 'MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos' introduces a method to pretrain general-purpose manipulation models without relying purely on teleoperated demonstrations.",
+    "The framework learns latent actions directly from unlabelled web videos by decoupling dynamics across multiple scales. This design stems from observations that action cues are distributed across several quantization scales rather than confined to one.",
+    "By harvesting dynamics from unstructured video, the architecture aims to bypass the scalability bottlenecks associated with manual robotic data collection. Additional architectural details are available in the complete paper."
+   ],
+   "why": "Learning action representations directly from unlabelled video illustrates how passive visual data can be repurposed for robotic vision-language-action policies.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.16918",
+   "published": "2026-12-09T19:00:00.000Z",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C46",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Policy and regulation",
+   "headline": "Nvidia proposes system ownership model for advanced chip export compliance",
+   "dek": "Jensen Huang has floated a framework where Nvidia retains control over high-end Vera Rubin hardware to satisfy export controls.",
+   "detail": [
+    "Nvidia has proposed an export control overhaul to lawmakers that would ensure its latest AI systems remain under the company's direct operational control, according to a brief news report.",
+    "Chief Executive Jensen Huang outlined the plan for Nvidia's forthcoming Vera Rubin hardware platform. The framework would incorporate mandatory user identification, regular physical or technical inspections, and formal government licensing requirements.",
+    "Because this story was reported as a snippet, further details on the legislative reception and exact operational guidelines remain limited, though the full article contains more information."
+   ],
+   "why": "Changes to export compliance models for flagship architectures like Vera Rubin dictate cloud GPU availability and hardware governance globally.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/news/other/nvidia-floats-chip-export-overhaul-that-would-keep-its-newest-ai-systems-under-its-control/ar-AA2jlQ75",
+   "published": "2026-12-11T03:45:08+00:00",
+   "full_article": false,
+   "n": 9
+  },
+  {
+   "id": "C13",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "Safety and alignment",
+   "headline": "Former safety staff from OpenAI and Anthropic seek state regulation",
+   "dek": "Ex-employees have joined non-profit Encode to back California legislation curbing frontier model research pace.",
+   "detail": [
+    "Two former AI safety researchers—Gavin Weinberg from Anthropic and Jasmine Wang from OpenAI—have joined the non-profit advocacy group Encode to push for legislative limits on frontier artificial intelligence laboratories. Both researchers argue that commercial pressures prevent companies from safely managing recursive self-improvement on their own.",
+    "Encode is currently co-sponsoring California's SB 27, the Keeping Human Control of AI Act. The bill proposes granting the state authority to restrict compute used for frontier development and recursive self-improvement, while requiring mandatory waiting periods after developers adjust a frontier model's weights before using it for further development.",
+    "Weinberg stated that Claude was directing approximately 26 percent of Anthropic's research and development by August, up from 1 percent in February, citing an uncertain METR estimate that AI contributed around 80 percent of recent capability speedups. OpenAI defended its record, pointing to paused model runs and a delay in releasing GPT-6.1 Astra over safety benchmarks."
+   ],
+   "why": "Potential compute caps and mandatory waiting periods on frontier model training would directly alter the pace and release cadence of foundation models.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "published": "2026-12-12T18:00:00+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C5",
+   "section": "india",
+   "company": "",
+   "category": "India AI and startups",
+   "headline": "Smallest AI CEO calls for global orientation in Indian AI mission",
+   "dek": "A brief report notes warnings that India must not focus exclusively on domestic models at the expense of global reach.",
+   "detail": [
+    "The Chief Executive Officer of Smallest AI has stated that India requires a wider global perspective in its artificial intelligence strategy, according to a published snippet.",
+    "While acknowledging that efforts to construct domestic AI infrastructure and foundational models are critical, the executive warned that an excessive focus on purely local initiatives risks leaving the country behind internationally.",
+    "As only a short snippet is available, additional context regarding specific policy recommendations is limited; the full article provides further details."
+   ],
+   "why": "Reflects the domestic debate on balancing indigenous AI development with integration into global frontier research.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
+   "published": "2026-12-13T05:30:00+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C9",
+   "section": "india",
+   "company": "",
+   "category": "Jobs, hiring and internships",
+   "headline": "Indian tech hiring trends pivot to hybrid data and tool-literate roles",
+   "dek": "Hiring data indicates that repetitive junior tasks are being automated while demand for supervised data and AI roles persists.",
+   "detail": [
+    "Despite pervasive student concerns regarding artificial intelligence eliminating entry-level roles, recruitment data across Indian tech firms, global capability centres, and public organisations shows a shift in role composition rather than widespread elimination.",
+    "Hiring has declined for purely rules-based, template-driven tasks like routine copywriting, basic bug fixes, and manual testing. In contrast, organisations are growing headcounts for hybrid profiles, including junior data scientists, data engineers, workflow automation associates, and product operations specialists.",
+    "Placement trends show employers prioritising graduates who pair analytical basics like Python, SQL, or statistics with practical portfolio projects that integrate AI tools, as supervision and domain judgment remain necessary safeguards against errors."
+   ],
+   "why": "Provides an objective perspective on the evolving Indian job market, confirming that practical AI implementation and strong technical foundations remain in demand.",
+   "source": "News search",
+   "url": "https://www.careerindia.com/features/ai-jobs-in-india-2026-debunking-myths-and-finding-real-career-opportunities-for-students-today-011-70063.html",
+   "published": "2026-12-13T00:22:00+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C21",
+   "section": "india",
+   "company": "Amazon / AWS",
+   "category": "India AI and startups",
+   "headline": "TCS introduces agentic demonstrator for US health insurance market analysis",
+   "dek": "A brief report outlines a TCS cloud tool helping US healthcare insurers analyse competitors and formulate bids.",
+   "detail": [
+    "Tata Consultancy Services has unveiled an agentic artificial intelligence tool hosted on AWS aimed at US health insurers, according to a brief report.",
+    "The demonstrator uses government health plan information alongside market signals to enable insurance providers to evaluate competitor products and structure bids.",
+    "As only a short snippet was published, deeper architectural and implementation specifics remain unavailable, though the full article contains more context."
+   ],
+   "why": "Demonstrates enterprise demand for autonomous agent systems within large Indian IT services consultancies.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+   "published": "2026-12-12T02:16:30+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "OpenAI releases GPT-6.3 Astra with direct audio and motion perception",
+   "update": "Details emerge on GPT-6.3 Astra's persistent autonomous execution mode and its direct video compression tokenisation.",
+   "since": "2026-12-12",
+   "earlier": "OpenAI introduces GPT-6.3 Astra model with native audio and video tokenization",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "story": "C27"
+  },
+  {
+   "headline": "AWS details architecture for Claude Managed Agents on Amazon Bedrock",
+   "update": "AWS provides full architectural breakdowns for Claude Managed Agents, specifying AgentCore runtime isolation and tool runner zones.",
+   "since": "2026-12-12",
+   "earlier": "AWS details architecture for Claude Managed Agents preview on Amazon Bedrock",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "story": "C30"
+  },
+  {
+   "headline": "GUNNIR displays Intel Arc Pro B70 MXM module for compact workstations",
+   "update": "Additional reporting confirms GUNNIR showcased its B70 MXM module alongside B50 and B60 variants at Intel's December conference.",
+   "since": "2026-12-12",
+   "earlier": "GUNNIR showcases Intel Arc Pro B70 MXM graphics module for workstation mini-PCs",
+   "source": "News search",
+   "url": "https://videocardz.com/newz/intels-big-battlemage-goes-mobile-gunnir-reveals-arc-pro-b70-mxm-form-factor-for-its-mini-pcs",
+   "story": "C20"
+  }
+ ],
+ "question": "As multimodal models begin tokenising audio and motion directly rather than through separate encoders, how will custom computer vision pipelines change?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.8-flash. 10 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

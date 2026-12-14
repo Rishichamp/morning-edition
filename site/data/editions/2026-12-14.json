@@ -1,0 +1,264 @@
+{
+ "date": "2026-12-14",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "OpenAI Introduces GPT-6.3 Astra with Direct Motion and Audio",
+  "dek": "OpenAI's new flagship model processes motion and sound directly as tokens, offering major upgrades for coding, engineering, and professional workflows."
+ },
+ "brief": [
+  "OpenAI launched GPT-6.3 Astra with native audio, video tokenization, and multi-hour persistent execution.",
+  "DeepSeek released V4.1-Flash-1214 featuring parallel tool calls and improved autonomous computer use.",
+  "TSMC is reportedly planning a 10% price hike on mature manufacturing nodes next quarter due to tight supply."
+ ],
+ "stories": [
+  {
+   "id": "C60",
+   "section": "world",
+   "company": "",
+   "category": "Model launches",
+   "headline": "OpenAI Introduces GPT-6.3 Astra with Direct Motion and Audio",
+   "dek": "OpenAI's new flagship model processes motion and sound directly as tokens, offering major upgrades for coding, engineering, and professional workflows.",
+   "detail": [
+    "OpenAI has introduced GPT-6.3 Astra, its new flagship model designed for demanding professional workflows across coding, visual design, and engineering. The model scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 while operating at one-tenth of Fable's cost per task.",
+    "For the first time, Astra can perceive motion and sound directly as tokens without relying on external transcription or frame extraction tools. This enables the model to pick up subtle movements, track 3D trajectories like a tennis ball in flight, and detect tone changes in audio.",
+    "The model also introduces persistent mode in Codex and the Responses API, allowing Astra to work independently on a single request for hours or over a day. OpenAI has increased ChatGPT usage limits by 3x compared to the previous version and boosted API speeds by 25%."
+   ],
+   "why": "It represents the latest frontier in multimodal capability and multi-hour autonomous execution that will influence how you build and test complex architectures.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C31",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "AI agents and coding tools",
+   "headline": "DeepSeek Releases V4.1-Flash-1214 with Autonomous Computer Use",
+   "dek": "DeepSeek's new flash update brings parallel tool calls, improved computer use frameworks, and advanced coding capabilities.",
+   "detail": [
+    "DeepSeek has announced the V4.1-Flash-1214 update, which is now available across its website, mobile app, and API using the existing deepseek-flash identifier and pricing. The model was jointly trained using NVIDIA and Ascend 950DT GPUs.",
+    "The update brings improved benchmark scores, including 61.1 on Terminal Bench 4.1 and 83.3 on OSWorld V2.1. It utilizes parallel tool calls to reduce waiting between operations and shorten completion times for complex tasks.",
+    "V4.1-Flash-1214 also features improved autonomous Computer Use, handling longer sequences of operations, reading screen information, and running background tasks. It supports frameworks such as DeepSeek Harness, Codex, Claude Code, and OpenCode."
+   ],
+   "why": "A notable update on hybrid hardware training and agentic tool use that highlights shifting dynamics in efficient model deployment.",
+   "source": "News search",
+   "url": "https://windowsreport.com/deepseek-rolls-out-v4-1-flash-1214-with-major-coding-improvements-and-autonomous-computer-use/",
+   "published": "2026-12-14T05:53:00+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C3",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "APIs, pricing and developer updates",
+   "headline": "Google Rolls Out Gemini Agent in Four Countries",
+   "dek": "Google's proactive Gemini Agent is rolling out in the Gemini app in the US, Canada, Australia, and South Korea.",
+   "detail": [
+    "Google is rolling out the Gemini Agent in its app starting in the US, Canada, Australia, and South Korea, marking a do-over following its earlier Spark assistant. The agent focuses on multi-step operations and working across apps within a single continuous conversation.",
+    "When granted permission via Personal Intelligence, the agent can read and send emails, access Drive files, manage calendars, and use Google Messages on Android. It can also securely input credentials from Google Password Manager or execute purchases via Google Pay.",
+    "Processing happens in secure virtual machines using the Agent Compute Engine with privacy controls allowing users to opt out of AI training. The agent is available across free and paid tiers, though it shares standard daily compute limits."
+   ],
+   "why": "It shows how personal context and cross-app agent execution are moving into mainstream assistant software.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "published": "2026-12-14T17:00:04+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C17",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "Safety and alignment",
+   "headline": "AI Found Shortcut Through Classic Encryption—And the Internet Isn’t Ready",
+   "dek": "Researchers broadly agree with Anthropic that the findings represent a notable theoretical advance rather than an immediate threat to deployed encryption.",
+   "detail": [
+    "Researchers broadly agree with Anthropic that the findings represent a notable theoretical advance rather than an immediate threat to deployed encryption."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/what-anthropics-cryptography-breakthrough-really-means-for-the-internet",
+   "published": "2026-12-14T11:37:08+00:00",
+   "full_article": false,
+   "n": 4
+  },
+  {
+   "id": "C50",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Image, video and audio AI",
+   "headline": "Qwen-SVG Turns Multimodal Inputs into Editable Browser Code",
+   "dek": "Alibaba's research project generates images, animations, text, and sound as a single executable SVG file, though weights are not yet public.",
+   "detail": [
+    "Alibaba's Qwen team has published a research report for Qwen-SVG, a project that writes pictures, animations, text, and audio entirely as SVG code. Rather than internal latent representations, the model outputs vector elements, keyframe timelines, and cosine-wave audio bins that a browser can render.",
+    "The approach allows precise text localization across multiple languages, simple code-level reviews for branding or legal teams, and modular reuse of graphical components. Audio is encoded across short time windows using MDCT-style cosine waves and decoded via embedded JavaScript.",
+    "Currently, Alibaba has only released the technical report, README, and example files without model weights, code, licences, or demos. Running the audio components inline requires script execution, which raises standard web security considerations."
+   ],
+   "why": "An intriguing text-to-code multimodal approach that suggests alternative ways to inspect and edit generated assets without heavy pixel regeneration.",
+   "source": "News search",
+   "url": "https://www.i-scoop.eu/qwen-svg/",
+   "published": "2026-12-13T12:43:00+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C41",
+   "section": "world",
+   "company": "AMD",
+   "category": "Robotics and embodied AI",
+   "headline": "AMD’s Robotec.ai Deal: Why Simulation Matters for the Future of Robotics",
+   "dek": "AMD acquired Robotec.ai to pair its simulation tools with AMD hardware so robotics teams can compare performance and power use before committing to a design.",
+   "detail": [
+    "AMD acquired Robotec.ai to pair its simulation tools with AMD hardware so robotics teams can compare performance and power use before committing to a design."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.techrepublic.com/article/news-amd-acquires-robotec-ai-robotics-simulation/",
+   "published": "2026-12-14T02:33:00+00:00",
+   "full_article": false,
+   "n": 6
+  },
+  {
+   "id": "C63",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "dek": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (C",
+   "detail": [
+    "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, terme"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.18627",
+   "published": "2026-12-10T19:00:00.000Z",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C68",
+   "section": "world",
+   "company": "",
+   "category": "AI in science and healthcare",
+   "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+   "dek": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retain",
+   "detail": [
+    "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisiti"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.16318",
+   "published": "2026-12-09T19:00:00.000Z",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C42",
+   "section": "world",
+   "company": "TSMC",
+   "category": "Chips and hardware",
+   "headline": "TSMC Considers Mature-Node Price Hike as Demand Tightens",
+   "dek": "TSMC is reportedly planning a 10% price increase for mature-node manufacturing next quarter amid tightened foundry capacity.",
+   "detail": [
+    "Taiwan Semiconductor Manufacturing Co. is reportedly planning a 10% price increase for its mature-node manufacturing processes starting next quarter due to tight supply and steady demand. Reduced production availability at South Korean foundries has driven additional orders toward Taiwanese and Chinese manufacturers.",
+    "Industry sources suggest that further price increases could follow next year as rising wafer manufacturing, packaging, and testing expenses impact integrated circuit designers. Despite recent stock pullbacks, TSMC reported a 64% year-on-year revenue surge for November to NT$561.9 billion.",
+    "The company is continuing its global footprint expansion, having recently started construction on its fifth advanced chip factory in Phoenix, Arizona, alongside planned facilities in Taiwan and other regions."
+   ],
+   "why": "Foundry pricing shifts on mature nodes directly affect hardware costs for edge devices and specialized silicon development.",
+   "source": "News search",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-reportedly-plans-10-price-081942929.html",
+   "published": "2026-12-14T00:20:00+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C19",
+   "section": "world",
+   "company": "",
+   "category": "Lawsuits and copyright",
+   "headline": "Internal Documents Indicate Meta Planned Massive Book Scanning for AI",
+   "dek": "Internal documents show Meta considered purchasing and scanning millions of physical books to train AI models and avoid piracy concerns.",
+   "detail": [
+    "Internal documents revealed through copyright lawsuits indicate that Meta considered an operation called 'Project Vellum' to purchase and scan up to 20 million physical books to train its AI models. The approach aimed to avoid copyright concerns associated with downloading materials from piracy sites.",
+    "The documents reference a legal precedent establishing that purchasing physical books and scanning them qualifies as fair use, unlike training on pirated digital copies. A Meta staffer reportedly discussed spending up to $80 million on one million books within weeks.",
+    "In response, Meta stated that courts have found the practice to be fair use, supporting the development of open-source AI models that power industry innovations and productivity."
+   ],
+   "why": "Highlights ongoing legal and logistical strategies used by major labs to acquire training corpus for foundational models.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "published": "2026-12-14T10:27:04-05:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C25",
+   "section": "india",
+   "company": "OpenAI",
+   "category": "Cloud and GPU access",
+   "headline": "OpenAI Eyes Telangana for Major AI Data Centre Push",
+   "dek": "The next formal meeting between the two parties is scheduled to take place in Davos in January 2027, to finalise and sign agreements.",
+   "detail": [
+    "The next formal meeting between the two parties is scheduled to take place in Davos in January 2027, to finalise and sign agreements."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/openai-plans-ai-computing-data-centre-investment-roadmap-for-telangana",
+   "published": "2026-12-14T06:38:46+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C28",
+   "section": "india",
+   "company": "Google / DeepMind",
+   "category": "India AI and startups",
+   "headline": "PM Modi, Sundar Pichai discuss AI infrastructure investment in India",
+   "dek": "Prime Minister Narendra Modi met with Google CEO Sundar Pichai in Miami to discuss AI investments and a data centre project in Vizag.",
+   "detail": [
+    "Prime Minister Narendra Modi met with Google CEO Sundar Pichai in Miami to discuss AI investments and a data centre project in Vizag."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.newsbytesapp.com/news/science/pm-modi-sundar-pichai-discuss-ai-infrastructure-investment-in-india/story",
+   "published": "2026-12-14T06:22:00+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C11",
+   "section": "india",
+   "company": "",
+   "category": "Jobs, hiring and internships",
+   "headline": "Melento Acquires Antler-Backed Enterprise AI Startup OneCap",
+   "dek": "Melento has acquired enterprise financial reconciliation startup OneCap to integrate agentic AI capabilities across its digital contract workflow platform.",
+   "detail": [
+    "Bengaluru-based workflow automation platform Melento has acquired enterprise AI startup OneCap for an undisclosed amount. OneCap, founded in 2025 and backed by Antler, automates financial reconciliation by matching accounting records across bank statements, ledgers, and tax returns.",
+    "OneCap co-founder Sandeep Nambiar noted that go-to-market reach and enterprise trust were primary drivers for the acquisition, allowing the team to scale faster through Melento's existing base of over 3,000 customers across BFSI and other sectors.",
+    "Following the acquisition, OneCap's founders will take leadership positions at Melento to drive the development of agentic AI features for enterprise finance, connecting contract compliance with cash and procurement workflows."
+   ],
+   "why": "An example of how early-stage AI startups integrate into established enterprise ecosystems to secure enterprise distribution channels.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/",
+   "published": "2026-12-14T13:31:06+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [],
+ "question": "How might native audio and motion tokenization change the way you design data pipelines on a single cloud GPU?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 9 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-14",
+   "headline": "OpenAI Introduces GPT-6.3 Astra with Direct Motion and Audio",
+   "publishedAt": "2026-12-14T17:49:35.344029+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-14T17:49:36.682127+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-13",
    "headline": "OpenAI releases GPT-6.3 Astra with direct audio and motion perception",
    "publishedAt": "2026-12-13T16:22:01.159400+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-11-30T12:03:35.495167+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-11-30T12:03:36.725249+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-11-29",
-   "headline": "Anthropic rewrites Claude Messages API in Rust to cut server costs",
-   "publishedAt": "2026-11-29T10:50:33.181074+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-11-29T10:50:34.066359+00:00",
    "test": false,
    "version": 2
   }

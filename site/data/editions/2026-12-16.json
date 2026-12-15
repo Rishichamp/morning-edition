@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-16",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Open-source models",
+  "headline": "DeepSeek V4.1-Flash-1214 matches frontier open weights in parameter scale",
+  "dek": "A new release snippet compares DeepSeek's open-weight model against Meta's 816-billion-parameter architecture."
+ },
+ "brief": [
+  "OpenAI launched Skydive on macOS, using streaming video for computer automation over ten times faster than earlier tools.",
+  "Multiverse Computing deployed its 1.51-billion-parameter Ash-Droid policy locally on an 8 GB Jetson board drawing 21 watts.",
+  "GitHub Copilot Fusion reduced coding agent energy use by 41% on Terminal-Bench 4.1 via dynamic model routing."
+ ],
+ "stories": [
+  {
+   "id": "C81",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "Open-source models",
+   "headline": "DeepSeek V4.1-Flash-1214 matches frontier open weights in parameter scale",
+   "dek": "A new release snippet compares DeepSeek's open-weight model against Meta's 816-billion-parameter architecture.",
+   "detail": [
+    "In terms of raw parameter scale and open-weight architecture, DeepSeek V4.1-Flash-1214 finds its closest Western equivalent in Meta's 816-billion-parameter Muse Spark Open. Despite the comparable scale, the report notes that DeepSeek outpaces Spark Open on software engineering tasks.",
+    "Only a brief snippet is available for this story. The full article provides further technical details on the MIT-licensed model release and its autonomous desktop control features."
+   ],
+   "why": "This comparison highlights how open-weight models are matching top-tier proprietary and Western architectures in coding and system automation.",
+   "source": "News search",
+   "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+   "published": "2026-12-14T09:33:00+00:00",
+   "full_article": false,
+   "n": 1
+  },
+  {
+   "id": "C74",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "AI agents and coding tools",
+   "headline": "OpenAI releases Skydive desktop agent interface powered by GPT-6",
+   "dek": "Skydive brings continuous video streaming and voice control to computer use in the macOS ChatGPT app.",
+   "detail": [
+    "OpenAI has introduced Skydive, a desktop interface for macOS within the ChatGPT app that translates voice and text instructions into automated computer actions. Powered by the GPT-6 model family, the system is designed to execute desktop tasks over ten times faster than earlier ChatGPT computer use features. It is currently available to Pro users outside the European Economic Area, Switzerland, and the United Kingdom, alongside global Business Premium subscribers.",
+    "To increase operating speed, OpenAI redesigned its computer use pipeline to stream a continuous live video feed of the desktop directly to the model rather than relying on iterative screenshots. On the OSWorld 2.1 desktop benchmark, Skydive completed tasks in approximately two minutes on average compared to eleven minutes with GPT-6.1 Terra, matching prior accuracy levels. Model response latency improved by 17 times on the Default tier and 26 times on the Fastest tier.",
+    "The interface can project visual overlays, draw annotations, and accept mid-task steering via voice or typing. System safeguards run checks on proposed actions in real time, and user mouse movements immediately override agent inputs. OpenAI stated that desktop video, images, and audio tokens are not stored, though text summaries and transcripts may be retained when safety flags are triggered."
+   ],
+   "why": "The shift from intermittent screenshots to continuous streaming video feeds represents an important architecture evolution for real-time vision-language agent systems.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive",
+   "published": "2026-12-14T18:00:00+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C11",
+   "section": "world",
+   "company": "",
+   "category": "Image, video and audio AI",
+   "headline": "Google DeepMind launches Lyria 4 model for structured music co-production",
+   "dek": "Lyria 4 generates structured outlines and enables stem-level editing, inpainting, and cross-lingual translation.",
+   "detail": [
+    "Google DeepMind has introduced Lyria 4, an audio foundation model engineered to serve as an interactive music production collaborator. Instead of generating complete tracks in a single uneditable pass, Lyria 4 creates a timestamped structural outline covering sections, tempo, instrumentation, styling, and lyrics for tracks between 45 seconds and five minutes in duration.",
+    "The model allows users to anchor compositions to uploaded audio snippets, such as vocal riffs, drum loops, or hummed melodies. It supports targeted inpainting to alter isolated bars, prompt-driven stem swapping to replace individual instrument layers, and genre transformations that retain original vocal melodies. It also includes lyric translation across six languages while preserving the original vocal timbre and rhythm.",
+    "Outputs are generated at 48kHz and embedded with imperceptible SynthID audio watermarks to verify provenance. Lyria 4 is available immediately across Google Flow Music, the Gemini API, Google AI Studio, and YouTube Dream Track for Shorts."
+   ],
+   "why": "Lyria 4 illustrates how generative audio models are moving from black-box synthesis to structured, controllable representations that allow fine-grained modification.",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "published": "2026-12-15T18:01:30+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C12",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Model launches",
+   "headline": "Nvidia introduces Kumo-Labs TLP multimodal tabular language prediction model",
+   "dek": "Kumo-Labs TLP connects tabular foundation encoders to language models for few-shot table classification.",
+   "detail": [
+    "Nvidia has released Kumo-Labs Tabular Language Prediction (TLP), an open-source multimodal architecture that enables language models to make predictions over structured tables. Released under the OpenMDW-1.1 license on Hugging Face and GitHub, the model was pre-trained purely on synthetic data generated via Structural Causal Models.",
+    "The system pairs the NVIDIA KumoTabular encoder with an NVIDIA Nemotron 3 Nano language model via a trained projection layer. By projecting tabular query representations into a fixed set of tokens within the language model's embedding space, the architecture avoids serialising large tables into text prompts. Both the tabular encoder and the language model were fine-tuned with low-rank adapters alongside learned soft prompt tokens.",
+    "Evaluations across 31 benchmark datasets from TabArena, BeyondArena, and STRABLE showed that Kumo-Labs TLP surpassed its standalone components in classification accuracy. When evaluated with small sample sizes, TLP achieved performance with two labelled rows that required 64 to 256 rows for the base tabular model, yielding AUROC gains of up to 22%."
+   ],
+   "why": "This approach demonstrates how parameter-efficient techniques like LoRA can link specialized domain encoders to compact LLMs like Nemotron 3 Nano for complex multimodal data.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "published": "2026-12-15T18:00:53+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C26",
+   "section": "world",
+   "company": "Microsoft",
+   "category": "AI agents and coding tools",
+   "headline": "GitHub Copilot Fusion cuts agent energy consumption by 41 per cent",
+   "dek": "A benchmark study with Microsoft's AI for Good Lab measures energy savings from dynamic model routing.",
+   "detail": [
+    "GitHub and Microsoft's AI for Good Lab have released an energy efficiency study evaluating GitHub Copilot Fusion on the Terminal-Bench 4.1 coding benchmark. Copilot Fusion Max resolved 71.2% of evaluation attempts while consuming an estimated 471 watt-hours and costing an average of $6.02 per attempt across 330 trials.",
+    "Compared to the benchmark runner-up, Claude Code with Opus 5.5 Max, Copilot Fusion Max used an estimated 41% less energy and cost 58% less while securing 18 more successful task completions. The system achieved these reductions by orchestrating dynamic model cascades, where lighter models draft and review solutions before engaging larger reasoning models.",
+    "The analysis indicated that two-thirds of the energy savings stemmed from the mix of models deployed across requests, with lower-cost models generating nearly two-thirds of the output tokens. Copilot Fusion also reduced total token volume by 56% relative to the runner-up, primarily through more efficient handling of cached and fresh input context."
+   ],
+   "why": "Dynamic routing and model cascading offer practical methods to lower energy consumption and operational API expenses when building agentic developer tools.",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "published": "2026-12-15T16:00:00+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C27",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "Ash-Droid robot policy runs locally on eight-gigabyte Jetson hardware",
+   "dek": "Multiverse Computing demonstrates a 1.51-billion-parameter policy driving an arm purely from simulation data.",
+   "detail": [
+    "Multiverse Computing has demonstrated its Ash-Droid vision-language-action policy controlling a physical SO-101 robotic arm entirely from an on-board 8 GB Nvidia Jetson Orin Nano Super. The model accomplished physical tasks, including placing a pen into a mug and handing a snack to a moving human hand, without requiring any real-world teleoperation training data.",
+    "The training pipeline relied entirely on a digital twin constructed in the MuJoCo physics engine, scripted recovery algorithms, and NVIDIA Cosmos photorealistic re-rendering. Ash-Droid contains 1.51 billion parameters—58% fewer than the 3.62-billion-parameter π0.5 model—enabling it to fit within the memory limits of the low-power board.",
+    "Using TensorRT on the Jetson Orin Nano Super, Ash-Droid achieved an execution latency of 230 milliseconds per decision while drawing approximately 21 watts of power. In comparative benchmark runs on a consumer RTX 5080 GPU, Ash-Droid recorded median latencies of 77.3 to 78.0 milliseconds compared to 130.8 to 131.4 milliseconds for π0.5."
+   ],
+   "why": "Deploying a 1.5B vision-action policy on an 8 GB edge board validates the feasibility of small-footprint robotics without reliance on cloud compute.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "published": "2026-12-15T15:47:52+00:00",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C91",
+   "section": "world",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "Track Action Model repurposes 3D point tracking for robot manipulation",
+   "dek": "TAM forecasts dense 3D scene motion from single RGB-D images to predict robot actions zero-shot.",
+   "detail": [
+    "Researchers have published the Track Action Model (TAM), a framework that adapts a pretrained video-diffusion 3D point tracker into an autonomous robot manipulation policy. Starting from a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the original environment.",
+    "An action head processes these motion latents at task-relevant coordinates to generate complete trajectories of robot poses and gripper commands. Trained exclusively on synthetic data, the model reportedly transfers zero-shot to real-world tasks involving occlusions, visual distractors, and pouring actions. Because this is a short paper snippet, the complete publication contains further evaluation data."
+   ],
+   "why": "Converting 3D point tracking into robotic policies offers a novel computer vision pathway to bypass manual real-world demonstration collection.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.22942",
+   "published": "2026-12-13T19:00:00.000Z",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C96",
+   "section": "world",
+   "company": "",
+   "category": "MLOps and infrastructure",
+   "headline": "Physion Labs develops RAM-centric NexTron engine for model training",
+   "dek": "NexTron decouples model state storage from GPU memory to support larger training batch sizes.",
+   "detail": [
+    "Physion Labs has announced NexTron, a GPU-agnostic training engine designed to reduce the reliance of large-scale model training on GPU high-bandwidth memory capacity. The software introduces a RAM-centric execution architecture to alter traditional hardware scaling constraints.",
+    "Under the NexTron architecture, persistent model states reside in host system RAM, while GPU memory is reserved exclusively for the active computational working set. This separation is designed to enable larger batch sizes and higher training efficiency. The full research paper contains complete architectural specifications beyond this introductory snippet."
+   ],
+   "why": "Breaking the hard dependency on GPU VRAM could significantly expand the scale of models trainable on single or memory-constrained GPU setups.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.20313",
+   "published": "2026-12-11T19:00:00.000Z",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C66",
+   "section": "world",
+   "company": "Apple",
+   "category": "NLP and language models",
+   "headline": "Apple launches Apple Intelligence in China powered by Alibaba Qwen",
+   "dek": "The iOS 27.3 update brings Qwen integration to Siri, Writing Tools, and Visual Intelligence.",
+   "detail": [
+    "Apple has deployed Apple Intelligence across mainland China with the release of iOS 27.3, iPadOS 27.3, and macOS Golden Gate 27.3. The launch integrates Alibaba's Qwen model into Siri, Visual Intelligence, and Writing Tools, providing users with text generation, image comprehension, and document query capabilities.",
+    "Initial features include photo clean-up, Genmoji, live call and message translation, and automated text summaries across system notifications, emails, and voice recordings. Compatible hardware spans the iPhone 15 Pro, iPhone 16 series, and supported Macs and iPads set to Simplified Chinese or English.",
+    "Users can access the services using a Qwen account or via Sign in with Apple. Apple stated that this initial regional release excludes its next-generation Siri AI features previewed at WWDC 2026."
+   ],
+   "why": "This rollout illustrates how multinational platforms integrate leading domestic open models like Qwen to satisfy local regulatory requirements.",
+   "source": "News search",
+   "url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration/",
+   "published": "2026-12-15T01:06:00+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C29",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Chips and hardware",
+   "headline": "Nvidia pauses select AI processor shipments to China amid regulatory probes",
+   "dek": "Shipments of L20 and RTX Pro chips are suspended, alongside cancellations of RTX Pro 5500.",
+   "detail": [
+    "Nvidia has suspended shipments of several AI processors to China, according to reporting by Reuters. The pause affects hardware that technically falls within current U.S. export control rules, including the L20, RTX Pro 5000, and RTX Pro 6000D chips commonly used for AI inference and smaller training workloads.",
+    "The company has also cancelled planned December deliveries of its newly developed RTX Pro 5500 graphics card after determining its computing power would exceed export limits. The cancellation impacts major Chinese technology firms, including Tencent, Alibaba, and ByteDance, which had prepared over $35 billion for RTX Pro 5500 purchases.",
+    "The move follows investigations into CEO Jensen Huang regarding the alleged diversion of restricted chips to China. It also follows shipment pauses introduced by Nvidia last month across several Southeast Asian nations, including Singapore, Malaysia, Indonesia, and Thailand."
+   ],
+   "why": "Shifts in international GPU export restrictions affect global hardware allocations and the availability of entry-level enterprise accelerators.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "published": "2026-12-15T15:11:14+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C52",
+   "section": "india",
+   "company": "Indian AI",
+   "category": "India AI and startups",
+   "headline": "Indian enterprise startups adopt Sarvam foundation models across sectors",
+   "dek": "Startups deploy Sarvam models for financial research, document digitisation, and devotional applications.",
+   "detail": [
+    "Indian technology startups have integrated foundation models from Sarvam across varied commercial domains, according to an industry report. Deployments currently include financial research tools, archival digitisation projects, and devotional services.",
+    "This integration provides the domestic AI vendor with an early user base among technology founders. Because only an introductory snippet was published, readers should consult the full report for broader usage metrics and retention figures."
+   ],
+   "why": "Tracks the real-world deployment of home-grown Indian language and foundation models within domestic software startups.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-startups/sarvams-ai-is-out-there-but-who-is-using-it",
+   "published": "2026-12-15T10:30:00+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C8",
+   "section": "india",
+   "company": "",
+   "category": "Funding, deals and acquisitions",
+   "headline": "Enterprise automation startup humanizetech.ai raises 25 crore rupees",
+   "dek": "Former Tech Mahindra executives secure early institutional backing to automate enterprise software lifecycles.",
+   "detail": [
+    "Indian enterprise AI startup humanizetech.ai has raised 25 crore rupees ($2.7 million) in an institutional funding round led by IAN Alpha Fund and IAN Angel Fund. The company was founded in August 2024 by former Tech Mahindra executives Jagdish Mitra and Raja Roy.",
+    "The startup develops an agentic platform designed to automate workflows across enterprise resource planning, customer relationship management, and business process management systems. Its system supports multiple stages of software implementation, including requirement scoping, process design, code development, testing, migration, and training.",
+    "Having commenced commercial operations in March 2025, humanizetech.ai reports client engagements in India, the US, and Europe, including US Fortune 500 accounts. The fresh capital will be directed towards international expansion across the US, Europe, the Middle East, and Australia, alongside technical and sales recruitment."
+   ],
+   "why": "Demonstrates the strong venture funding activity surrounding Indian enterprise AI ventures building agentic software engineering workflows.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
+   "published": "2026-12-15T19:20:42+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C57",
+   "section": "india",
+   "company": "",
+   "category": "AI agents and coding tools",
+   "headline": "Meesho deploys GPT-6.1 Sol agent to automate code pull request reviews",
+   "dek": "The mReview system catches cross-service dependency defects and approves low-risk changes autonomously.",
+   "detail": [
+    "Indian e-commerce platform Meesho has built an automated code review system called mReview using OpenAI's GPT-6.1 Sol model and the Codex SDK. The tool assesses code submissions across external services to catch latent functional bugs, security vulnerabilities, and performance regressions before merging.",
+    "The architecture employs specialised agents to examine code context beyond modified lines, followed by a verification agent that traces execution across dependencies to confirm each finding. Only confirmed blockers and warnings are posted to the pull request, preventing ungrounded comments from cluttering developer discussions.",
+    "mReview automatically approves changes only when they receive a low-risk rating and all review comments have been resolved, routing higher-risk changes to human engineers. Meesho evaluates the platform by measuring autonomous defect detection rates alongside the percentage of generated comments successfully resolved by developers."
+   ],
+   "why": "Provides a practical blueprint for how Indian tech engineering teams use LLM agents to safely automate code reviews and dependency verification.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "published": "2026-12-15T08:00:00+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "GitHub Copilot Fusion cuts agent energy consumption by 41 per cent",
+   "update": "Following its architecture overview, GitHub published benchmarks showing Copilot Fusion cut energy use by 41% on Terminal-Bench 4.1.",
+   "since": "2026-12-09",
+   "earlier": "GitHub outlines Copilot Fusion architecture for cost-effective dynamic model routing",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "story": "C26"
+  },
+  {
+   "headline": "Nvidia pauses select AI processor shipments to China amid regulatory probes",
+   "update": "Following compliance framework discussions, Nvidia has reportedly paused shipments of multiple AI chips to China and cancelled RTX Pro 5500 orders.",
+   "since": "2026-12-13",
+   "earlier": "Nvidia proposes system ownership model for advanced chip export compliance",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "story": "C29"
+  }
+ ],
+ "question": "As model cascading and edge-optimised vision policies mature, will local hardware efficiency matter more than raw parameter scale for applied AI engineering?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.8-flash. 11 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

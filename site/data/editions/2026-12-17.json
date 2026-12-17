@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-17",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "DeepSeek’s V4.1 Flash Update Improves Coding and Computer Use",
+  "dek": "DeepSeek V4.1-Flash-1214 adds parallel tool calling and reports higher coding and computer-use scores. See what changed and what its API costs to run."
+ },
+ "brief": [
+  "Cohere launched North Code to provide governed enterprise AI coding with audit logging and model flexibility.",
+  "Sevii deployed autonomous Cyber Warriors on Amazon Bedrock to automate threat investigation and remediation.",
+  "Ash-Droid demonstrated local end-to-end robot arm control on an 8 GB Jetson Orin Nano Super using simulation-trained data."
+ ],
+ "stories": [
+  {
+   "id": "C89",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "Model launches",
+   "headline": "DeepSeek’s V4.1 Flash Update Improves Coding and Computer Use",
+   "dek": "DeepSeek V4.1-Flash-1214 adds parallel tool calling and reports higher coding and computer-use scores. See what changed and what its API costs to run.",
+   "detail": [
+    "DeepSeek V4.1-Flash-1214 adds parallel tool calling and reports higher coding and computer-use scores. See what changed and what its API costs to run."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.eweek.com/news/deepseek-v4-1-flash-1214-coding-computer-use/",
+   "published": "2026-12-15T06:03:00+00:00",
+   "full_article": false,
+   "n": 1
+  },
+  {
+   "id": "C44",
+   "section": "world",
+   "company": "Cohere",
+   "category": "AI agents and coding tools",
+   "headline": "Cohere Launches North Code for Governed Enterprise AI Coding",
+   "dek": "Cohere introduces North Code, a governed platform for AI coding agents that routes requests through a central audit layer on dedicated infrastructure.",
+   "detail": [
+    "Cohere has launched North Code, a platform designed to let engineering teams deploy coding agents, review pull requests, and enforce common policies for models, tools, and spending. The system follows a December 17, 2026 launch and runs on dedicated Cohere infrastructure reserved for each organization, with cloud and on-premises deployments planned for 2027.",
+    "The platform features a central governance layer that processes every model request, records activity in an exportable audit log, and enforces restrictions across developer laptops and cloud sandboxes. Administrators can cap budgets, restrict tools, and manage approved models from various providers through connections like Cohere Model Vault and Amazon Bedrock.",
+    "North Code builds on cubic, an AI code-review company Cohere acquired in November 2026, and incorporates open-source projects like OpenCode and T3 Code. Cohere reports that internal engineers used the platform more than three times as much as their previous coding tool, with weekly users nearly tripling."
+   ],
+   "why": "This shows how large organizations govern multi-model agentic coding workflows and maintain strict audit trails for enterprise deployment.",
+   "source": "News search",
+   "url": "https://www.unite.ai/cohere-launches-north-code-for-governed-enterprise-ai-coding/",
+   "published": "2026-12-16T14:04:00+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C71",
+   "section": "world",
+   "company": "",
+   "category": "Image, video and audio AI",
+   "headline": "PixVerse-Omni Natively Generates 90-Second Videos at 2K Resolution",
+   "dek": "PixVerse-Omni introduces a unified multimodal video generation architecture running on the OmniCore computational engine with Flow-Adaptive Sparse Attention.",
+   "detail": [
+    "The developers have introduced PixVerse-Omni, a video model capable of natively generating 90-second videos at 2K resolution from text, images, and multimodal references without routing to separate specialist models. The architecture supports both video generation and editing within a single backbone.",
+    "The system is powered by the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, it employs Flow-Adaptive Sparse Attention to manage computational requirements effectively.",
+    "The approach moves away from trial-and-error generation toward a unified multimodal paradigm for handling extended video sequences and complex reference inputs."
+   ],
+   "why": "It highlights architectural scaling methods for handling million-token spatiotemporal contexts in native video models.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.25958",
+   "published": "2026-12-15T19:00:00.000Z",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C34",
+   "section": "world",
+   "company": "Microsoft",
+   "category": "AI agents and coding tools",
+   "headline": "How to Use Evals to Build and Improve GitHub Copilot Skills",
+   "dek": "A practical guide details how to create evals and graders using GitHub Copilot to test and refine recurring assistant tasks.",
+   "detail": [
+    "GitHub has published a guide on using evaluations and graders to ensure recurring Copilot skills execute correctly across different inputs and models. The workflow involves defining specific success criteria, collecting real examples including failure cases, and setting up stimuli and graders.",
+    "Developers can build and run evaluations using the GitHub Copilot Evals VS Code extension, Canvas, or CLI tools by interacting directly through chat. The system tests empty or existing skills against test cases and displays side-by-side run comparisons to help identify prompt or logic weaknesses.",
+    "The evaluation process consumes Copilot AI credits, and users must approve permissions and graders before execution. The guide emphasizes keeping skill instructions distinct from test case details to prevent weak generalization."
+   ],
+   "why": "It provides a concrete methodology for systematically evaluating and refining agent skills using local development tools.",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "published": "2026-12-16T17:31:44+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C11",
+   "section": "world",
+   "company": "TSMC",
+   "category": "Chips and hardware",
+   "headline": "TSMC Expands US Footprint With $22.6 Bn Texas Fab for 2nm Chips",
+   "dek": "The facility will create more than 2,000 high-tech jobs as TSMC expands its advanced semiconductor manufacturing operations in the US.",
+   "detail": [
+    "The facility will create more than 2,000 high-tech jobs as TSMC expands its advanced semiconductor manufacturing operations in the US."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tsmc-plans-226-bn-texas-fab-to-manufacture-2nm-chips",
+   "published": "2026-12-17T04:51:58+00:00",
+   "full_article": false,
+   "n": 5
+  },
+  {
+   "id": "C6",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "AI security and privacy",
+   "headline": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
+   "dek": "The model discovered 140 previously unknown vulnerabilities in Chromium during testing by Google's Chrome security team.",
+   "detail": [
+    "The model discovered 140 previously unknown vulnerabilities in Chromium during testing by Google's Chrome security team."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals",
+   "published": "2026-12-17T05:58:32+00:00",
+   "full_article": false,
+   "n": 6
+  },
+  {
+   "id": "C27",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "AI agents and coding tools",
+   "headline": "Sevii Builds Autonomous Cyber Defense Agents with Amazon Bedrock",
+   "dek": "Sevii deploys autonomous Cyber Warriors on Amazon Bedrock to investigate and remediate threats across massive distributed IT environments.",
+   "detail": [
+    "Sevii has built an Autonomous Defense and Remediation platform on Amazon Web Services using Amazon Bedrock to execute autonomous agents known as Cyber Warriors. The platform operates at Level 6 autonomy, using cyber intelligence to identify threats, investigate hypotheses, and remediate confirmed issues according to customer-defined approval policies.",
+    "To manage operational scale, Sevii processes tens of thousands of security messages per day using Amazon Managed Streaming for Apache Kafka and AWS Lambda, while Amazon EC2 hosts platform workflows connecting to tools like CrowdStrike Falcon. Amazon Bedrock provides model-agnostic inference alongside the AgentCore Web Search Tool for retrieving current vulnerability documentation.",
+    "Customers govern agent actions using Sevii Guards, which assign permissions based on asset classifications and enforce prompt guarding and structured output controls. All proposed actions outside defined permissions require customer approval, and decisions are recorded in an audit engine that can be streamed to third-party storage."
+   ],
+   "why": "It illustrates how agentic architectures use managed cloud infrastructure and structured guardrails to automate complex security operations.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "published": "2026-12-16T19:53:32+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C92",
+   "section": "world",
+   "company": "Apple",
+   "category": "Model launches",
+   "headline": "Apple Intelligence launches in China with Alibaba Qwen integration",
+   "dek": "Apple on Tuesday launched Apple Intelligence in mainland China alongside iOS 27.3, iPadOS 27.3 and macOS Golden Gate 27.3. The rollout brings Alibaba’s ...",
+   "detail": [
+    "Apple on Tuesday launched Apple Intelligence in mainland China alongside iOS 27.3, iPadOS 27.3 and macOS Golden Gate 27.3. The rollout brings Alibaba’s Qwen into Siri, Writing Tools and Visual Intelligence, enabling text generation, image understanding and questions about documents such as PDFs and presentations.",
+    "The initial features include live translation in Messages, FaceTime and phone calls; photo cleanup; Genmoji; natural-language photo search; and summaries of emails, notifications and recorded conversations. Users can access Qwen through a Qwen account or Sign in with Apple.",
+    "Compatible hardware includes the iPhone 15 Pro models, iPhone 16 and later models, and supported iPads and Macs. Device and Siri languages must be set to Simplified Chinese or English. Apple said the release does not include its next-generation Siri AI or other next-generation Apple Intelligence features announced at WWDC 2026. [TechNode reporting]",
+    "Your support helps TechNode continue to provide credible, on-the-ground journalism and industry insights about the Chinese tech industry."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration/",
+   "published": "2026-12-15T01:06:00+00:00",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C76",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "Image, video and audio AI",
+   "headline": "Google DeepMind Announces Lyria 4 Music AI With Structural Control",
+   "dek": "Google DeepMind releases Lyria 4, a structured music-generation model featuring iterative editing, vocal sample uploads, and SynthID watermarking.",
+   "detail": [
+    "Google DeepMind has introduced Lyria 4, a music-generation model capable of creating up to five minutes of audio structured around planned beats, verses, instrumentation, and styling. The model supports instruction following, iterative editing, and file uploads to integrate generative outputs with user material.",
+    "The updated Flow Music interface allows users to upload vocal samples, drum loops, or instrument riffs to guide melody and style, and provides a timeline view for targeted changes. Users can isolate specific elements, alter tempo and genre, translate lyrics, and vibe-code musical instruments to play in real time.",
+    "Lyria outputs include SynthID watermarks for automated AI detection, and the tool is available for free with credits or via standalone subscriptions ranging from $6 to $48 per month alongside Google AI subscriptions."
+   ],
+   "why": "It demonstrates how multimodal generation models handle complex structural composition and fine-grained editing workflows.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "published": "2026-12-15T18:00:31+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C85",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "Ash-Droid Robot Policy Runs Locally on Eight-Gigabyte Jetson Hardware",
+   "dek": "Researchers run the 1.51B-parameter Ash-Droid model locally on an 8 GB Jetson Orin Nano Super to drive a robot arm from simulation skills.",
+   "detail": [
+    "Researchers have successfully driven a real SO-101 robot arm using the Ash-Droid model running locally on an 8 GB Jetson Orin Nano Super without cloud connections. The model performed tasks including picking up a pen and handing a snack bar to a moving user, guided solely by a front camera, a wrist camera, and text instructions.",
+    "Ash-Droid contains 1.51 billion parameters, making it 58% smaller than the original pi0.5 model so it fits within the memory constraints of the edge device. Using TensorRT, the model achieves a decision latency of 230 milliseconds while drawing approximately 21 watts, translating to roughly 5 joules per decision.",
+    "The training data was generated entirely in simulation using a custom MuJoCo physics engine, a scripted expert for failure recovery, and NVIDIA Cosmos for photorealistic re-rendering, avoiding the need for manual teleoperation."
+   ],
+   "why": "This is a direct look at running compact vision-language-action models locally on resource-constrained edge hardware for robotics.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "published": "2026-12-15T15:47:52+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C1",
+   "section": "india",
+   "company": "OpenAI",
+   "category": "Model launches",
+   "headline": "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive",
+   "dek": "GPT-6.3 Astra gives OpenAI a stronger position in coding and agentic AI, two areas where Anthropic has been competing aggressively.",
+   "detail": [
+    "GPT-6.3 Astra gives OpenAI a stronger position in coding and agentic AI, two areas where Anthropic has been competing aggressively."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive",
+   "published": "2026-12-17T08:33:02+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C4",
+   "section": "india",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "MapmyIndia Maker Launches 3D AI World Platform on Mappls",
+   "dek": "Mappls World combines a 3D digital representation of the Earth with navigation tools and APIs for developers. It is initially rolling it out on the web.",
+   "detail": [
+    "Mappls World combines a 3D digital representation of the Earth with navigation tools and APIs for developers. It is initially rolling it out on the web."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+   "published": "2026-12-17T06:22:52+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C13",
+   "section": "india",
+   "company": "",
+   "category": "Jobs, hiring and internships",
+   "headline": "Pharma, Logistics and Banks Led GCC Hiring Momentum in 2026",
+   "dek": "How GCC hiring in India compared across industries in 2026: technology, BFSI, industrial, pharma, retail and logistics, from GCC Explorer job ad data.",
+   "detail": [
+    "How GCC hiring in India compared across industries in 2026: technology, BFSI, industrial, pharma, retail and logistics, from GCC Explorer job ad data."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/gcc/gcc-hiring-by-sector-2026",
+   "published": "2026-12-17T04:30:00+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "DeepSeek’s V4.1 Flash Update Improves Coding and Computer Use",
+   "update": "DeepSeek released V4.1-Flash-1214 with parallel tool calling and improved computer-use scores.",
+   "since": "2026-12-14",
+   "earlier": "DeepSeek Releases V4.1-Flash-1214 with Autonomous Computer Use",
+   "source": "News search",
+   "url": "https://www.eweek.com/news/deepseek-v4-1-flash-1214-coding-computer-use/",
+   "story": "C89"
+  },
+  {
+   "headline": "Apple Intelligence launches in China with Alibaba Qwen integration",
+   "update": "Apple officially launched Apple Intelligence in China alongside iOS 27.3 with Alibaba Qwen integration.",
+   "since": "2026-12-16",
+   "earlier": "Apple launches Apple Intelligence in China powered by Alibaba Qwen",
+   "source": "News search",
+   "url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration/",
+   "story": "C92"
+  },
+  {
+   "headline": "Ash-Droid Robot Policy Runs Locally on Eight-Gigabyte Jetson Hardware",
+   "update": "Further technical details emerged on how Ash-Droid runs local simulation-trained policies on 8 GB Jetson hardware.",
+   "since": "2026-12-16",
+   "earlier": "Ash-Droid robot policy runs locally on eight-gigabyte Jetson hardware",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "story": "C85"
+  }
+ ],
+ "question": "How can you effectively evaluate the reliability of agentic workflows when deploying them on edge hardware or governed enterprise pipelines?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 7 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

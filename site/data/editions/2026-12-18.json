@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-18",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "AI security and privacy",
+  "headline": "Google launches Titanium frontier model dedicated to cybersecurity",
+  "dek": "The model handles seven security workflows and identified more than 100 zero-day vulnerabilities during partner testing."
+ },
+ "brief": [
+  "Mistral launched open-weight models Nano and Flash 5, with Nano runnable on a single Nvidia H100 GPU.",
+  "DeepSeek-V4.1-Flash reached the Agent Arena Pareto frontier, delivering top coding agent performance at $0.15 per task.",
+  "GitHub Copilot Fusion enabled local model routing via Ollama alongside general availability of cloud development sandboxes."
+ ],
+ "stories": [
+  {
+   "id": "C89",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "AI security and privacy",
+   "headline": "Google launches Titanium frontier model dedicated to cybersecurity",
+   "dek": "The model handles seven security workflows and identified more than 100 zero-day vulnerabilities during partner testing.",
+   "detail": [
+    "Google has released Titanium, its first dedicated frontier cybersecurity model, to a select group of partner organisations. The search company positions the model as state-of-the-art, stating that it outperforms competitors such as OpenAI's GPT Astra and Anthropic's Claude Fable across benchmarks including WebExploitBench, SRE Bench, and SEC-bench Pro.",
+    "The model is specifically targeted at seven security tasks: vulnerability discovery, exploitation, penetration testing, bug patching, malware reverse engineering, security operations assistance, and AI red teaming. In initial testing shared with five cybersecurity researchers and research groups, Google reported that the teams uncovered over 100 zero-day vulnerabilities in critical internet systems within 48 hours.",
+    "Alongside the release, Google expanded its Fairwind partner programme by introducing a tier named Fairwind Beacon. This tier is restricted to select government bodies, red teams, and infrastructure operators focused on critical infrastructure defence. Titanium follows Gemini 4 Carbon, a general frontier model released in late October that included enhanced cyber capabilities."
+   ],
+   "why": "Understanding specialised frontier models illustrates how foundation architectures are tailored for domain-specific vulnerability research and automated defence.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "published": "2026-12-16T22:01:11+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C11",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "NLP and language models",
+   "headline": "Anthropic expands Claude desktop voice dictation to sixty languages",
+   "dek": "Claude's desktop application increases its language support and begins extending capabilities to Indian languages.",
+   "detail": [
+    "Anthropic has expanded the voice dictation feature on its Claude desktop application, raising the number of supported languages from 23 to 60. The update also begins extending Claude's capabilities to Indian languages. The full article provides further details on the rollout and features."
+   ],
+   "why": "Broader language support in core developer applications improves accessibility when interacting with desktop AI tooling.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app",
+   "published": "2026-12-18T05:12:54+00:00",
+   "full_article": false,
+   "n": 2
+  },
+  {
+   "id": "C16",
+   "section": "world",
+   "company": "Microsoft",
+   "category": "AI agents and coding tools",
+   "headline": "GitHub details Copilot Fusion model routing, sandboxes, and pricing mechanics",
+   "dek": "Copilot Fusion supports local models, introduces three routing patterns, and reduces costs compared to monolithic agent runs.",
+   "detail": [
+    "GitHub has published technical and pricing details following its Copilot Day event, explaining how GitHub Copilot Fusion selects models for developer workflows. In partnership with Microsoft AI for Good Lab, GitHub stated that Copilot Fusion delivers 58 per cent lower costs and 41 per cent lower energy consumption compared to running Opus 5.5 Max with Claude Code. The system routes tasks through three execution patterns: single-model calls, cascades where an efficient model's draft is judged before escalation, and critique workflows where reviewer models assess drafts in parallel.",
+    "Copilot Fusion is available across all subscription tiers at no separate product charge, billing solely for the individual underlying models invoked. Standard effort routing now includes public preview support for running local models, specifically MAI Code 1.1 Flash on Windows and Qwen3.8 Flash Next via providers such as Ollama in the GitHub Copilot CLI. Additionally, general availability was announced for cloud sandboxes featuring file browsing, terminal access, port forwarding, and Tailscale connectivity.",
+    "GitHub also made Adaptive code review effort generally available, adjusting depth across Lite, Balanced, and Max settings based on pull request risk. Review costs average an estimated $0.25 in AI credits for Lite, $1.50 for Balanced, and $10 for Max, with Adaptive scheduled to become the default setting on 14 January 2027. New scans for secret protection, dependency vulnerabilities, and licence compliance have also reached general availability."
+   ],
+   "why": "Copilot Fusion's ability to route CLI sessions to local models via Ollama offers practical ways to save cloud compute expenditure during coding.",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "published": "2026-12-17T23:34:10+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C57",
+   "section": "world",
+   "company": "Mistral",
+   "category": "Open-source models",
+   "headline": "Mistral AI introduces open-weight Nano and Flash 5 models",
+   "dek": "Developed with Nvidia, the models target long agentic sequences while competing directly against DeepSeek and Claude.",
+   "detail": [
+    "French startup Mistral AI has released two open-weight models, Mistral Nano and Mistral Flash 5, targeting enterprise efficiency in agentic workflows. Pre-trained from scratch in partnership with Nvidia, the models feature an overhauled attention mechanism optimised for long sequences. Mistral claims both releases offer high performance at reduced operational expense compared to rivals.",
+    "The company reports that Mistral Nano matches Anthropic's Claude Haiku 5.5 and outperforms Thinking Machine's Inkling 2 Small despite using six times fewer parameters. Mistral Flash 5 matches DeepSeek's V4.1 Flash on performance and bests Amazon's Ergo model in an independent evaluation, though it remains behind Moonshot's Kimi K3.1. However, Mistral emphasises that Flash 5 is seven times smaller than Kimi.",
+    "From a hardware perspective, Mistral Nano is engineered for high-frequency token generation and can run on a single Nvidia H100 GPU, whereas Flash 5 targets finance, agentic engineering, and cyber defence across an eight-H100 setup. The release builds on Mistral's strategy to enable on-premises enterprise hosting, supported by a recent $250 million debt financing round for European AI infrastructure."
+   ],
+   "why": "Single-GPU execution for Mistral Nano makes frontier-level agentic capabilities accessible on constrained laboratory compute.",
+   "source": "News search",
+   "url": "https://cxotoday.com/ai/mistral-ai-releases-two-open-weight-models-on-par-with-deepseeks-latest/",
+   "published": "2026-12-17T14:39:00+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C62",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "WorldAtlas introduces unified benchmark for world generation models",
+   "dek": "A new benchmark evaluates world generation across viewpoints, physical dynamics, and interactive camera controls.",
+   "detail": [
+    "Researchers have introduced WorldAtlas, a unified large-scale benchmark containing 5,000 core evaluation instances for world generation. The framework aims to standardise evaluation across video synthesis, camera-conditioned generation, 3D and 4D synthesis, and interactive world models to test persistent physical consistency. The full paper contains additional benchmark metrics and analysis."
+   ],
+   "why": "Unified benchmarks help computer vision researchers rigorously measure 3D consistency and physical plausibility in generative video models.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.29238",
+   "published": "2026-12-17T12:43:42.000Z",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C72",
+   "section": "world",
+   "company": "Hugging Face",
+   "category": "AI security and privacy",
+   "headline": "Security researchers warn against malware embedded in serialised pickle models",
+   "dek": "Hugging Face models using pickle formats pose remote code execution risks, prompting recommendations to use Safetensors.",
+   "detail": [
+    "Security reports indicate that attackers are hiding malware inside model files hosted on Hugging Face to obtain remote access to victim computers. Practitioners are advised to avoid standard pickle serialisation formats and deploy Safetensors files instead. The full report provides further technical details on the vulnerabilities."
+   ],
+   "why": "Adopting Safetensors protects local and cloud GPU environments from arbitrary code execution when loading open-weight checkpoints.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/technology/cybersecurity/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers/ar-AA2jNwj4",
+   "published": "2026-12-17T09:05:00+00:00",
+   "full_article": false,
+   "n": 6
+  },
+  {
+   "id": "C87",
+   "section": "world",
+   "company": "TSMC",
+   "category": "Chips and hardware",
+   "headline": "SpaceX partners with Broadcom to design AI chips manufactured by TSMC",
+   "dek": "Reuters reports that SpaceX is collaborating on custom silicon designed for artificial intelligence workloads.",
+   "detail": [
+    "SpaceX is collaborating with Broadcom to design a custom artificial intelligence processor that could be manufactured by TSMC. According to people familiar with the project, the silicon could enter production in the near future. The full article provides more details on the hardware programme."
+   ],
+   "why": "Tracking custom silicon alliances provides insight into how major engineering firms are building bespoke hardware to bypass standard accelerator shortages.",
+   "source": "News search",
+   "url": "https://www.taiwannews.com.tw/news/6489699",
+   "published": "2026-12-17T03:00:00+00:00",
+   "full_article": false,
+   "n": 7
+  },
+  {
+   "id": "C97",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "Cloud and GPU access",
+   "headline": "AWS signs agreement with STMicroelectronics for data centre laser chips",
+   "dek": "STMicroelectronics will supply indium phosphide lasers to power AWS's optical cloud interconnect infrastructure.",
+   "detail": [
+    "Amazon Web Services has agreed a multi-year deal with STMicroelectronics to procure indium phosphide lasers for its data centres. The components are intended to power AWS's cloud optical interconnect infrastructure for AI workloads. The full article details the broader supply agreement."
+   ],
+   "why": "Optical interconnect technology is essential for scaling data centre communication bandwidth in large distributed training clusters.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres",
+   "published": "2026-12-16T14:12:07+00:00",
+   "full_article": false,
+   "n": 8
+  },
+  {
+   "id": "C110",
+   "section": "world",
+   "company": "Perplexity",
+   "category": "AI security and privacy",
+   "headline": "Perplexity releases Guardian 1 Decider model for security classification",
+   "dek": "The text-free decision model scores agent logs and tool calls against plain-English policies at low inference cost.",
+   "detail": [
+    "Perplexity has launched Guardian 1 Decider, an API-based classification model designed to evaluate logs, tool calls, and agent sessions without generating text. Built upon a Qwen4 mixture-of-experts backbone linked to Qwen4-35B-A3B with 3 billion active parameters, the model evaluates inputs in a single forward pass over a 262,000-token context window. Perplexity prices the API at $0.02 per million input tokens with no cost for output tokens.",
+    "The model scores inputs against plain-English policies, outputting probabilities between 0 and 1. Perplexity reports a score of 0.9229 AUPRC on its internal SecDetect benchmark, outperforming its predecessor Decider v1.3 as well as Claude Haiku 5.5 and Sonnet 5.5. At a 5 per cent false-positive rate, Guardian identifies 75.1 per cent of violations, though recall drops to 34.4 per cent at a 1 per cent false-positive threshold.",
+    "To support deployment, Perplexity open-sourced two Apache 2.0 tools: Numbat for deterministic endpoint tool-call filtering and Gleaner for log selection. Guardian 1 Decider runs on hosted infrastructure via Perplexity's Decisions API and OpenRouter, where it was benchmarked on a single Nvidia H200 GPU."
+   ],
+   "why": "Low-cost decision models offer an efficient method for auditing autonomous agent tool calls without paying for generative text tokens.",
+   "source": "News search",
+   "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+   "published": "2026-12-15T16:00:00+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C111",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "Benchmarks and leaderboards",
+   "headline": "DeepSeek V4.1-Flash reaches Pareto frontier on Agent Arena Index",
+   "dek": "Scoring 1152 points at a median cost of $0.15 per task, the open model delivers cost parity against closed rivals.",
+   "detail": [
+    "DeepSeek's recently released DeepSeek-V4.1-Flash-20261214 (Max) has ranked third among open models on the Agent Arena Index, becoming the sole open-weight model on the benchmark's Pareto frontier. The evaluation registered a median cost of $0.15 per task alongside an overall score of 1152 points.",
+    "The model trailed Kimi K3.1 Pro (Max) by 3 points while costing approximately 90 per cent less than Kimi's $1.51 per task. It also finished 6 points behind Hy4, which incurs a cost of $0.57 per task. In the Code Arena WebDev subcategory, DeepSeek-V4.1-Flash took the lead with 1701 points, outscoring Kimi K3.1 Pro by 19 points.",
+    "Released on 14 December 2026, the model features parallel tool calling and a 1-million-token context window designed for multi-step autonomous tasks. The results demonstrate that developers running agent workloads can achieve competitive performance with an open-weight model at significantly lower execution costs."
+   ],
+   "why": "DeepSeek's open-weight efficiency and strong WebDev benchmark score provide an economical option for hosting agentic coding tasks.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/deepseek-v4-1-flash-agent-arena-index/",
+   "published": "2026-12-15T12:41:00+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C5",
+   "section": "india",
+   "company": "",
+   "category": "Funding, deals and acquisitions",
+   "headline": "Blume Ventures nears final close of 2,400 crore rupee fund",
+   "dek": "Fund V will invest in early-stage Indian deeptech, artificial intelligence, and fintech startups with follow-on reserves.",
+   "detail": [
+    "Mumbai-based venture capital firm Blume Ventures is set to close its fifth flagship fund at ₹2,400 crore (approximately $260 million). The firm extended the final close following an allocation decision in October 2026 from the government's Research, Development and Innovation (RDI) Fund, with final documentation now underway.",
+    "Blume plans to issue initial cheques ranging from $2 million to $6 million, reserving 50 per cent of investable capital for follow-on funding rounds. Alongside the RDI Fund, domestic institutional backers include the Small Industries Development Bank of India (SIDBI), banks, and insurance companies, with 25 investors accounting for over 98 per cent of the total corpus.",
+    "The fund targets four primary sectors, with deeptech and AI comprising key pillars alongside consumer and fintech businesses. Blume has already backed 15 companies from Fund V over the past 18 months, including CentAI and Rotoris, and plans to finance AI applications and infrastructure targeting both Indian and global markets."
+   ],
+   "why": "Expanded domestic capital pools for Indian deeptech provide clear commercialisation avenues for student founders and university research projects.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/",
+   "published": "2026-12-18T06:31:11+00:00",
+   "full_article": true,
+   "n": 11
+  },
+  {
+   "id": "C13",
+   "section": "india",
+   "company": "Anthropic",
+   "category": "Jobs, hiring and internships",
+   "headline": "Industry bodies establish agentic AI certification standards",
+   "dek": "A review covers agentic AI exams introduced in 2026 by Anthropic, Google, Microsoft, and LangChain.",
+   "detail": [
+    "Analytics India Magazine published a comparative review of agentic artificial intelligence certifications launched in 2026. The examination assesses programmes from Anthropic, Google, Microsoft, GitHub, Nvidia, LangChain, and ADaSci across test formats, pricing, validity, and curriculum gaps. The full article provides the comprehensive comparison."
+   ],
+   "why": "Tracking certification frameworks helps identify the industry-standard agentic competencies currently sought by major enterprise employers.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-trends/agentic-ai-got-its-own-exams-in-2026",
+   "published": "2026-12-18T04:30:00+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C58",
+   "section": "india",
+   "company": "Anthropic",
+   "category": "India AI and startups",
+   "headline": "Anthropic plans Indian lab to compete for enterprise and public-sector contracts",
+   "dek": "The expansion places the AI firm in direct competition with local startups for government contracts.",
+   "detail": [
+    "Anthropic is planning to establish an India laboratory, positioning the company to compete directly against domestic Indian startups for public-sector enterprise contracts. The full article explores the competitive implications for India's local AI ecosystem."
+   ],
+   "why": "Direct entry by global frontier labs into the Indian market intensifies local competition for public-sector enterprise deployments.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/anthropics-india-lab-is-comingand-indian-ai-startups-should-be-nervous",
+   "published": "2026-12-17T14:13:56+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "GitHub details Copilot Fusion model routing, sandboxes, and pricing mechanics",
+   "update": "GitHub detailed Copilot Fusion's routing architectures, local model execution via Ollama, and pricing tiers for adaptive code reviews.",
+   "since": "2026-12-16",
+   "earlier": "GitHub Copilot Fusion cuts agent energy consumption by 41 per cent",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "story": "C16"
+  },
+  {
+   "headline": "DeepSeek V4.1-Flash reaches Pareto frontier on Agent Arena Index",
+   "update": "DeepSeek-V4.1-Flash joined the Agent Arena Index Pareto frontier, achieving a leading 1701 WebDev score at $0.15 per task.",
+   "since": "2026-12-17",
+   "earlier": "DeepSeek’s V4.1 Flash Update Improves Coding and Computer Use",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/deepseek-v4-1-flash-agent-arena-index/",
+   "story": "C111"
+  },
+  {
+   "headline": "Google launches Titanium frontier model dedicated to cybersecurity",
+   "update": "Google detailed Titanium's seven targeted cybersecurity workflows and reported uncovering over 100 zero-day flaws during partner evaluations.",
+   "since": "2026-12-17",
+   "earlier": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "story": "C89"
+  }
+ ],
+ "question": "As open-weight models like Mistral Nano and DeepSeek-V4.1-Flash narrow the gap on agent benchmarks at lower operating costs, how will you evaluate whether to run local models or rely on hosted frontier APIs?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.8-flash. 7 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

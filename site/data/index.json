@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-19",
+   "headline": "Google releases Gemini Helium model to replace Gemini 4 Hydrogen",
+   "publishedAt": "2026-12-19T08:18:52.855390+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-19T08:18:53.899036+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-18",
    "headline": "Google launches Titanium frontier model dedicated to cybersecurity",
    "publishedAt": "2026-12-18T08:39:49.868557+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-12-05T10:59:52.836782+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-12-05T10:59:53.986094+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "Alibaba releases Qwen4-35B-A3B multimodal Mixture-of-Experts model with day-zero ecosystem support",
-   "publishedAt": "2026-12-04T03:29:34.465597+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-12-04T03:29:35.555303+00:00",
    "test": false,
    "version": 2
   }

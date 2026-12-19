@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-19",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "Google releases Gemini Helium model to replace Gemini 4 Hydrogen",
+  "dek": "Gemini Helium replaces Hydrogen as Google's lightweight model, improving benchmarks while retaining existing API rates."
+ },
+ "brief": [
+  "Google launched Gemini Helium, replacing Hydrogen with improved coding speed and lower token usage.",
+  "Mistral released Nano and Flash 5 open-weight models, with Nano running locally on one H100 GPU.",
+  "India's MeitY announced Semicon 2.0 guidelines offering DLI and seed funding for domestic chip startups."
+ ],
+ "stories": [
+  {
+   "id": "C25",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "Model launches",
+   "headline": "Google releases Gemini Helium model to replace Gemini 4 Hydrogen",
+   "dek": "Gemini Helium replaces Hydrogen as Google's lightweight model, improving benchmarks while retaining existing API rates.",
+   "detail": [
+    "Google has launched Gemini Helium, a lightweight model that replaces Gemini 4 Hydrogen across its AI software ecosystem. Helium scores 55 on the Artificial Analysis Intelligence Index, representing a five-point increase over Hydrogen. The new model completes coding tasks up to twice as fast as Hydrogen while using fewer tokens.",
+    "The model introduces optimized performance for multi-step tasks and tool usage. In tests, Helium scored 52 percent on Zapier AutomationBench v1.5 compared to Hydrogen's 44 percent, and reached 64.7 percent at xhigh effort on the HLE-Diamond benchmark. Google has also expanded control over thinking levels, offering a minimal thinking mode alongside low, medium, high, and xhigh settings.",
+    "Google is dropping generation numbers for Gemini releases, opting instead for elemental naming to simplify selection for developers and users. Helium is available immediately in the Gemini app and for developers via Antigravity, AI Studio, and the API. API pricing remains identical to Hydrogen at $1.50 per million input tokens and $7.50 per million output tokens."
+   ],
+   "why": "This lightweight, low-cost API option with granular thinking controls offers an affordable model for building multi-step tool-use pipelines.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "published": "2026-12-18T16:33:45+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C18",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "APIs, pricing and developer updates",
+   "headline": "Z.ai launches GLM 5.4 flagship model on Amazon Bedrock",
+   "dek": "GLM 5.4 introduces a loop transformer architecture with shared layers and multimodal support for Bedrock developers.",
+   "detail": [
+    "Z.ai has released GLM 5.4, its latest flagship model, on Amazon Bedrock. The model is accessible via managed pay-per-token inference APIs without requiring users to set up dedicated model-serving infrastructure. Unlike its predecessor GLM 5.3, GLM 5.4 natively accepts image and video inputs alongside text.",
+    "The architecture uses a loop transformer design that runs a shared block of 28 layers twice. This allows the second pass to refine the first pass's output without doubling total model parameter weights. The model is specifically targeted at multi-step reasoning, tool interactions, and generalized coding applications across code, design, games, and video generation.",
+    "On Amazon Bedrock, GLM 5.4 operates within a zero operator access security boundary across global and US cross-Region inference profiles. The model can be invoked via Python using OpenAI-compatible Chat Completions endpoints or directly connected to OpenCode, an open-source coding agent that interacts with project repositories without requiring API keys."
+   ],
+   "why": "Understanding loop transformer layer-reuse techniques and agent integrations provides practical model design and deployment insights for single-GPU setups.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "published": "2026-12-18T19:10:24+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C53",
+   "section": "world",
+   "company": "Mistral",
+   "category": "Open-source models",
+   "headline": "Mistral AI releases open-weight Nano and Flash 5 models",
+   "dek": "Mistral has launched two open-weight models designed for low-cost, local deployment against proprietary competition.",
+   "detail": [
+    "French startup Mistral AI has introduced two open-weight models, Mistral Nano and Mistral Flash 5. Developed in collaboration with Nvidia, the models feature architectural focus on the attention mechanism to better handle long context and agentic workflows. Mistral Nano can run locally on a single Nvidia H100 GPU, whereas Flash 5 requires eight H100 GPUs.",
+    "According to the company, Mistral Nano achieves benchmark performance on par with Anthropic's Claude Haiku 5.5 while using six times fewer parameters. Mistral Flash 5 performs comparably to DeepSeek V4.1 Flash and outperforms Amazon's Ergo model in independent evaluations. It is seven times smaller than Moonshot's Kimi K3.1 model.",
+    "The company emphasized on-premises deployment capabilities to ensure enterprise data and intellectual property remain inside client networks. Mistral also announced it secured approximately $250 million in debt financing to expand its European AI infrastructure, aiming to set the frontier pace by 2027."
+   ],
+   "why": "Mistral Nano's ability to run on a single GPU makes it directly relevant to local deep learning model experimentation.",
+   "source": "News search",
+   "url": "https://cxotoday.com/ai/mistral-ai-releases-two-open-weight-models-on-par-with-deepseeks-latest/",
+   "published": "2026-12-18T04:39:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C77",
+   "section": "world",
+   "company": "",
+   "category": "AI in science and healthcare",
+   "headline": "Google introduces EmbeddingGemma for Biomedicine open multimodal model",
+   "dek": "EmbeddingGemma for Biomedicine maps medical images, text, and single-cell profiles into a unified vector space.",
+   "detail": [
+    "Google AI has released EmbeddingGemma for Biomedicine, an open lightweight multimodal embedding model for healthcare application developers. Built on the Gemma 4 architecture, the model maps clinical text, medical imagery, and single-cell gene expression data into a shared 768-dimensional embedding space for local search, classification, and RAG tasks.",
+    "The model features a modular design allowing users to load a 270-million-parameter text encoder or a 440-million-parameter text-and-image encoder. The full unified checkpoint contains 740 million parameters, including a 300-million-parameter audio encoder from EmbeddingGemma 2. It supports an 8,192-token context window and requires approximately 550 MB of RAM for text or 880 MB for multimodal tasks, with compressed LiteRT-LM versions under 200 MB.",
+    "EmbeddingGemma for Biomedicine outperformed baselines on 32 out of 33 biomedical benchmarks in its model card, surpassing MedSigLIP on 26 of 27 imaging tasks. When paired with MedGemma 2 26B, top-five record retrieval achieved 95.0% accuracy on a synthetic longitudinal health-record QA benchmark. The weights are publicly available on Hugging Face, Kaggle, and the Gemini platform."
+   ],
+   "why": "Studying multimodal embedding projections and Matryoshka Representation Learning offers valuable methodology for computer vision architectures.",
+   "source": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "published": "2026-12-17T17:00:00+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C45",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "Image, video and audio AI",
+   "headline": "OpenAI launches GPT-Live-1.2 with real-time full-duplex video",
+   "dek": "OpenAI's new voice model continuously processes live camera video and screen sharing alongside audio.",
+   "detail": [
+    "OpenAI has introduced GPT-Live-1.2, an updated voice model capable of full-duplex processing of speech and video inputs simultaneously. The model continuously evaluates camera feeds or phone screen shares to offer real-time visual feedback, step-by-step guidance, and live translation during conversations.",
+    "The release includes 15 new voices, extending ChatGPT's total voice options to 41 across 11 languages. In benchmarks, GPT-Live-1.2 tied or outperformed existing models on four out of five video benchmarks and four out of five voice benchmarks. A lightweight variant, GPT-Live-1.2 Quip, has been deployed as the default model for Free and Go plan users.",
+    "Developers can access GPT-Live-1.2 via the OpenAI API, which now includes live video capabilities, 10 new API voices, and a new speech_eagerness parameter to control response latency. Accessibility integrations include testing with the Be My Eyes application to provide real-time visual guidance for users who are blind or have low vision."
+   ],
+   "why": "Full-duplex visual-audio architecture trends highlight how computer vision models are being unified with real-time audio streams.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C80",
+   "section": "world",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "Researchers release AutoCV-Bench for autonomous computer vision engineering",
+   "dek": "AutoCV-Bench evaluates the ability of frontier models to build deployable vision systems across 46 tasks.",
+   "detail": [
+    "Researchers have introduced AutoCV-Bench, a novel benchmark dataset designed to evaluate how effectively frontier models autonomously solve computer vision engineering problems. Rather than evaluating models strictly as direct visual predictors, the benchmark assesses their capacity to write code and construct complete deployable visual systems.",
+    "AutoCV-Bench comprises 46 application-level computer vision problems distributed across six distinct domains. Each task includes diverse visual inputs, practical execution challenges, human expert reference solutions, and specified compute budgets to ensure standardized evaluations.",
+    "Initial paper findings indicate that while frontier models demonstrate strong high-level semantic understanding, direct visual inference remains unreliable for precision-demanding tasks. AutoCV-Bench establishes a formal baseline for testing model performance when acting as autonomous vision software developers."
+   ],
+   "why": "This benchmark directly targets computer vision engineering by evaluating how AI models build complete vision pipelines.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.29408",
+   "published": "2026-12-17T13:54:49.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C70",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "AI agents and coding tools",
+   "headline": "Perplexity introduces Perplexity for Engineering coding agent platform",
+   "dek": "Perplexity's new engineering agent connects local workstations, remote servers, and frontier models into one environment.",
+   "detail": [
+    "Perplexity AI has launched Perplexity for Engineering, a coding agent platform intended to compete with development tools like Cursor and Claude Code. The platform allows engineers to import existing SSH configurations, Model Context Protocol (MCP) servers, and custom skills directly into a unified workspace.",
+    "A core feature named Connected Devices connects developer laptops, local workstations, and remote Linux or GPU servers to a desktop application and command-line interface. Developers can alternate between frontier models mid-session or run paired configurations where one model generates code while another acts as a reviewer. Asynchronous agents called Teammates continue execution when local machines are offline.",
+    "According to company benchmarks, Perplexity CLI scored 60.2 on the Artificial Analysis Coding Agent Index v2.1 using a default setup of Gemini 4 Carbon paired with Claude Opus 5.5. Internally, Perplexity reported that 80 percent of its pull requests were generated via the tool, leading to a 3.7-fold increase in merged PRs and a 55 percent reduction in code reverts over three months."
+   ],
+   "why": "Connecting local single-GPU development environments to remote servers mirrors setups used to manage model code across platforms.",
+   "source": "News search",
+   "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+   "published": "2026-12-17T18:54:00+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C34",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Cloud and GPU access",
+   "headline": "E2E Networks deploys over 1,000 Nvidia Blackwell GPUs",
+   "dek": "Indian cloud provider E2E Networks has launched a new Nvidia Blackwell GPU cluster across its platforms.",
+   "detail": [
+    "Indian AI cloud infrastructure provider E2E Networks has brought a new compute cluster containing over 1,000 Nvidia Blackwell GPUs online.",
+    "The cluster is accessible across the company's TIR, Jarvislabs.ai, and BlazeInfer platforms for AI model training and inference workloads. The full article provides further details on availability."
+   ],
+   "why": "Local GPU infrastructure expansion in India expands cloud compute options for training deep learning models.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus",
+   "published": "2026-12-18T11:59:14+00:00",
+   "full_article": false,
+   "n": 8
+  },
+  {
+   "id": "C97",
+   "section": "world",
+   "company": "Cohere",
+   "category": "AI agents and coding tools",
+   "headline": "Cohere launches North Code platform for enterprise AI coding governance",
+   "dek": "Cohere's North Code platform routes developer coding agents through centralized security, audit, and policy controls.",
+   "detail": [
+    "Cohere has released North Code, an enterprise platform designed to deploy and govern AI coding agents. The platform processes every model request through a central governance layer that logs developer activity for security audits, enforces budget caps, and restricts tool execution across developer laptops and cloud sandboxes.",
+    "North Code is model-agnostic, supporting models from Cohere Model Vault, self-hosted open weights, Nvidia Nemotron, or cloud providers including AWS Bedrock, Azure, and Google Vertex AI. It incorporates code-review capabilities derived from Cohere's acquisition of cubic, along with automated security scanning powered by a proprietary cyber-capable model.",
+    "Currently operating on dedicated Cohere infrastructure, the platform is scheduled to support customer cloud accounts and on-premises deployments in 2027. Internal testing at Cohere showed that adoption increased weekly token usage by more than three times compared to previously used coding tools."
+   ],
+   "why": "Enterprise governance patterns for agentic coding tools show how model-agnostic pipelines are structured in production settings.",
+   "source": "News search",
+   "url": "https://www.unite.ai/cohere-launches-north-code-for-governed-enterprise-ai-coding/",
+   "published": "2026-12-16T14:04:00+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C58",
+   "section": "world",
+   "company": "",
+   "category": "MLOps and infrastructure",
+   "headline": "Hugging Face releases Qwen4 harness adapter for efficient agentic coding",
+   "dek": "A LoRA adapter for Qwen4-35B-A3B reduces output tokens while maintaining SWE-bench Pro solve rates.",
+   "detail": [
+    "Hugging Face has released a LoRA harness adapter for the Qwen4-35B-A3B model, designed to optimize agentic coding efficiency across low, high, and xhigh reasoning levels. The adapter was trained using TRL's AsyncGRPOTrainer on software engineering and terminal tasks from the UltraTerminal dataset.",
+    "When evaluated on the SWE-bench Pro Hard benchmark at high reasoning effort, the adapted model consumed 21 percent fewer output tokens per solved task than the un-adapted base model running at low reasoning effort. Both the base model and the adapter achieved a 69.3 percent avg@3 solve rate when evaluated at high reasoning effort.",
+    "To handle multiple thinking levels simultaneously during RL training, the authors duplicated UltraTerminal tasks across reasoning levels and averaged loss contributions across rollouts. Weights and a merged GGUF checkpoint are available on the Hugging Face Hub for local execution using llama.cpp."
+   ],
+   "why": "Training LoRA adapters with GRPO for local llama.cpp execution is directly actionable for fine-tuning models on a single GPU.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published": "2026-12-18T00:00:00+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C3",
+   "section": "india",
+   "company": "",
+   "category": "AI in science and healthcare",
+   "headline": "Froncort AI deploys geospatial AI to assist ASHA healthcare workers",
+   "dek": "Indian startup Froncort AI uses geospatial models to target infectious disease screening in rural areas.",
+   "detail": [
+    "Indian AI startup Froncort AI is utilizing geospatial AI models to support ASHA healthcare workers in screening patients for infectious diseases such as tuberculosis.",
+    "The system helps field workers identify priority locations for patient screening, determine specific individuals to approach, and coordinate sample dispatch points. The full article contains further details on the startup's healthcare deployment."
+   ],
+   "why": "Highlights practical real-world applications of AI tools targeting public health challenges in India.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
+   "published": "2026-12-19T05:30:00+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C7",
+   "section": "india",
+   "company": "",
+   "category": "Chips and hardware",
+   "headline": "MeitY issues Semicon 2.0 guidelines for Indian chip design incentives",
+   "dek": "The Indian government has released operational guidelines for design incentives under the ₹1.27 Lakh Cr Semicon 2.0 mission.",
+   "detail": [
+    "India's Ministry of Electronics and Information Technology (MeitY) has released guidelines for the chip design pillar under the second phase of the India Semiconductor Mission (Semicon 2.0). The overall mission carries a total outlay of ₹1.27 Lakh Cr to build a self-reliant domestic semiconductor ecosystem.",
+    "Under the Deployment-Linked Incentive (DLI) scheme, eligible startups and MSMEs can receive a 9 percent reimbursement on net sales for five years for commercialized IP cores, chips, and SoCs launched after 31 August 2026. The DLI is capped at ₹30 Cr per application and ₹120 Cr per company. Commercial design projects can also receive milestone-linked seed funding covering 50 percent of costs up to ₹15 Cr.",
+    "Applicants with private funding can seek matching government equity co-investment, or opt for royalty-based funding at 5 percent of net revenues up to 1.5 times the support amount. To qualify, companies must be Indian-owned, headquartered locally, and keep developed IP within India. Designs for strategic sectors will be jointly owned with C-DAC."
+   ],
+   "why": "Government financial incentives for domestic semiconductor IP and SoC design create potential career opportunities in India's chip design sector.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+   "published": "2026-12-19T02:13:10+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C52",
+   "section": "india",
+   "company": "Anthropic",
+   "category": "NLP and language models",
+   "headline": "Anthropic adds 60-language voice dictation to Claude Desktop application",
+   "dek": "Anthropic's Claude Desktop application gains expanded voice dictation capabilities across 60 languages.",
+   "detail": [
+    "Anthropic has updated its Claude Desktop application to include voice dictation support for 60 languages, expanding from its previous 23-language support limit.",
+    "The update extends real-time dictation and translation features to several Indian languages for desktop app users. The full article contains further details on desktop features and language rollouts."
+   ],
+   "why": "Language expansion in core AI desktop tools provides better multilingual workflow support for Indian developers.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app",
+   "published": "2026-12-18T05:12:54+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "Cohere launches North Code platform for enterprise AI coding governance",
+   "update": "Detailed platform features were released, including cubic acquisition integration, MCP support, and internal adoption metrics.",
+   "since": "2026-12-17",
+   "earlier": "Cohere Launches North Code for Governed Enterprise AI Coding",
+   "source": "News search",
+   "url": "https://www.unite.ai/cohere-launches-north-code-for-governed-enterprise-ai-coding/",
+   "story": "C97"
+  },
+  {
+   "headline": "Anthropic adds 60-language voice dictation to Claude Desktop application",
+   "update": "Confirmed language coverage expansion to 60 languages, specifically adding support for Indian languages.",
+   "since": "2026-12-18",
+   "earlier": "Anthropic expands Claude desktop voice dictation to sixty languages",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app",
+   "story": "C52"
+  },
+  {
+   "headline": "Mistral AI releases open-weight Nano and Flash 5 models",
+   "update": "Provided hardware requirements for local execution, including single H100 GPU support for Nano, and detailed $250M infrastructure debt financing.",
+   "since": "2026-12-18",
+   "earlier": "Mistral AI introduces open-weight Nano and Flash 5 models",
+   "source": "News search",
+   "url": "https://cxotoday.com/ai/mistral-ai-releases-two-open-weight-models-on-par-with-deepseeks-latest/",
+   "story": "C53"
+  }
+ ],
+ "question": "As open-weight models achieve parity with proprietary offerings on single GPUs, how will your approach to local training and fine-tuning change?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.6-flash. 10 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

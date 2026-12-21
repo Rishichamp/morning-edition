@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-21",
+   "headline": "Z.ai Launches GLM 5.4 Flagship Model on Amazon Bedrock",
+   "publishedAt": "2026-12-21T09:20:54.369609+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-21T09:20:55.529859+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-20",
    "headline": "Mistral releases Nano and Flash 5 open-weight models with Nvidia",
    "publishedAt": "2026-12-20T08:34:09.750871+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-12-07T11:57:35.252097+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-12-07T11:57:36.188922+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "Alibaba releases Qwen4-35B-A3B hybrid multimodal model with open Apache-2.0 licence",
-   "publishedAt": "2026-12-06T10:41:50.261521+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-12-06T10:41:51.364616+00:00",
    "test": false,
    "version": 2
   }

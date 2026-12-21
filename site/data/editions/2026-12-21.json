@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-21",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "Z.ai Launches GLM 5.4 Flagship Model on Amazon Bedrock",
+  "dek": "Z.ai's new GLM 5.4 flagship model is now available on Amazon Bedrock, featuring a loop transformer architecture and multimodal input support."
+ },
+ "brief": [
+  "Z.ai's GLM 5.4 model featuring a loop transformer architecture is now available via Amazon Bedrock.",
+  "Google released Gemini Helium, dropping numeric versioning and boosting multi-step reasoning capabilities.",
+  "DeepSeek V4.1-Flash-1214 processed 110 trillion tokens in its first week, dominating OpenRouter usage."
+ ],
+ "stories": [
+  {
+   "id": "C63",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "Model launches",
+   "headline": "Z.ai Launches GLM 5.4 Flagship Model on Amazon Bedrock",
+   "dek": "Z.ai's new GLM 5.4 flagship model is now available on Amazon Bedrock, featuring a loop transformer architecture and multimodal input support.",
+   "detail": [
+    "Z.ai has released its flagship model, GLM 5.4, on Amazon Bedrock with a primary focus on multi-step reasoning and coding tasks. The model is built on a loop transformer architecture that runs a shared block of 28 layers twice, refining the initial output without weight duplication.",
+    "Unlike its predecessor GLM 5.3, the new version accepts both image and video inputs. Z.ai also introduces the concept of generalized coding to produce various digital artifacts through autonomous planning and tool use.",
+    "Developers can access GLM 5.4 via managed pay-per-token APIs on Bedrock, featuring zero operator access security and integration options for Python and the OpenCode assistant."
+   ],
+   "why": "As a deep learning researcher, you can leverage this managed API with its loop transformer architecture for advanced multi-step coding workflows without manual server setup.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "published": "2026-12-18T19:10:24+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C42",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "AI security and privacy",
+   "headline": "Claude Opus 5.5 and DeepSeek V4.1 Flash Compared in Security Test",
+   "dek": "An independent security assessment pitted Claude Opus 5.5 against DeepSeek-V4.1-Flash-1214 in building secure applications.",
+   "detail": [
+    "In an evaluation by Bart Slodyczka, Claude Opus 5.5 and DeepSeek-V4.1-Flash-1214 were tasked with building an offline invoice desk and modifying an n8n repository. Claude passed all 14 initial security checks, whereas DeepSeek passed 11 due to missing security headers and login throttling gaps.",
+    "DeepSeek corrected its vulnerabilities in under three minutes for a tiny fraction of the cost, while Claude was roughly 30 times more expensive. Claude isolated its Python PDF processing in worker subprocesses with memory limits and timeouts.",
+    "During four 30-minute autonomous attack runs, neither model's generated application suffered from confirmed vulnerabilities. Both systems also scored perfectly on read-only n8n tool security."
+   ],
+   "why": "This comparison highlights the cost-efficiency and security trade-offs between frontier models when building production applications.",
+   "source": "News search",
+   "url": "https://www.geeky-gadgets.com/claude-opus-5-5-security-tests/",
+   "published": "2026-12-20T05:00:00+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C67",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "Model launches",
+   "headline": "Google Replaces Gemini 4 Hydrogen with New Gemini Helium Model",
+   "dek": "Google introduces Gemini Helium as its lightweight option, replacing Gemini 4 Hydrogen while dropping version numbering entirely.",
+   "detail": [
+    "Google has released Gemini Helium, a lightweight model designed to succeed Gemini 4 Hydrogen across its AI ecosystem. Helium achieves a score of 55 on the Artificial Analysis Intelligence Index and executes coding tasks up to twice as fast as Hydrogen.",
+    "The model has been optimized for multi-step tasks and tool calls, reaching 52 percent on Zapier AutomationBench v1.5 and 64.7 percent on the HLE-Diamond test. Google is also dropping numeric generation naming conventions entirely, opting for elemental names for future releases.",
+    "Helium is available immediately in the Gemini app, Antigravity, AI Studio, and the API, maintaining the same pricing structure of $1.50 per million input tokens and $7.50 per million output tokens."
+   ],
+   "why": "You can use this API model to test low-latency, multi-step tool interactions within your quota limits.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "published": "2026-12-18T16:33:45+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C73",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+   "dek": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate dis",
+   "detail": [
+    "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.31262",
+   "published": "2026-12-17T19:00:00.000Z",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C74",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "dek": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two com",
+   "detail": [
+    "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.28817",
+   "published": "2026-12-17T09:40:56.000Z",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C77",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+   "dek": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use age",
+   "detail": [
+    "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present Native-RUA, an open-weight VLM post-trained to write e"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.28879",
+   "published": "2026-12-16T19:00:00.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C57",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "AI agents and coding tools",
+   "headline": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+   "dek": "Rattle uses a dependent type system and a proof assistant called AnTT to mathematically verify programs. Anthropic warns against deploying it in production.",
+   "detail": [
+    "Rattle uses a dependent type system and a proof assistant called AnTT to mathematically verify programs. Anthropic warns against deploying it in production."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
+   "published": "2026-12-19T05:26:48+00:00",
+   "full_article": false,
+   "n": 7
+  },
+  {
+   "id": "C19",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "NLP and language models",
+   "headline": "DeepSeek reveals it processes over 100 trillion tokens daily in new research paper",
+   "dek": "DeepSeek processes more than 100 trillion tokens a day and stores roughly one exbibyte (1.15 million terabytes) of data across its computing ...",
+   "detail": [
+    "DeepSeek processes more than 100 trillion tokens a day and stores roughly one exbibyte (1.15 million terabytes) of data across its computing infrastructure, according to a newly published technical paper detailing its distributed file system, 3FS.",
+    "The Chinese AI startup said over 10% of its inference requests involve contexts exceeding 150,000 tokens. To handle increasingly long conversations and complex AI agent tasks, DeepSeek has built a dedicated storage cluster using 300 servers equipped with solid-state drives, with peak read speeds reaching 10.8 tebibytes per second.",
+    "First open-sourced in February 2025, 3FS supports DeepSeek’s data processing, model training, and inference workloads. The latest update provides a rare look at the scale of the infrastructure behind the company’s expanding AI services. [TechNode reporting]",
+    "Your support helps TechNode continue to provide credible, on-the-ground journalism and industry insights about the Chinese tech industry."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://technode.com/2026/12/21/deepseek-reveals-it-processes-over-100-trillion-tokens-daily-in-new-research-paper/",
+   "published": "2026-12-20T23:50:00+00:00",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C35",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "APIs, pricing and developer updates",
+   "headline": "DeepSeek sweeps top three spots on OpenRouter as latest Flash model hits 110 trillion tokens in first week",
+   "dek": "DeepSeek claimed the top three spots on AI model marketplace OpenRouter by weekly token usage, with its newly released V4.1 Flash 1214 processing 110 ...",
+   "detail": [
+    "DeepSeek claimed the top three spots on AI model marketplace OpenRouter by weekly token usage, with its newly released V4.1 Flash 1214 processing 110 trillion tokens in its first week, accounting for 35.7% of the platform’s total volume.",
+    "The previous V4.1 Flash 1017 ranked second with 50.7 trillion tokens, down 40% from the previous week, followed by the original V4.1 Flash with 11.6 trillion tokens. Together, the three DeepSeek models accounted for nearly 56% of all tokens processed through OpenRouter between December 14 and 20.",
+    "Chinese AI models collectively processed 192.63 trillion tokens during the period, up 47.2% week over week, while US models saw usage fall 22.1% to 26.88 trillion tokens, according to calculations by National Business Daily based on OpenRouter data. [National Business Daily, in Chinese]",
+    "Your support helps TechNode continue to provide credible, on-the-ground journalism and industry insights about the Chinese tech industry."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://technode.com/2026/12/21/deepseek-sweeps-top-three-spots-on-openrouter-as-latest-flash-model-hits-110-trillion-tokens-in-first-week/",
+   "published": "2026-12-20T16:00:00+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C64",
+   "section": "world",
+   "company": "",
+   "category": "Cloud and GPU access",
+   "headline": "Amazon SageMaker AI Adds Numeric Targets for Inference Recommendations",
+   "dek": "Amazon SageMaker AI now allows developers to set specific numeric latency, throughput, or cost targets for GPU instance recommendations.",
+   "detail": [
+    "Amazon SageMaker AI has updated its inference recommendations tool to support exact numeric performance targets instead of directional optimization. Users can specify precise constraints, such as a 90th-percentile latency limit of 8,500 milliseconds for concurrent traffic.",
+    "The system benchmarks candidate configurations on real GPU instances, marks each configuration as meeting or missing the target, and ranks valid options by cost. Benchmarks utilize instances like ml.g7e.12xlarge to evaluate deployments against real-world service level objectives.",
+    "The feature is available with standard SageMaker AI pricing, helping developers find the most cost-effective hardware layout without exceeding latency or throughput boundaries."
+   ],
+   "why": "This helps you optimize cloud GPU inference costs and latency thresholds for custom models.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "published": "2026-12-18T18:44:55+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C1",
+   "section": "india",
+   "company": "Microsoft",
+   "category": "AI agents and coding tools",
+   "headline": "Coforge Bets on Azure AI Agents to Put IT Operations on Autopilot",
+   "dek": "The expanded Coforge EvolveOps.AI suite includes 28 agents and integrations with more than 120 tools, covering six areas of enterprise IT operations.",
+   "detail": [
+    "The expanded Coforge EvolveOps.AI suite includes 28 agents and integrations with more than 120 tools, covering six areas of enterprise IT operations."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/coforge-adds-azure-based-ai-agents-to-its-it-operations-platform",
+   "published": "2026-12-21T08:47:15+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C7",
+   "section": "india",
+   "company": "",
+   "category": "India AI and startups",
+   "headline": "Lymph Labs Raises ₹38 Cr From upGrad for Medical AI Platform",
+   "dek": "Medical AI startup Lymph Labs secured ₹38 Cr from upGrad to build a retrieval platform and AI tools for doctors.",
+   "detail": [
+    "Founded by engineering and medical graduates, Lymph Labs has raised ₹38 Cr ($4.1 Mn) in funding from edtech major upGrad. The capital will be used to scale its engineering team, expand computing infrastructure, and develop proprietary retrieval systems.",
+    "The startup's platform enables verified doctors to query peer-reviewed journals, clinical trials, and guidelines in plain language, with responses linking directly to sources. Early pilots attracted 3,700 registered doctors and processed 8.5 Lakh queries in September 2026.",
+    "Lymph Labs plans a public launch in early 2027 and will continue to operate independently under its founding team."
+   ],
+   "why": "It illustrates how specialized retrieval-augmented generation systems are securing substantial funding in the Indian healthcare domain.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
+   "published": "2026-12-21T06:06:19+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C8",
+   "section": "india",
+   "company": "Nvidia",
+   "category": "Cloud and GPU access",
+   "headline": "Deloitte India Launches AI Data Centre Digital Twin, Plans ₹100 Cr Investment",
+   "dek": "The launch is a part of Deloitte’s investment in AI labs and facilities, NVIDIA GPU infrastructure, technology platforms, digital twin and simulation",
+   "detail": [
+    "The launch is a part of Deloitte’s investment in AI labs and facilities, NVIDIA GPU infrastructure, technology platforms, digital twin and simulation"
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment",
+   "published": "2026-12-21T05:55:12+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "Z.ai Launches GLM 5.4 Flagship Model on Amazon Bedrock",
+   "update": "Z.ai's GLM 5.4 model is now detailed for integration on Amazon Bedrock with Python and OpenCode.",
+   "since": "2026-12-19",
+   "earlier": "Z.ai launches GLM 5.4 flagship model on Amazon Bedrock",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "story": "C63"
+  },
+  {
+   "headline": "Google Replaces Gemini 4 Hydrogen with New Gemini Helium Model",
+   "update": "Google officially launched Gemini Helium as a lightweight replacement for Gemini 4 Hydrogen.",
+   "since": "2026-12-19",
+   "earlier": "Google releases Gemini Helium model to replace Gemini 4 Hydrogen",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "story": "C67"
+  }
+ ],
+ "question": "How can loop transformer architectures like GLM 5.4 improve reasoning efficiency on single-GPU setups?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 10 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-22",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Amazon / AWS",
+  "headline": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+  "dek": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judge"
+ },
+ "brief": [
+  "India has surpassed the United States to become OpenAI's largest market for weekly active ChatGPT users.",
+  "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock with enhanced vision and batch inference.",
+  "Liquid AI released LFM3-DFlash2 drafters to accelerate 4-bit model generation on edge devices up to 4.5x."
+ ],
+ "stories": [
+  {
+   "id": "C33",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "",
+   "headline": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "dek": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judge",
+   "detail": [
+    "An LLM-as-a-judge (LLMaaJ) uses a large language model (LLM) to review and score the responses or actions taken by a non-deterministic system. LLMaaJ allows for evaluation that is not purely deterministic and requires reasoning such as understanding the intent of queries and using context to judge aspects such as accuracy and tone. Teams use LLMaaJ continuously to evaluate many agent interactions, at a scale that would be difficult to sustain through manual review alone. They then use those scores to optimize the harness of the agent and improve it over time. This iteration loop only works when the judge’s scores are aligned with the judgment of subject matter experts (SMEs).",
+    "A judge is aligned when its scores reflect how SMEs would judge the same response or action against the business requirements. This is harder than it sounds. An agent can reply clearly and confidently to a user’s request and still reach the wrong business outcome. A judge might see that reply and give it a good score because it is complete and well written, while an SME would rate the same session as a failure.",
+    "To check whether a judge is aligned, you compare its scores with SME scores on the same stored sessions. Those sessions form a calibration set. The set would include common as well as edge case requests. Ambiguous inputs, where the agent follows a different trajectory on each run, are particularly useful because they help detect miscalibration of the judge. Until now, building a calibration set from production traffic meant searching through traces in Amazon CloudWatch, choosing sessions by hand, and copying their inputs into test cases.",
+    "In November, we launched dataset generation in Amazon Bedrock AgentCore evaluation, now in public preview. With it, you can turn the sessions that your agent already sends to AgentCore observability into scenarios in an AgentCore dataset. You decide which sessions to include. You can list specific sessions, filter on attributes that your agent records, such as intent or agent version, or select sessions by the scores that a batch or online evaluation gave them."
+   ],
+   "why": "",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "published": "2026-12-21T21:20:55+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C39",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "",
+   "headline": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "dek": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock, featuring enhanced coding, vision, spatial awareness, and batch inference support.",
+   "detail": [
+    "Anthropic has announced Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and the Claude Platform on AWS. Claude Opus 5.6 is designed for complex coding, professional work, and extended tasks such as auditing large codebases or tracing outages.",
+    "The Opus model brings improved vision and spatial understanding, supporting physical simulations, 3D development, video creation, and computer use capabilities. Meanwhile, Claude Sonnet 5.6 enhances everyday coding, document review, and agentic workflows.",
+    "Both models are available via cross-region inference profiles on bedrock-runtime, with Sonnet 5.6 supporting regional profiles in India. Enterprises can also use batch inference for asynchronous workloads at a 50 percent discount."
+   ],
+   "why": "These new models on Bedrock give you powerful, updated tools for advanced agent workflows and coding tasks.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "published": "2026-12-21T19:58:28+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C46",
+   "section": "world",
+   "company": "",
+   "category": "",
+   "headline": "Cross-app-local-ai brings privacy-first local text and speech to macOS",
+   "dek": "An open source macOS application integrates local LLMs, WhisperKit speech-to-text, and Kokoro neural TTS across native apps via hotkeys.",
+   "detail": [
+    "The open source project cross-app-local-ai provides a native macOS application that brings text generation, speech-to-text, and text-to-speech to any Mac application via a single hotkey and floating overlay. It captures selected text, refines it using a context-aware LLM, and lets you accept the result directly back into your app.",
+    "The tool features a multi-tier context detection system that adapts its behavior based on the active application, alongside a per-app memory system that learns your writing preferences over four-hour analysis cycles. User-defined rules take explicit precedence over learned preferences.",
+    "All three AI capabilities run entirely on-device by default, utilizing WhisperKit on the Apple Neural Engine for push-to-talk dictation and Kokoro-82M for neural text-to-speech, with cloud inference through Amazon Bedrock available as an opt-in."
+   ],
+   "why": "It is a practical, open-source reference for building localized, privacy-preserving utility tools on Apple Silicon.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+   "published": "2026-12-21T18:55:13+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C48",
+   "section": "world",
+   "company": "",
+   "category": "",
+   "headline": "Liquid AI launches LFM3-DFlash2 drafters for edge speculative decoding",
+   "dek": "New LFM3-DFlash2 drafter models enable up to 4.5x faster generation on edge devices like laptops and phones using hardware-aware draft trees.",
+   "detail": [
+    "Liquid AI has released the LFM3-DFlash2 drafter family, consisting of LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, tuned specifically for 4-bit versions of LFM3. These speculative decoding draft models generate text much faster on edge hardware while maintaining the exact output distribution of the target models.",
+    "In testing, an Apple M5 Max running LFM3-1.7B achieved 1,353 tokens per second (3.4x faster), while a Samsung Galaxy S26 Ultra reached 178 tokens per second (4.5x faster). The approach builds a tree of candidate tokens based on probabilities, allowing the target model to verify an entire tree in a single forward pass.",
+    "The drafters use a block size of 16 and can be run locally using the lfm3-metal inference engine on Apple silicon or optimized 4-bit formats on Snapdragon NPUs."
+   ],
+   "why": "This is a direct playbook for accelerating local model inference on resource-constrained hardware.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "published": "2026-12-21T18:12:39+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C51",
+   "section": "world",
+   "company": "",
+   "category": "",
+   "headline": "Highlights from Git 2.98",
+   "dek": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on ",
+   "detail": [
+    "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.",
+    "The open source Git project just released Git 2.98. The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released. If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance release, the next feature release is 2.98. The project skipped the intervening version numbers on purpose.",
+    "Jumping from 2.56.1 to 2.98.0 is intended to be a signal that Git 3.0 is approaching. The major version number bump to 3.0 will include a number of significant changes that may require action or awareness from users. At a minimum, some are breaking changes for third-party tools based on Git, such as making SHA-256 the default for object IDs in new repositories, making reftable the default for storing branches and tags and other references in newly created repositories, and requiring Rust to build Git from source. The plan as it currently stands is this:",
+    "v3.0.0 will include all bug fixes since v2.99.0 and will change the defaults that merit the major version number change."
+   ],
+   "why": "",
+   "source": "GitHub",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "published": "2026-12-21T17:30:16+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C52",
+   "section": "world",
+   "company": "",
+   "category": "",
+   "headline": "NVIDIA Isaac Sim adds native API support for Microduck robotics",
+   "dek": "Simulate and test Microduck robot applications using NVIDIA Isaac Sim, Cosmos, Nemotron 3.5 Bolt, and Jetson Orin Nano hardware-in-the-loop.",
+   "detail": [
+    "NVIDIA Isaac Sim now supports Microduck's native APIs, allowing developers to build, simulate, and test robot applications using the same interface as physical hardware. A hardware-in-the-loop setup runs the agent application and Pollen's robot controller on a Jetson Orin Nano, while an RTX workstation runs Isaac Sim and the Newton Physics Engine.",
+    "The application utilizes NVIDIA Nemotron 3.5 Bolt for language understanding and tool selection, paired with NVIDIA Cosmos 3 Edge as a vision-language model to analyze camera feeds from the robot. Simulated sensors and joint controllers enable agents to interpret text requests and visually navigate environments like an office café.",
+    "Developers can deploy identical application code between the simulated environment and physical Microduck units via a shared WebRTC network interface."
+   ],
+   "why": "This setup mirrors cutting-edge edge-AI and computer-vision pipelines running locally on Jetson hardware.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "published": "2026-12-21T17:08:49+00:00",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C55",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "",
+   "headline": "70 of our most helpful tips and prompts of 2026",
+   "dek": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "detail": [
+    "Here are some of the best tips, prompts, and ideas we shared this year for using Gemini, Search, and other Google tools. Try them to plan trips, turn ideas into working apps, and more.",
+    "Consider this a year's worth of tips all in one place. We spent 2026 sharing ways to get more out of our latest Gemini models, AI Mode in Search, Ask Maps, Gemini in Chrome, and more, and here are 70 of the most helpful. Read on to get help with whatever's on your plate, like prototyping a working web app, planning a trip on a budget, organizing dense research, and plenty of other day-to-day tasks.",
+    "1. Turn rough notes into a polished resume with Gemini.Share your raw accomplishments and a target job description in the Gemini app to tighten action verbs, quantify results, and align your experiences with the role. Try a prompt like: “Act as a professional resume writer. Use my raw, unedited notes about my past work and turn it into four high-impact resume bullets for a _____ role. Start each bullet with a strong action verb. Keep the tone executive, clear, and ATS-friendly.”",
+    "2. Draft docs and search your inbox hands-free with Workspace voice features.Get work and life admin done, no hands needed. Speak naturally across Gmail, Google Docs, and Google Keep to dictate rough drafts, pull key details from your inbox, and jot down quick ideas while moving around."
+   ],
+   "why": "",
+   "source": "Google AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "published": "2026-12-21T16:00:00+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C56",
+   "section": "world",
+   "company": "Microsoft",
+   "category": "",
+   "headline": "These are the Copilot skills GitHub employees use every day",
+   "dek": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+   "detail": [
+    "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
+    "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context?",
+    "Laura Coursen (@lecoursen), a technical writer at GitHub, built a Copilot skill to find and open the pages she needs to check. Laura still does the review.",
+    "I like the line Laura drew. She handed off the setup and kept the judgment. Try asking yourself: What do I want Copilot to get ready for me?"
+   ],
+   "why": "",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "published": "2026-12-21T16:00:00+00:00",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C76",
+   "section": "world",
+   "company": "",
+   "category": "",
+   "headline": "Self-Managing Agent Teams Achieve Collective Intelligence",
+   "dek": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most mu",
+   "detail": [
+    "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the wo"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.34628",
+   "published": "2026-12-20T19:00:00.000Z",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C77",
+   "section": "world",
+   "company": "",
+   "category": "",
+   "headline": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+   "dek": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses t",
+   "detail": [
+    "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.34071",
+   "published": "2026-12-20T19:00:00.000Z",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C1",
+   "section": "india",
+   "company": "OpenAI",
+   "category": "India AI and startups",
+   "headline": "India is ChatGPT's Largest Market With 1.2 Billion Weekly Users Globally",
+   "dek": "OpenAI's first Public Benefit Impact Report reveals that India has the highest number of weekly ChatGPT users globally, while more than 90% of its worldwide",
+   "detail": [
+    "Over 90% of global users access OpenAI's products for free, showcasing its wide accessibility.",
+    "India's diverse user base includes students, teachers, developers, and entrepreneurs, reflecting AI adoption across sectors.",
+    "OpenAI is expanding its presence in India through partnerships focused on infrastructure and education.",
+    "The company plans to introduce a certification programme in India, with TCS as the first participant outside the US."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/india-emerges-as-chatgpts-largest-market-with-12-billion-weekly-users-globally",
+   "published": "2026-12-22T08:52:33+00:00",
+   "full_article": true,
+   "n": 11
+  },
+  {
+   "id": "C2",
+   "section": "india",
+   "company": "OpenAI",
+   "category": "India AI and startups",
+   "headline": "Cognizant Launches Oracle Finance Service With OpenAI Models",
+   "dek": "The offering spans five finance functions, with agent autonomy configured around enterprise policies, risk limits and regulatory requirements.",
+   "detail": [
+    "Cognizant launched a service integrating OpenAI models with Oracle's finance applications to automate financial workflows.",
+    "The service, named Agentic Finance Transformation, is part of Cognizant's Frontier Finance Suite.",
+    "It covers five key finance functions, including order-to-cash and financial planning.",
+    "The launch follows Oracle's partnership with OpenAI, enhancing access to various Oracle applications."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models",
+   "published": "2026-12-22T08:10:01+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C3",
+   "section": "india",
+   "company": "Anthropic",
+   "category": "India AI and startups",
+   "headline": "Anthropic introduces 14-day waiting period for AI self-improvement",
+   "dek": "Anthropic trialed a 14-day restriction preventing employees from using new frontier models for recursive self-improvement research.",
+   "detail": [
+    "Anthropic completed its first trial of a 14-day waiting period that blocks employees from using newly developed frontier AI models for research aimed at building more capable successors. The policy successfully reduced the internal compute allocation for capabilities research from 12 percent down to 0.3 percent during the model's first two weeks.",
+    "The restriction targeted recursive self-improvement (RSI) risks, covering compute multipliers, training acceleration code, and reinforcement-learning environments. AI agents were deployed alongside human oversight to monitor compliance with the rules.",
+    "While general safety and security work remained permitted, the trial highlights growing industry measures to maintain human control over accelerating AI development cycles."
+   ],
+   "why": "It shows how leading AI labs are structurally managing the safety risks of recursive capability gains.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-puts-a-14-day-speed-bump-on-ai-self-improvement",
+   "published": "2026-12-22T08:05:19+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [],
+ "question": "How can you balance deploying heavier frontier models on cloud infrastructure with optimizing smaller models for single-GPU or edge execution?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 13 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

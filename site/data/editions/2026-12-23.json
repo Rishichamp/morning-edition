@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-23",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+  "dek": "Anthropic brings Claude Opus 5.6 and Claude Sonnet 5.6 to Amazon Bedrock and AWS, introducing stronger spatial reasoning, visual tool use, and multi-agent coordination."
+ },
+ "brief": [
+  "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock with advanced spatial and visual tool use.",
+  "Alibaba launched Qwen4-35B-A3B, an open-weight mixture-of-experts model capable of generating playable web games locally.",
+  "Liquid AI introduced LFM3-DFlash2 drafters, boosting edge inference speeds up to 4.5x via speculative decoding."
+ ],
+ "stories": [
+  {
+   "id": "C72",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "Model launches",
+   "headline": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "dek": "Anthropic brings Claude Opus 5.6 and Claude Sonnet 5.6 to Amazon Bedrock and AWS, introducing stronger spatial reasoning, visual tool use, and multi-agent coordination.",
+   "detail": [
+    "Anthropic has introduced Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and the Claude Platform on AWS. Claude Opus 5.6 is designed for complex coding, professional tasks, and long document analysis, while Claude Sonnet 5.6 improves routine coding, agentic workflows, and knowledge work.",
+    "Claude Opus 5.6 features enhanced vision and spatial awareness, allowing it to build interactive 3D simulations, reason about physical parts, and generate short videos and animated explainers through code. It also supports computer use to navigate websites and desktop apps by reading the screen.",
+    "Claude Sonnet 5.6 improves bug fixing, generates structured data from screenshots and mockups, and builds interactive web apps from short descriptions. Both models support batch inference on Amazon Bedrock at a 50 per cent discount for asynchronous workloads.",
+    "AWS provides governance and security tools including IAM for access control, CloudTrail for activity logging, CloudWatch for metrics, and Bedrock Guardrails. Zero data retention is available on Claude Opus 5.6 for eligible accounts using the aws_review mode."
+   ],
+   "why": "As someone working with deep learning models, you can leverage these advanced Bedrock models and batch inference options for heavy computational workflows.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "published": "2026-12-21T19:58:28+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C15",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "AI agents and coding tools",
+   "headline": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "dek": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinfo",
+   "detail": [
+    "Zuora’s on-call engineers rely on an AI agent to help triage telemetry anomalies across thousands of customer tenants, so the agent’s incident recall matters most. Zuora powered this agent with Claude Sonnet 4.5 in production. Zuora wanted to run the same agent on Qwen3.6-27B, an open-weight model, to fit its requirements for model customization. Getting there required improving the model for a multi-turn, tool-using agent without human-labeled data, against a live telemetry database that changed every minute.",
+    "In this post, we show the three steps that Zuora took, starting with a replayable mock environment built from production traces. Next, we used Amazon Bedrock AgentCore, a platform to build, connect, and optimize agents at scale with any framework or model. With AgentCore optimization recommendations (a capability of Amazon Bedrock AgentCore), we improved the agent’s system prompt from traces in AgentCore observability, without any training. Finally, we fine-tuned the Qwen3.6-27B model with multi-turn reinforcement learning (RL) in Amazon SageMaker AI, a service to build, train, and deploy machine learning models. In Zuora’s testing, these steps raised P2 incident recall from 55.6% to 95.7% in offline evaluation and from 45.3% to 93.3% in online production evaluation. Zuora’s data stayed within its AWS data boundary, and we didn’t share it with the model provider or use it to train foundation models.",
+    "Zuora runs Ananta, an internal multi-agent platform built by its Cloud and Customer Reliability Engineering team. Engineers interact with Ananta in Slack, and it routes requests to specialized sub-agents. One of the most critical components is the Customer Reliability Engineering (CRE) agent. When the monitoring stack detects an anomaly for a tenant’s service metric (volume, errors, p95 latency, and so on), the CRE agent investigates it. The agent finds the relevant dashboards and query templates, computes analysis windows, and runs SQL queries against Zuora’s telemetry database. It then returns a structured verdict: P2, P3, P4, or no incident.",
+    "A complete agent session has about 6–9 turns and 20–30 tool calls, and the agent handles 80–100 alerts per day. The agent has read-only access to telemetry and returns one of four fixed verdicts. On-call engineers review the incidents that it raises and decide what action to take. See the complete workflow of the CRE agent in the following figure."
+   ],
+   "why": "",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "published": "2026-12-22T23:26:22+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C19",
+   "section": "world",
+   "company": "Mistral",
+   "category": "Model launches",
+   "headline": "Mistral AI launches dedicated scientific research unit Mistral Discovery",
+   "dek": "Mistral AI has launched Mistral Discovery, a unit dedicated to creating open, affordable AI models for scientific fields like physics and drug discovery. The initiative aims to make advanced AI ...",
+   "detail": [
+    "Mistral AI has launched Mistral Discovery, a unit dedicated to creating open, affordable AI models for scientific fields like physics and drug discovery. The initiative aims to make advanced AI ..."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.msn.com/en-in/news/other/mistral-ai-launches-dedicated-scientific-research-unit-mistral-discovery/ar-AA2kaKvD",
+   "published": "2026-12-22T21:30:07+00:00",
+   "full_article": false,
+   "n": 3
+  },
+  {
+   "id": "C66",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "",
+   "headline": "Alibaba Qwen4-35B-A3B Generates Playable Games and Code Locally",
+   "dek": "Alibaba’s new 35-billion parameter open-weight model runs locally on consumer hardware, generating fully functional HTML games and simulations from chat prompts.",
+   "detail": [
+    "Alibaba released Qwen4-35B-A3B, an open-weight mixture-of-experts model with 35 billion parameters and approximately 3 billion active parameters per token. Released under an Apache 2.0 license, it can be run locally using quantized formats.",
+    "An Unsloth dynamic four-bit quantization allows the model to run locally with as little as 18 GB of RAM. In performance tests, it generated over 90 tokens per second on an RTX 4090, 512 tokens per second on an RTX 5090, and around 102 tokens per second on a 16 GB Blackwell GPU.",
+    "The model demonstrated strong coding capabilities by generating complex, fully playable applications in a single HTML file, including a zombies game with weapon purchases and a Minecraft clone with water physics and an inventory system. It also used Three.js to create a 3D scene of Lake Tahoe.",
+    "Users can run the model locally using GGUF and MLX formats on Hugging Face, Ollama, or Unsloth Desktop, offering a free and privacy-focused option for everyday coding and automation tasks."
+   ],
+   "why": "This open-weight model runs on modest hardware configurations, giving you a powerful local tool for coding and experimentation on your cloud GPU setup.",
+   "source": "News search",
+   "url": "https://www.geeky-gadgets.com/alibaba-qwen-4-35b-a3b-local-games/",
+   "published": "2026-12-22T01:16:00+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C74",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "dek": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle ",
+   "detail": [
+    "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning comp"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.36899",
+   "published": "2026-12-21T19:00:00.000Z",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C77",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+   "dek": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experime",
+   "detail": [
+    "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.37602",
+   "published": "2026-12-21T19:00:00.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C81",
+   "section": "world",
+   "company": "",
+   "category": "Cloud and GPU access",
+   "headline": "Liquid AI Launches LFM3-DFlash2 Speculative Decoding Drafters",
+   "dek": "Liquid AI introduces LFM3-DFlash2 draft models, accelerating edge inference up to 4.5x on mobile and laptop hardware without altering target output distributions.",
+   "detail": [
+    "Liquid AI has released the LFM3-DFlash2 family, consisting of LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, which act as speculative decoding draft models for LFM3-1.7B and LFM3-VL-2B. Each drafter features 338.8M parameters and drafts blocks of 15 tokens in a single pass.",
+    "The architecture builds a draft tree from top-scoring candidate paths, adapting its shape based on model confidence. The 4-bit target model then verifies the entire tree in a single forward pass, preserving the exact output distribution of the target model alone.",
+    "Tested on an Apple M5 Max, LFM3-1.7B with a tree size of 15 generated 1,353 tokens per second, achieving a 3.4x speedup over the baseline. On a Samsung Galaxy S26 Ultra using a tree size of 34, it reached 178 tokens per second on the NPU, representing a 4.5x speedup.",
+    "The drafters are available on Hugging Face, and developers can test them using the lfm3-metal reference engine on Apple silicon devices equipped with Metal 4 Neural Accelerators."
+   ],
+   "why": "Understanding hardware-aware speculative decoding techniques helps you optimize inference latency when deploying smaller models on edge or constrained hardware.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "published": "2026-12-21T18:12:39+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C84",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "NVIDIA Isaac Sim Adds Native API Support for Microduck Robotics",
+   "dek": "NVIDIA Isaac Sim 6.2 now supports native Microduck robot APIs, enabling hardware-in-the-loop simulation with local vision-language and language models.",
+   "detail": [
+    "NVIDIA Isaac Sim now integrates native APIs for Pollen’s Microduck robot, allowing developers to test robot applications in simulation using the same interface as physical hardware. A hardware-in-the-loop setup runs the simulation on a Linux GPU workstation while agent software executes on a Jetson Orin Nano.",
+    "The simulation environment utilizes the Newton Physics Engine to model joint movements, floor contacts, and sensor data. A simulated time-of-flight sensor and head-mounted virtual camera provide environmental feedback to the robot controller.",
+    "The Jetson Orin Nano runs local AI models including NVIDIA Nemotron 3.5 Bolt E2B 2GB for language understanding and tool selection, alongside NVIDIA Cosmos 3 Edge as a vision-language model to process camera video and identify objects.",
+    "Developers can launch the simulation via Docker, stream camera feeds over WebRTC, and command the robot through a browser console to evaluate policies and navigation behaviors in controlled office café scenarios."
+   ],
+   "why": "This integration provides a practical framework for testing computer vision and robotics policies in simulation before deploying them to edge hardware.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "published": "2026-12-21T17:08:49+00:00",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C88",
+   "section": "world",
+   "company": "Mistral",
+   "category": "Image, video and audio AI",
+   "headline": "Mistral AI Releases Voxtral 3.1 Multilingual Speech Models",
+   "dek": "Mistral AI launches Voxtral 3.1, a point release supporting 54 languages with enhanced transcription accuracy, low latency, and voice cloning capabilities.",
+   "detail": [
+    "Mistral AI has introduced Voxtral 3.1, a family of multilingual transcription and speech models targeting developers and enterprise teams. The lineup includes Voxtral Small Transcribe 3.1, Mini Transcribe 3.1, Mini Transcribe Realtime 3.1, and Mini TTS 3.1 for text-to-speech conversion.",
+    "The point release extends language support to 54 languages while keeping pricing unchanged at $0.0035 to $0.008 per minute for transcription and $13 per million characters for text-to-speech. Mistral reports that Voxtral Small Transcribe 3.1 makes 37 per cent fewer errors than competing solutions.",
+    "The models are available in public preview via EU-hosted and US-hosted APIs, and they also support self-hosting. Regional and self-hosted options are designed to help regulated companies maintain data sovereignty and compliance when processing voice data.",
+    "Mistral positions the Voxtral 3.1 release for real-time voice agents, call handling, and meeting transcription use cases requiring low latency and secure deployment."
+   ],
+   "why": "Keeping track of multilingual speech model releases helps you evaluate efficient audio-processing tools for multimodal AI pipelines.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/mistral-ai-voxtral-3-1-multilingual-transcription/",
+   "published": "2026-12-21T13:19:00+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C93",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "dek": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motio",
+   "detail": [
+    "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates."
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.35514",
+   "published": "2026-12-20T19:00:00.000Z",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C39",
+   "section": "india",
+   "company": "AMD",
+   "category": "Cloud and GPU access",
+   "headline": "HCLTech Launches AMD AI Factory Hub in Chennai",
+   "dek": "The new AI Factory Hub in Chennai allows enterprises to test AI infrastructure and optimize workloads using AMD's advanced technologies.",
+   "detail": [
+    "The new AI Factory Hub in Chennai allows enterprises to test AI infrastructure and optimize workloads using AMD's advanced technologies."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-amd-ai-factory-hub-in-chennai",
+   "published": "2026-12-22T13:22:09+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C45",
+   "section": "india",
+   "company": "Amazon / AWS",
+   "category": "Jobs, hiring and internships",
+   "headline": "8 Forward Deployed Engineer Certifications Worth Earning in 2027, Ranked",
+   "dek": "The best forward deployed engineer (FDE) certifications for 2027, ranked on exam, verification, validity and syllabus, from ADaSci and GSDC to AWS and the IITs.",
+   "detail": [
+    "The best forward deployed engineer (FDE) certifications for 2027, ranked on exam, verification, validity and syllabus, from ADaSci and GSDC to AWS and the IITs."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/best-forward-deployed-engineer-certifications-2027",
+   "published": "2026-12-22T09:30:00+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C53",
+   "section": "india",
+   "company": "OpenAI",
+   "category": "India AI and startups",
+   "headline": "Cognizant Launches Oracle Finance Service With OpenAI Models",
+   "dek": "The offering spans five finance functions, with agent autonomy configured around enterprise policies, risk limits and regulatory requirements.",
+   "detail": [
+    "The offering spans five finance functions, with agent autonomy configured around enterprise policies, risk limits and regulatory requirements."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models",
+   "published": "2026-12-22T08:10:01+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "update": "Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 are now officially deployed and available on Amazon Bedrock and AWS.",
+   "since": "2026-12-22",
+   "earlier": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "story": "C72"
+  }
+ ],
+ "question": "How can local quantization and speculative decoding strategies be balanced to maximize inference throughput on single-GPU setups?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 9 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

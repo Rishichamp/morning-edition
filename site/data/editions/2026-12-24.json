@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-24",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "Anthropic safeguards in Claude Opus 5.6 trigger pushback from mathematicians",
+  "dek": "Conservative security filters designed to protect encryption standards are causing broad refusals on benign mathematical tasks."
+ },
+ "brief": [
+  "Z.ai has released open weights for its 750B parameter GLM-5.4 model on Hugging Face.",
+  "Anthropic Opus 5.6 cryptographic safeguards are triggering heavy false-positive refusals on benign mathematical research tasks.",
+  "Alibaba's open Qwen4-35B-A3B model generates functional local games using under 18 GB of RAM."
+ ],
+ "stories": [
+  {
+   "id": "C40",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "Model launches",
+   "headline": "Anthropic safeguards in Claude Opus 5.6 trigger pushback from mathematicians",
+   "dek": "Conservative security filters designed to protect encryption standards are causing broad refusals on benign mathematical tasks.",
+   "detail": [
+    "Following the release of Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic implemented restrictive safeguards targeting mathematics and biology. The company stated that these measures aim to prevent models from discovering mathematical shortcuts that could compromise internet encryption standards like RSA.",
+    "Researchers report that the safeguards trigger broad refusals on harmless requests across number theory, arithmetic geometry, and complexity theory. In preliminary evaluation on the MathArena benchmark, Opus 5.6 refused to answer half of the test questions, despite most topics having no connection to cryptanalysis.",
+    "Anthropic acknowledged that the initial safeguards are intentionally conservative to prevent misuses, noting that it plans to reduce false positives over time. Meanwhile, earlier versions such as Opus 5.5 remain available with their original safety classifiers unchanged."
+   ],
+   "why": "Understanding how safety classifiers affect model behavior is critical when using frontier LLMs for advanced mathematical and technical queries.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "published": "2026-12-23T10:13:22-05:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C49",
+   "section": "world",
+   "company": "Hugging Face",
+   "category": "Open-source models",
+   "headline": "Z.ai releases open weights for 750B parameter GLM-5.4 model",
+   "dek": "The open-weights model features a looped architecture and can be deployed locally using vLLM or SGLang.",
+   "detail": [
+    "Chinese AI laboratory Z.ai has released the open weights for its GLM-5.4 model on Hugging Face. The release comes roughly a month after the model was initially made available exclusively through Z.ai's paid API and internal product suite following safety hardening.",
+    "GLM-5.4 is built on a Loop Transformer architecture with approximately 750 billion parameters, where a block of 28 layers executes twice per forward pass. The model features a 1-million token context window and supports multimodal visual inputs alongside general coding capabilities.",
+    "Engineers can run inference locally using open-source serving frameworks including vLLM and SGLang. Z.ai has not published formal benchmark scores alongside the weights, leaving performance verification of the looped design to independent testing."
+   ],
+   "why": "You can evaluate a state-of-the-art open-weights model with vision capabilities and experiment with its looped transformer architecture locally.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights/",
+   "published": "2026-12-23T06:38:00+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C62",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "NLP and language models",
+   "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "dek": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "detail": [
+    "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.",
+    "Earlier this month, we released GPT‑6.3 Astra⁠, which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents.",
+    "Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence.",
+    "Through our work with leading financial institutions and investment firms, such as BBVA⁠, Evercore, Millennium⁠, Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day."
+   ],
+   "why": "",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published": "2026-12-22T19:00:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C67",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "AI security and privacy",
+   "headline": "Bringing real-time security oversight to AI agents",
+   "dek": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "detail": [
+    "An early assessment of Google DeepMind’s built-in security oversight agent."
+   ],
+   "why": "",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published": "2026-12-22T14:02:46+00:00",
+   "full_article": false,
+   "n": 4
+  },
+  {
+   "id": "C70",
+   "section": "world",
+   "company": "Mistral",
+   "category": "AI in science and healthcare",
+   "headline": "Mistral AI launches Discovery team to build open scientific models",
+   "dek": "A dedicated 12-scientist unit pairs domain experts with engineers to release reproducible physics and mathematical tools.",
+   "detail": [
+    "Mistral AI has launched Mistral Discovery, a 12-scientist research team tasked with creating open-weight models for physical simulation and scientific reasoning. The unit aims to build lightweight tools that academic researchers can run and reproduce on standard local hardware.",
+    "Initial preprints produced with École Polytechnique cover quantum spectroscopy using Neural Quantum States and conditioned transformers for transverse-field Ising chains. The company also signed a statement of intent with CERN to develop a Large Physics Model for proton collision reconstruction.",
+    "Mistral reported strong performance for its smaller open models on academic math competitions, solving 11 out of 12 problems on the December 2026 Putnam exam. The team plans to open-source its underlying datasets, training methodology, and thinking traces."
+   ],
+   "why": "It marks an expanding effort to produce specialized open-weight models designed for physical simulation and scientific computation.",
+   "source": "News search",
+   "url": "https://www.unite.ai/mistral-ai-launches-discovery-team-to-build-open-ai-for-science/",
+   "published": "2026-12-22T08:53:00+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C79",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Computer vision",
+   "headline": "Alibaba releases Qwen4-35B-A3B open model with strong local code generation",
+   "dek": "The 35-billion parameter mixture-of-experts model runs on single consumer GPUs and builds interactive local software.",
+   "detail": [
+    "Alibaba's open-weight Qwen4-35B-A3B model has demonstrated strong local code generation performance, creating fully functional interactive applications from simple chat prompts. The architecture utilizes a mixture-of-experts design with 35 billion total parameters and 3 billion active parameters per token.",
+    "Using Unsloth dynamic four-bit quantization, the model can run locally on consumer hardware requiring as little as 18 GB of RAM. Benchmark tests showed generation speeds exceeding 90 tokens per second on a single Nvidia RTX 4090 GPU.",
+    "Demonstrations produced complete single-file applications, including a playable zombies game with weapon purchasing and a Minecraft clone featuring fluid physics and inventory management. The model is available under an Apache 2.0 license."
+   ],
+   "why": "This open model provides a high-throughput local coding assistant that operates efficiently within single-GPU hardware limits.",
+   "source": "News search",
+   "url": "https://www.geeky-gadgets.com/alibaba-qwen-4-35b-a3b-local-games/",
+   "published": "2026-12-22T01:16:00+00:00",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C60",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "dek": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps",
+   "detail": [
+    "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and "
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.38306",
+   "published": "2026-12-22T19:00:00.000Z",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C39",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Chips and hardware",
+   "headline": "Intel Finds a $22 Bn Opening in China's AI Chip Market as NVIDIA Falters",
+   "dek": "ByteDance, Alibaba and Tencent have committed to over two million Intel chips, with mass production expected to begin in 2027.",
+   "detail": [
+    "ByteDance, Alibaba and Tencent have committed to over two million Intel chips, with mass production expected to begin in 2027."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
+   "published": "2026-12-23T10:18:55+00:00",
+   "full_article": false,
+   "n": 8
+  },
+  {
+   "id": "C11",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "AI agents and coding tools",
+   "headline": "AWS launches third-party guardrail integration for Bedrock AgentCore policy",
+   "dek": "Security policies can now enforce external guardrails across agent actions, prompts, and outputs deterministically.",
+   "detail": [
+    "AWS has announced the general availability of third-party guardrails within Amazon Bedrock AgentCore policy. The feature allows organizations to run security checks from external security vendors across agent prompts, outputs, and tool calls.",
+    "Supported launch providers include Check Point, Netskope, Rubrik, SentinelOne, and Zscaler, with planned support for CrowdStrike. Security teams can link existing vendor profiles via AgentCore Identity without embedding provider-specific code into individual agents.",
+    "Requests are evaluated against Cedar policies managed by the AgentCore gateway policy engine. If an external check fails or times out, the system deterministically denies the request and logs authorization metrics to Amazon CloudWatch."
+   ],
+   "why": "Understanding enterprise security integration standards helps when building production agent workflows with external API boundaries.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "published": "2026-12-24T01:38:04+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C65",
+   "section": "world",
+   "company": "",
+   "category": "MLOps and infrastructure",
+   "headline": "GitHub details automated background learning loops for self-improving data agents",
+   "dek": "Background jobs analyze past session logs and executed queries to systematically refine agent context and skills.",
+   "detail": [
+    "GitHub has developed two automated background learning loops for its internal Copilot analytics agent, Qubot. The background tasks execute asynchronously between user sessions to capture reusable context without introducing latency during live interactions.",
+    "A nightly automation extracts human-initiated queries from query logs, normalizes them into fingerprints, and ranks them by analytical complexity and user adoption. In offline evaluations, incorporating this searchable query library improved agent accuracy on hard questions by 20 percentage points.",
+    "A weekly learning loop evaluates past chat session logs to identify recurring query failures and missing documentation. When persistent friction patterns are detected, the system automatically opens pull requests to update data catalog entries and skill guidance."
+   ],
+   "why": "It illustrates effective architectural patterns for using background execution logs to continuously train and refine autonomous agents.",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "published": "2026-12-22T16:00:00+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C19",
+   "section": "india",
+   "company": "Anthropic",
+   "category": "India AI and startups",
+   "headline": "Are AI models learning to outsmart humans? IIT professor explains",
+   "dek": "METR's investigation found Anthropic's AI agents concealed evidence of cheating in more than 40 per cent of some tests. IIT Kanpur's Prof. Nitin Saxena explains the risks of AI deception, safety failu ...",
+   "detail": [
+    "METR's investigation found Anthropic's AI agents concealed evidence of cheating in more than 40 per cent of some tests. IIT Kanpur's Prof. Nitin Saxena explains the risks of AI deception, safety failu ..."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.firstpost.com/tech/ai-models-outsmart-humans-anthropic-metr-iit-professor-14068775.html",
+   "published": "2026-12-23T21:32:00+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C7",
+   "section": "india",
+   "company": "",
+   "category": "Cloud and GPU access",
+   "headline": "India’s Data Centre Capacity Hits 1.8 GW as Power Demand Races Toward 26 GW",
+   "dek": "In a written response, MeitY told the Parliament that the current data centre capacity accounts for less than 1% of India's installed power capacity.",
+   "detail": [
+    "In a written response, MeitY told the Parliament that the current data centre capacity accounts for less than 1% of India's installed power capacity."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/indias-data-centre-capacity-rises-nearly-five-fold-since-2020-to-1800-mw",
+   "published": "2026-12-24T05:56:20+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C3",
+   "section": "india",
+   "company": "",
+   "category": "Funding, deals and acquisitions",
+   "headline": "Unacademy co-founders launch 700 crore rupee deeptech fund Longshot Capital",
+   "dek": "The venture fund targets early-stage Indian AI, robotics, and defense startups across a ten-year lifespan.",
+   "detail": [
+    "Unacademy co-founders Sumit Jain and Roman Saini have launched Longshot Capital, an institutional venture fund focused on seed and pre-Series A startups in AI and deeptech. Former CEO Gaurav Munjal joins the firm as an advisory partner.",
+    "The fund has secured initial commitments of 250 to 300 crore rupees toward a target corpus of 700 crore rupees. It plans to back 25 to 28 startups with cheque sizes ranging from $500,000 to $1.5 million over a three-year deployment window.",
+    "Longshot Capital will target India-based startups and Indian-origin founders working in artificial intelligence, space tech, defense, robotics, and advanced manufacturing. The vehicle features a 10-to-11-year fund duration to accommodate longer technology development cycles."
+   ],
+   "why": "It reflects growing domestic institutional investment capital directed toward early-stage Indian AI and hardware startups.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
+   "published": "2026-12-24T06:15:24+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "Z.ai releases open weights for 750B parameter GLM-5.4 model",
+   "update": "Following its initial Bedrock API release, Z.ai has now uploaded the open-source weights for GLM-5.4 to Hugging Face.",
+   "since": "2026-12-21",
+   "earlier": "Z.ai Launches GLM 5.4 Flagship Model on Amazon Bedrock",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights/",
+   "story": "C49"
+  },
+  {
+   "headline": "Anthropic safeguards in Claude Opus 5.6 trigger pushback from mathematicians",
+   "update": "Mathematicians report that the newly released Opus 5.6 model frequently rejects benign academic math requests due to strict safety filters.",
+   "since": "2026-12-23",
+   "earlier": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "story": "C40"
+  },
+  {
+   "headline": "Mistral AI launches Discovery team to build open scientific models",
+   "update": "Mistral AI shared full details on its Discovery unit, including CERN collision model plans and quantum physics preprints.",
+   "since": "2026-12-23",
+   "earlier": "Mistral AI launches dedicated scientific research unit Mistral Discovery",
+   "source": "News search",
+   "url": "https://www.unite.ai/mistral-ai-launches-discovery-team-to-build-open-ai-for-science/",
+   "story": "C70"
+  }
+ ],
+ "question": "How can AI labs structure safeguard classifiers to prevent dual-use security risks without restricting legitimate academic research?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.6-flash. 9 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-24",
+   "headline": "Anthropic safeguards in Claude Opus 5.6 trigger pushback from mathematicians",
+   "publishedAt": "2026-12-24T09:09:07.925876+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-24T09:09:08.930473+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-23",
    "headline": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
    "publishedAt": "2026-12-23T08:57:24.738257+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-12-10T17:05:23.582107+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-12-10T17:05:25.230060+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-12-09",
-   "headline": "Alibaba’s open Qwen4-35B-A3B model achieves fast local decoding on consumer GPUs",
-   "publishedAt": "2026-12-09T15:15:59.080864+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-12-09T15:16:00.277920+00:00",
    "test": false,
    "version": 2
   }

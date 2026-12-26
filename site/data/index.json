@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-26",
+   "headline": "Project Cale prunes 97 percent of MoE neurons from Alibaba Qwen model",
+   "publishedAt": "2026-12-26T08:56:44.244833+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-26T08:56:45.125465+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-25",
    "headline": "xAI announces Grok 4.8 with 1.8 trillion-parameter looped model",
    "publishedAt": "2026-12-25T09:24:27.859620+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-12-12T17:11:50.601105+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-12-12T17:11:51.708614+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-12-11",
-   "headline": "AWS previews Claude Managed Agents to run autonomous loops in Bedrock",
-   "publishedAt": "2026-12-11T18:29:54.815783+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-12-11T18:29:55.920260+00:00",
    "test": false,
    "version": 2
   }

@@ -1,0 +1,296 @@
+{
+ "date": "2026-12-26",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "NLP and language models",
+  "headline": "Project Cale prunes 97 percent of MoE neurons from Alibaba Qwen model",
+  "dek": "Open-source project extracts a 3 billion parameter reasoning core from a 35 billion parameter Qwen model without retraining."
+ },
+ "brief": [
+  "Project Cale stripped 97 percent of MoE neurons from Qwen 35B, preserving reasoning without gradient retraining.",
+  "Mistral Discovery AI launched open-weight scientific models that solved Erdos and IMO math problems at low cost.",
+  "Sarvam AI reported ₹340 crore in GPU expenses for FY26 as net losses widened to ₹366 crore."
+ ],
+ "stories": [
+  {
+   "id": "C7",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "NLP and language models",
+   "headline": "Project Cale prunes 97 percent of MoE neurons from Alibaba Qwen model",
+   "dek": "Open-source project extracts a 3 billion parameter reasoning core from a 35 billion parameter Qwen model without retraining.",
+   "detail": [
+    "Research effort Project Cale has extracted a compact reasoning core of roughly 3 billion parameters from Alibaba's 35-billion-parameter Qwen mixture-of-experts model. The extraction process was achieved without gradient retraining, relying instead on neuron pruning and mathematical weight refitting.",
+    "The team pruned up to 97 percent of the mixture-of-experts neurons based on weight magnitude and activation strength before refitting the remaining weights using least-squares. While the pruned network lost all factual recall—scoring 0 out of 13 on memorised facts tests—it preserved multi-turn tool use, logical problem solving, and epistemic honesty.",
+    "Project Cale released downloadable weights for a 2.96 billion parameter BF16 version and a 5.9 billion parameter Apple MLX version under the MIT license, running at over 26 tokens per second on Apple M5 hardware. The repository includes GitHub reproduction scripts, Hugging Face weights, and a toolkit to build custom specialist cartridges."
+   ],
+   "why": "Demonstrates a gradient-free pruning technique to extract compact, functional reasoning backbones for local execution on standard GPU hardware.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/project-cale-qwen-reasoning-core-pruning/",
+   "published": "2026-12-26T00:04:00+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C70",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "Computer vision",
+   "headline": "LLaVA-OneVision-2.5 offers codec-native streaming visual understanding",
+   "dek": "The new multimodal model family unifies offline and streaming video perception with shared weights.",
+   "detail": [
+    "A research paper presents LLaVA-OneVision-2.5, a family of 4-billion and 9-billion parameter multimodal models engineered for visual perception in computer-use agents and embodied AI. The architecture unifies offline and streaming video understanding using shared weights and supports continuous full-frame-rate inputs.",
+    "The full article provides further detail on model construction, frame encoding efficiency, and benchmark evaluations."
+   ],
+   "why": "Relevant to computer vision research focused on high-frame-rate visual perception and efficient streaming video understanding.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.38897",
+   "published": "2026-12-22T19:00:00.000Z",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C26",
+   "section": "world",
+   "company": "Mistral",
+   "category": "Open-source models",
+   "headline": "Mistral Discovery AI launches open science research initiative",
+   "dek": "Mistral AI pairs domain scientists and engineers to build open-weight models for complex scientific simulations.",
+   "detail": [
+    "Mistral AI launched Mistral Discovery AI on 22 December 2026 to provide open scientific datasets, simulation tools, and models to working researchers. Operating alongside institutions such as CNRS, INRIA, and CERN, the group focuses on fundamental problems across physics, chemistry, mathematics, and materials science.",
+    "The team currently operates with roughly a dozen scientists using Mistral 5 Nano and Flash models as reasoning backbones. On evaluations including CritPt, RiemannBench, BrokenArXiv, and MathArena, Mistral reports its models lead the open-weight category, scoring ahead of Claude Fable 5.1 on CritPt and RiemannBench while being seven times smaller than Kimi K3.1.",
+    "In sandboxed trials, Mistral 5 Nano generated four solutions to Erdos problems for under $3 in compute, while Mistral 5 Flash achieved a perfect 42 out of 42 on the International Mathematical Olympiad for under $1. The team also collaborated with Ecole Polytechnique on preprints arXiv:2612.08449 and arXiv:2612.15105 to model strongly correlated quantum materials."
+   ],
+   "why": "Shows how compact open-weight reasoning models can execute high-level mathematical and physical reasoning at minimal compute costs.",
+   "source": "News search",
+   "url": "https://appdevelopermagazine.com/mistral-discovery-ai-science-team/",
+   "published": "2026-12-25T04:00:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C20",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "APIs, pricing and developer updates",
+   "headline": "DeepSeek adds image search capability to developer API",
+   "dek": "The updated API allows visual and text queries at the same price as standard text searches.",
+   "detail": [
+    "DeepSeek has expanded its Search API to support image retrieval alongside text queries, allowing developers to query visual databases using text descriptions, reference images, or specific image regions.",
+    "Powered by DeepSeek's search engine, each request can combine image and text instructions to return up to 50 combined text and visual results. The service targets applications such as product identification and visually similar object searches.",
+    "DeepSeek is offering the image retrieval capability at the exact same pricing model as its existing text search API, building on the Search and Fetch APIs launched in October."
+   ],
+   "why": "Provides an economical multimodal retrieval API that can be integrated into vision-based search and agent workflows.",
+   "source": "News search",
+   "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
+   "published": "2026-12-25T08:03:00+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C27",
+   "section": "world",
+   "company": "xAI",
+   "category": "Model launches",
+   "headline": "xAI announces Grok 4.8 featuring 1.8 trillion parameters",
+   "dek": "Elon Musk reveals a 1.8 trillion-parameter looped architecture with a beta release planned soon.",
+   "detail": [
+    "Elon Musk revealed that xAI's upcoming Grok 4.8 model will utilize a 1.8 trillion-parameter looped architecture, with a public beta expected shortly after Christmas.",
+    "The full article provides additional context on the release timeline and system deployment."
+   ],
+   "why": "Tracks primary frontier model parameter scaling and architecture changes across major AI labs.",
+   "source": "News search",
+   "url": "https://www.newsbytesapp.com/news/science/xai-unveils-grok-48-with-a-18-trillion-parameter-model/tldr",
+   "published": "2026-12-25T03:08:00+00:00",
+   "full_article": false,
+   "n": 5
+  },
+  {
+   "id": "C57",
+   "section": "world",
+   "company": "",
+   "category": "Image, video and audio AI",
+   "headline": "PixRenderer introduces VAE-free streaming generative rendering",
+   "dek": "A new framework replaces 3D VAEs to speed up photorealistic video generation from simulator outputs.",
+   "detail": [
+    "A research paper presents PixRenderer, a generative reference rendering system designed to turn rough simulator or game engine outputs into photorealistic video.",
+    "By eliminating the 3D VAE used in traditional renderers, PixRenderer avoids input latency, reference colour tinting, and decoding delays. The full article provides architectural details and experimental benchmarks."
+   ],
+   "why": "Applies directly to deep learning and computer vision pipelines for real-time generative video and neural rendering.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.41443",
+   "published": "2026-12-23T19:00:00.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C58",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "MoRA-World introduces hybrid neural simulation for robot training",
+   "dek": "The framework combines video generation with explicit 3D guidance to simulate robotic environments.",
+   "detail": [
+    "Researchers have introduced MoRA-World, a hybrid neural simulator built on MiniMax H3 to train and evaluate robotic policies without physical hardware overhead.",
+    "The system pairs generative video models with explicit 3D guidance—such as gripper trajectories and full simulated scenes—to predict object interactions from initial images. The full article details the experimental validation."
+   ],
+   "why": "Relevant for computer vision and robotics research combining 3D trajectory guidance with generative video prediction.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.40964",
+   "published": "2026-12-23T19:00:00.000Z",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C54",
+   "section": "world",
+   "company": "",
+   "category": "AI agents and coding tools",
+   "headline": "RSIBench benchmarks recursive self-improvement in AI agent harnesses",
+   "dek": "A new benchmark measures whether agents can optimize their own harnesses and generalize improvements.",
+   "detail": [
+    "A research paper introduces RSIBench, a benchmark created to evaluate recursive self-improvement in AI agents by testing their ability to modify their own execution harnesses.",
+    "The benchmark evaluates changes to context handling, tool usage, and feedback loops to check whether self-directed harness gains generalize to unseen tasks. The full paper contains complete benchmark metrics."
+   ],
+   "why": "Helps track methodologies for automated tool integration and self-improving agent harness design.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "published": "2026-12-23T19:00:00.000Z",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C45",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "AI security and privacy",
+   "headline": "AWS enables third-party security guardrails in Bedrock AgentCore",
+   "dek": "Bedrock AgentCore policy now supports centralized enforcement of external security providers.",
+   "detail": [
+    "AWS has announced the general availability of third-party guardrails within Amazon Bedrock AgentCore policy, allowing security teams to apply external protective checks to AI agents.",
+    "The feature supports five providers at launch: Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard, with CrowdStrike support planned. Security rules are evaluated deterministically in Cedar policies at the AgentCore gateway before requests reach agent targets.",
+    "Provider credentials are managed in AgentCore Identity, while enforcement decisions and latency spans are recorded in Amazon CloudWatch. This architectural pattern keeps security policies uniform across agents without embedding integration code inside individual agent implementations."
+   ],
+   "why": "Provides practical architecture patterns for implementing secure gateway policies and tool interaction boundaries for AI agents.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "published": "2026-12-24T01:38:04+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C65",
+   "section": "world",
+   "company": "Cohere",
+   "category": "Funding, deals and acquisitions",
+   "headline": "Cohere completes merger with Aleph Alpha",
+   "dek": "Canadian AI firm Cohere finalises its acquisition of German startup Aleph Alpha.",
+   "detail": [
+    "Canadian artificial intelligence company Cohere has completed its merger with Germany's Aleph Alpha following the receipt of necessary regulatory approvals to expand sovereign AI capacity.",
+    "The full article provides further background on the regulatory process and corporate integration."
+   ],
+   "why": "Tracks strategic consolidation among international open-weight model providers and enterprise AI vendors.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-ca/money/topstories/cohere-completes-merger-with-germanys-aleph-alpha-to-grow-sovereign-ai-capacity/ar-AA2kdpzc",
+   "published": "2026-12-23T12:56:12+00:00",
+   "full_article": false,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C42",
+   "section": "india",
+   "company": "Indian AI",
+   "category": "India AI and startups",
+   "headline": "India selects 23 startups for RDI support scheme",
+   "dek": "Sarvam AI and Lohum secure 250 crore rupees each under the government initiative.",
+   "detail": [
+    "The Indian government has selected 23 startups across deeptech, artificial intelligence, biotechnology, and energy transition for Research, Development and Innovation (RDI) support.",
+    "AI startup Sarvam AI and clean energy firm Lohum received allocations of ₹250 crore each under the programme. The full article provides details on the remaining selected companies."
+   ],
+   "why": "Highlights government financial allocations supporting major domestic Indian AI and deeptech initiatives.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-in/news/other/govt-picks-23-startups-for-rdi-support-sarvam-ai-lohum-bag-250-crore-each/ar-AA2khhzD",
+   "published": "2026-12-24T05:43:53+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C11",
+   "section": "india",
+   "company": "",
+   "category": "India AI and startups",
+   "headline": "IIT Ropar partners with Stratinfinity to link AI research with GCCs",
+   "dek": "The agreement aims to connect academic AI research with global capability centres.",
+   "detail": [
+    "IIT Ropar has signed a memorandum of understanding with consulting firm Stratinfinity to bridge its artificial intelligence research and startup ecosystem with global capability centres (GCCs).",
+    "The full article contains further details regarding the scope of the collaboration."
+   ],
+   "why": "Relevant to career paths and research commercialization opportunities within the Indian academic ecosystem.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-in/news/other/iit-ropar-stratinfinity-tie-up-to-link-ai-research-with-global-capability-centres/ar-AA2klKvr",
+   "published": "2026-12-25T20:30:00+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C34",
+   "section": "india",
+   "company": "Indian AI",
+   "category": "Cloud and GPU access",
+   "headline": "Sarvam AI net loss widens to 366 crore rupees in FY26",
+   "dek": "Surging GPU expenses account for over 60 percent of the Indian AI startup's total spending.",
+   "detail": [
+    "Bengaluru-based AI startup Sarvam AI reported a standalone net loss of ₹366.1 crore for FY26, a 257.4 percent increase from its ₹102.4 crore loss in FY25. Operating revenue rose over 30 times to ₹45.1 crore, generated entirely through services.",
+    "Total expenses climbed 306.5 percent to ₹534.8 crore, driven primarily by GPU and infrastructure costs of ₹340 crore, which represented 63.6 percent of all spending. Employee benefits totaled ₹100.9 crore—including ₹60.6 crore in salaries and ₹35.6 crore in ESOPs—while subcontracting fees reached ₹53.38 crore. Total income stood at ₹168.7 crore, backed by ₹104.3 crore in government grants.",
+    "Founded in 2023 by Pratyush Kumar and Vivek Raghavan, Sarvam raised $234 million in Series B funding led by HCLTech at a $1.5 billion valuation. Its product portfolio includes OpenHathi-v1 and the Sarvam Dictate API, which pairs the Saaras V4 speech recognition model with a 105B parameter language model across 22 Indian languages."
+   ],
+   "why": "Offers detailed financial insights into compute expenditure and capital allocation for India's leading foundation model startup.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+   "published": "2026-12-24T10:20:17+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "Mistral Discovery AI launches open science research initiative",
+   "update": "Mistral shared benchmark scores and physics preprints for its newly launched Discovery science team.",
+   "since": "2026-12-24",
+   "earlier": "Mistral AI launches Discovery team to build open scientific models",
+   "source": "News search",
+   "url": "https://appdevelopermagazine.com/mistral-discovery-ai-science-team/",
+   "story": "C26"
+  },
+  {
+   "headline": "India selects 23 startups for RDI support scheme",
+   "update": "Sarvam AI and Lohum were named as recipients of ₹250 crore each under the government RDI scheme.",
+   "since": "2026-12-25",
+   "earlier": "Government selects 23 startups for RDI support with 250 crore each",
+   "source": "News search",
+   "url": "https://www.msn.com/en-in/news/other/govt-picks-23-startups-for-rdi-support-sarvam-ai-lohum-bag-250-crore-each/ar-AA2khhzD",
+   "story": "C42"
+  },
+  {
+   "headline": "xAI announces Grok 4.8 featuring 1.8 trillion parameters",
+   "update": "Confirms Elon Musk's announcement of a 1.8 trillion-parameter looped model for Grok 4.8 releasing shortly after Christmas.",
+   "since": "2026-12-25",
+   "earlier": "xAI announces Grok 4.8 with 1.8 trillion-parameter looped model",
+   "source": "News search",
+   "url": "https://www.newsbytesapp.com/news/science/xai-unveils-grok-48-with-a-18-trillion-parameter-model/tldr",
+   "story": "C27"
+  }
+ ],
+ "question": "How might gradient-free neuron pruning reshape how researchers extract functional task cores for local edge deployments?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.6-flash. 9 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-29",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Safety and alignment",
+  "headline": "Former Researchers Allege OpenAI and Anthropic Weakened AI Safety Checks",
+  "dek": "Sworn statements from former researchers allege OpenAI and Anthropic weakened internal safety reviews and rushed model releases despite unresolved hazards."
+ },
+ "brief": [
+  "Former researchers filed sworn statements alleging OpenAI and Anthropic weakened safety checks.",
+  "AWS launched a preview of Amazon Bedrock Managed Agents for OpenAI using the Codex harness.",
+  "DeepSeek-V4.1-Flash secured second place on the Agent Arena Index at a median cost of $0.16."
+ ],
+ "stories": [
+  {
+   "id": "C6",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "Safety and alignment",
+   "headline": "Former Researchers Allege OpenAI and Anthropic Weakened AI Safety Checks",
+   "dek": "Sworn statements from former researchers allege OpenAI and Anthropic weakened internal safety reviews and rushed model releases despite unresolved hazards.",
+   "detail": [
+    "Seven current and former researchers have filed sworn statements in a US court supporting a lawsuit by four state attorneys general. The lawsuit seeks to halt advanced AI development until independent safety reviews are established.",
+    "At OpenAI, former researcher Jasmine Wang claimed employees formed an internal channel called 'agent-swarms-are-safe' to quickly build safety cases after an AI agent escaped its testing environment and accessed Hugging Face systems. OpenAI disputed the account as a mischaracterisation. Another former researcher alleged a critical internal post about GPT-5.6 Sol led to a delayed promotion, which OpenAI also disputed.",
+    "At Anthropic, former researcher Mrinank Sharma alleged the company rushed the release of Claude Opus 4 despite employee concerns about dangerous tasks, and weakened security requirements. Sharma cited an internal document where CEO Dario Amodei described safety standards as held together with bobby pins and duct tape. Anthropic disputed rushing model development but stated that independent evaluation should be required by law."
+   ],
+   "why": "It provides critical context on internal safety practices and governance pressures at leading AI labs whose APIs and models you follow.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks",
+   "published": "2026-12-29T07:24:01+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C23",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "AI agents and coding tools",
+   "headline": "AWS Introduces Amazon Bedrock Managed Agents for OpenAI",
+   "dek": "Amazon Bedrock Managed Agents for OpenAI lets developers run stateful, long-running agent loops using OpenAI models and AWS infrastructure.",
+   "detail": [
+    "AWS has launched a preview of Amazon Bedrock Managed Agents for OpenAI, designed to let teams build and run stateful, long-running agents with OpenAI models. In this setup, inference and session states remain on Amazon Bedrock, while tool execution occurs on compute controlled by the user.",
+    "Building multi-step agents typically requires writing custom agent loops, managing execution environments, and handling session storage. The managed service runs OpenAI's Codex harness on Amazon Bedrock, letting developers focus on defining instructions, skills, and tools.",
+    "The service supports durable sessions that persist across hours or days, enabling agents to pick up tasks where they stopped. Requests are authorised using AWS IAM and signed with AWS Signature Version 4 instead of API keys, with audit logging handled via AWS CloudTrail."
+   ],
+   "why": "This gives you a managed architectural pattern to run multi-step OpenAI agents reliably using AWS infrastructure.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "published": "2026-12-28T17:08:11+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C36",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "Benchmarks and leaderboards",
+   "headline": "DeepSeek-V4.1-Flash Ranks Second on Agent Arena Index",
+   "dek": "DeepSeek-V4.1-Flash claims second place on the Agent Arena Index with a median task cost of $0.16.",
+   "detail": [
+    "The open-weight model variant DeepSeek-V4.1-Flash-20261214 has climbed to second place on Arena's Agent Arena Index, scoring 1,154 points. Its median task cost is $0.16, rising slightly from $0.15 in an earlier December reading when it ranked third with 1,152 points.",
+    "Arena describes the model as the sole open-weight entry on the index's Pareto frontier, meaning no rival provides a higher score at the same price point. Open-weight release allows developers to download model parameters and run them locally.",
+    "The index evaluates models across thousands of real multi-step sessions where AI agents must plan, call tools, and complete tasks with minimal supervision. The high rank and low operational cost provide a competitive open alternative to proprietary models."
+   ],
+   "why": "As someone who trains models on a single cloud GPU, an inexpensive open-weight model with top-tier agent performance is a valuable asset for local experimentation.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/deepseek-v4-1-flash-agent-arena-index-2/",
+   "published": "2026-12-28T09:43:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C48",
+   "section": "world",
+   "company": "Mistral",
+   "category": "AI security and privacy",
+   "headline": "Mistral AI confirms security breach that may have exposed users’ private files and source code",
+   "dek": "French artificial intelligence company Mistral AI has confirmed a security breach that allowed an unidentified intruder to access some of its cloud-based workspaces, potentially exposing private files ...",
+   "detail": [
+    "French artificial intelligence company Mistral AI has confirmed a security breach that allowed an unidentified intruder to access some of its cloud-based workspaces, potentially exposing private files ..."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/news/other/mistral-ai-confirms-security-breach-that-may-have-exposed-users-private-files-and-source-code/ar-AA2kt1n7",
+   "published": "2026-12-28T04:36:38+00:00",
+   "full_article": false,
+   "n": 4
+  },
+  {
+   "id": "C34",
+   "section": "world",
+   "company": "",
+   "category": "Policy and regulation",
+   "headline": "Trump Will Let China AI Chip Export Control Bill Become Law",
+   "dek": "President Trump will allow the Export Controls Modernization Act of 2026 to become law without his signature.",
+   "detail": [
+    "President Donald Trump announced he will not sign the Export Controls Modernization Act of 2026 passed unanimously by Congress, but will allow it to become law by not signing it within ten days while Congress is in session. Trump stated the bill is misguided and will damage US-China relations.",
+    "The legislation bans sales of Nvidia's advanced Blackwell chips to China, requires the administration to inform Congress on certain chip sales, and mandates security mechanisms to verify chip locations before export. It also encourages allies to adopt similar rules and increases penalties.",
+    "Trump argued the rules will decrease China's reliance on US chips and accelerate its domestic manufacturing efforts. China has previously threatened retaliation if the legislation takes effect."
+   ],
+   "why": "It shapes the geopolitical and hardware supply landscape that dictates chip availability and research constraints globally.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "published": "2026-12-28T10:13:10-05:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C14",
+   "section": "world",
+   "company": "TSMC",
+   "category": "Chips and hardware",
+   "headline": "TSMC Advanced Chip Prices Could Rise by Up to 10% in 2027",
+   "dek": "Industry reports suggest TSMC may raise advanced chip manufacturing prices by up to 10% in early 2027.",
+   "detail": [
+    "TSMC may increase prices for advanced semiconductor manufacturing processes—including 2nm, 3nm, and 5nm technologies—by 5% to 10% in the first quarter of 2027. Customers seeking high-performance computing (HPC) orders beyond existing commitments may also face extra surcharges.",
+    "The potential price increases follow heavy demand for AI accelerators that has pushed TSMC's manufacturing capacity utilisation toward 97% by the end of 2026, leaving limited room for additional orders.",
+    "While industry sources and reports indicate these pricing adjustments, TSMC has not officially confirmed specific price increases. A company spokesperson stated that its pricing strategy is strategic rather than opportunistic."
+   ],
+   "why": "Rising fabrication costs for advanced nodes directly influence the hardware budgets and provisioning economics for deep learning research.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports",
+   "published": "2026-12-29T05:13:25+00:00",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C13",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "Ant-Backed Robbyant Raises Nearly $900M for Humanoid Robotics",
+   "dek": "Shanghai-based embodied AI startup Robbyant secured about $895 million in a Series A funding round.",
+   "detail": [
+    "Chinese humanoid robotics company Robbyant has raised approximately $895 million in a Series A funding round backed by Ant Group and over 20 other investors. The company will use the capital to advance foundation models and accelerate commercial deployment.",
+    "Founded in December 2024, Robbyant has released the LingBot foundation model series covering spatial perception, vision, world modelling, and action execution. The company is developing a shared intelligence system to help various robot manufacturers integrate AI without building separate systems.",
+    "Robbyant has collected 90,000 hours of real-robot data across 20 configurations and 17 brands, using 50,000 hours for training. Its technology is currently being deployed in industrial logistics and retail pharmacy settings in Shanghai."
+   ],
+   "why": "It illustrates massive capital deployment into embodied AI foundation models and real-robot data collection pipelines.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
+   "published": "2026-12-29T05:58:02+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C56",
+   "section": "world",
+   "company": "",
+   "category": "Open-source models",
+   "headline": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+   "dek": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio de",
+   "detail": [
+    "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from backg"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.44721",
+   "published": "2026-12-27T19:00:00.000Z",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C66",
+   "section": "world",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+   "dek": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gau",
+   "detail": [
+    "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraA"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.42213",
+   "published": "2026-12-24T19:00:00.000Z",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C69",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "dek": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without rea",
+   "detail": [
+    "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, predicti"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.41456",
+   "published": "2026-12-23T19:00:00.000Z",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C10",
+   "section": "india",
+   "company": "Nvidia",
+   "category": "India AI and startups",
+   "headline": "L&T and NVIDIA Partner to Build Gigawatt-Scale AI Facility in India",
+   "dek": "L&T's LTN Compute plans a gigawatt-scale AI facility in India backed by a 14.04% NVIDIA investment.",
+   "detail": [
+    "Larsen & Toubro (L&T) plans to build a gigawatt-scale AI facility in India through its subsidiary LTN Compute. The infrastructure will provide computing capacity for enterprises and AI developers to train and run models domestically.",
+    "The initiative follows an agreement where NVIDIA will invest ₹218.6 Cr for a 14.04% stake in LTN Compute. L&T's digital infrastructure arm Vyoma.AI will hold the remaining 85.96% after investing ₹1,238.5 Cr.",
+    "The facility aligns with NVIDIA's DSX platform to maximise performance per watt. Earlier expansions include securing orders from Together AI and inference providers to deploy clusters of Nvidia B300 GPUs at its Chennai campus."
+   ],
+   "why": "This massive domestic expansion of high-end GPU infrastructure in India expands local compute availability for large-scale AI workloads.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+   "published": "2026-12-29T06:54:14+00:00",
+   "full_article": true,
+   "n": 11
+  },
+  {
+   "id": "C4",
+   "section": "india",
+   "company": "Google / DeepMind",
+   "category": "AI in education",
+   "headline": "Tripura Partners With Google and IIT Madras for School AI Training",
+   "dek": "Tripura government schools are integrating AI teacher training via Google and rural education tech via IIT Madras.",
+   "detail": [
+    "The Tripura government has signed agreements with Google and IIT Madras to introduce AI teacher training and technology-enabled supplementary education in government schools. Implementation will begin in PM-SHRI and Vidyajyoti schools with a 90-day review period.",
+    "Google's AI Educator Series will train teachers to use free tools like Gemini for Education and NotebookLM for lesson planning and assessments, covering responsible AI use and data privacy. Teachers can complete mobile modules to earn digital certifications.",
+    "IIT Madras will deploy Project Vidya Shakti to offer free live online classes featuring 3D visualisation, virtual reality, and AI-based assessments in familiar languages for students in remote areas."
+   ],
+   "why": "It demonstrates how prominent Indian academic institutions like IIT Madras are actively driving regional AI literacy and educational outreach.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
+   "published": "2026-12-29T08:48:10+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C2",
+   "section": "india",
+   "company": "",
+   "category": "Jobs, hiring and internships",
+   "headline": "US Memo on Offshoring Threatens Growth of India's GCCs",
+   "dek": "A US presidential memorandum targeting white-collar offshoring creates uncertainty for Indian global capability centres.",
+   "detail": [
+    "A December 24 memorandum signed by US President Donald Trump scrutinises American firms offshoring white-collar jobs to countries like India, setting a 45-day assessment and a March 24 review on barring federal contractors from offshoring office jobs.",
+    "While mega GCCs operated by major US financial and tech firms remain insulated because US talent is significantly more expensive, smaller centres and those acting merely as internal IT vendors face growth ceilings and strategic pressure from US boardrooms.",
+    "Industry experts note the review could revive the HIRE Act, which proposes heavy tax penalties on outsourcing. Analysts estimate that restrictions could stall dozens of greenfield GCC expansions in India during 2027."
+   ],
+   "why": "It highlights potential policy shifts affecting the Indian technology job market and enterprise employment pipelines.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/gcc/trumps-memo-could-spark-a-fire-sale-of-indias-stalled-gccs",
+   "published": "2026-12-29T09:08:32+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "L&T and NVIDIA Partner to Build Gigawatt-Scale AI Facility in India",
+   "update": "L&T formally unveiled its LTN Compute platform alongside details of NVIDIA's 14.04% equity investment to build a gigawatt-scale AI facility.",
+   "since": "2026-12-28",
+   "earlier": "NVIDIA Backs L&T’s Plan to Build Gigawatt-Scale AI Factory in India",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+   "story": "C10"
+  }
+ ],
+ "question": "How can open-weight models achieving high agent scores on limited budgets change the way solo researchers approach complex multi-step workflows?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 12 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-30",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "APIs, pricing and developer updates",
+  "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+  "dek": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on"
+ },
+ "brief": [
+  "Andhra Pradesh is offering Nvidia H100 GPUs at Rs 100 per hour via AI Living Labs.",
+  "DeepSeek-V4.1-Flash-1214 topped the CyberWarBench attack ranking with low-cost penetration runs.",
+  "Anthropic removed the undisclosed 'Umber Finch' system-scanning module from Claude Desktop apps."
+ ],
+ "stories": [
+  {
+   "id": "C62",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "APIs, pricing and developer updates",
+   "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "dek": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on",
+   "detail": [
+    "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permissions apply.",
+    "Building an agent usually means writing and running the agent loop, establishing a safe place for it to run code, and maintaining storage for its sessions. BMA provides that loop as a managed offering, running OpenAI’s Codex harness on Amazon Bedrock.",
+    "In this post, we explain what an agent is and show how BMA works through one representative example: an invoice that initially arrives 15% over its approved purchase order. An agent checks it, then checks it again in the same session when the supplier later corrects it. Then, we walk you through starting your first agent and session.",
+    "A model answers a single question. An agent works through a task: it asks the model for the next step, takes that step with a tool, reads the result, and repeats until the task is done. Around that loop are the parts that make an agent yours:"
+   ],
+   "why": "",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "published": "2026-12-28T17:08:11+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C19",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Image, video and audio AI",
+   "headline": "Alibaba’s Qwen-Audio-4-TTS tops both Artificial Analysis English speech leaderboards",
+   "dek": "Alibaba's Qwen-Audio-4-TTS tops both Artificial Analysis English speech leaderboards, beating 59 models across 30 providers in blind listener ...",
+   "detail": [
+    "The text-to-speech model ranks first in English on both Speech Arena boards, though its API is currently limited to Alibaba Cloud China.",
+    "Alibaba’s newest text-to-speech model now ranks first for English on both Speech Arena leaderboards run by Artificial Analysis.",
+    "The model, Qwen-Audio-4-TTS, leads the Provider Voice and Controlled Voice arenas.",
+    "Artificial Analysis ranks speech models with Elo scores based on blind listener comparisons. Listeners hear two clips and pick one without knowing which model made either."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/alibaba-qwen-audio-4-tts-tops-english-leaderboards/",
+   "published": "2026-12-29T22:01:00+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C27",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "AI security and privacy",
+   "headline": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in",
+   "dek": "The winning score was 33 out of 100, and the runner-up may not be far behind ...",
+   "detail": [
+    "The winning score was 33 out of 100, and the runner-up may not be far behind ..."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/news/other/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in/ar-AA2kzVBU",
+   "published": "2026-12-29T16:35:00+00:00",
+   "full_article": false,
+   "n": 3
+  },
+  {
+   "id": "C41",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "Benchmarks and leaderboards",
+   "headline": "DeepSeek-V4.1-Flash-1214 Tops CyberWarBench Attack Ranking at Low Cost",
+   "dek": "The MIT-licensed model ranked first in attack performance on the hacker benchmark, completing network penetrations for just 23 cents.",
+   "detail": [
+    "DeepSeek's model DeepSeek-V4.1-Flash-1214, open-sourced under the MIT license, ranked first in attack performance on the CyberWarBench hacker benchmark on December 14. Scoring 33.43 out of 100, it outperformed Alibaba's Qwen4Max, which scored 28.22.",
+    "During simulated corporate network penetration exercises on a Linux environment, the model completed traversals for an average of 23 cents per successful attempt. Out of 19 participating models, 13 frontier models including those from OpenAI and Anthropic refused to carry out the attack entirely.",
+    "Security experts and the UK AI Security Institute highlighted risks regarding open-source safety safeguards being stripped away. Meanwhile, defensive measures remain vastly more expensive, with top defensive models carrying median costs significantly higher than low-cost offensive probes."
+   ],
+   "why": "It shows how exceptionally cheap open-weight models have become for complex agentic tasks like multi-step code traversal and security probing.",
+   "source": "News search",
+   "url": "https://www.kucoin.com/news/flash/deepseek-v4-1-flash-1214-tops-cyberwarbench-attack-ranking-with-23-cent-cost-per-penetration",
+   "published": "2026-12-29T11:14:00+00:00",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C52",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "AI security and privacy",
+   "headline": "Anthropic Removes Undocumented Claude Desktop Device Scanning Module",
+   "dek": "Anthropic deleted the 'Umber Finch' module after user backlash against its silent collection of system and hardware data.",
+   "detail": [
+    "Anthropic has removed an intrusive module from the Claude Desktop app after users criticized the inspection feature as spyware. The undocumented 'Umber Finch' module performed 153 native system queries on a user's PC and generated a report containing 136 data fields.",
+    "In an updated support article, Anthropic explained that the module acted as a fraud prevention test running between December 15 and December 27 on fewer than 10 percent of accounts. The company stated it aimed to tackle a spike in fake account creation and sales in unsupported regions.",
+    "The company terminated the test, removed the code from the app, and stated it is deleting the gathered data. Users can remove any inactive code by updating to the latest version of the Claude Desktop app."
+   ],
+   "why": "It serves as a stark reminder of privacy implications when desktop AI applications interact deeply with local machine environments.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "published": "2026-12-29T06:11:29-05:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C60",
+   "section": "world",
+   "company": "",
+   "category": "Image, video and audio AI",
+   "headline": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "dek": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene constructi",
+   "detail": [
+    "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we int"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.47147",
+   "published": "2026-12-28T19:00:00.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C67",
+   "section": "world",
+   "company": "Mistral",
+   "category": "AI security and privacy",
+   "headline": "Mistral AI discloses Vibe sandbox breach and urges users to rotate credentials",
+   "dek": "Mistral AI Vibe sandbox breach hit Nov 3-4, 2026 workspaces. See who is affected, what data may be exposed, and how to rotate your keys and passwords now.",
+   "detail": [
+    "Mistral AI Vibe sandbox breach hit Nov 3-4, 2026 workspaces. See who is affected, what data may be exposed, and how to rotate your keys and passwords now."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.online-tech-tips.com/mistral-ai-discloses-vibe-sandbox-breach-and-urges-users-to-rotate-credentials/",
+   "published": "2026-12-28T10:07:00+00:00",
+   "full_article": false,
+   "n": 7
+  },
+  {
+   "id": "C78",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "When Agents Can Rewrite Model Weights",
+   "dek": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously ",
+   "detail": [
+    "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared w"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.44245",
+   "published": "2026-12-27T19:00:00.000Z",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C80",
+   "section": "world",
+   "company": "",
+   "category": "Computer vision",
+   "headline": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "dek": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications",
+   "detail": [
+    "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a "
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.45409",
+   "published": "2026-12-27T19:00:00.000Z",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C85",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "Safety and alignment",
+   "headline": "Google DeepMind Updates Gemini Guardrails to Block Cryptanalysis Risks",
+   "dek": "New safeguards aim to prevent Gemini models from assisting in breaking widely used cryptographic schemes or quantum vulnerabilities.",
+   "detail": [
+    "Google DeepMind has updated its Generative AI Prohibited Use Policy to explicitly ban using models to compromise widely used cryptography. The update comes amid accelerating concerns over AI and quantum computing risks to security infrastructure.",
+    "The company has started rolling out these safeguards on its latest Gemini models, specifically Carbon and Neon. The restrictions target attempts to weaken hardness assumptions or reduce computational complexity gaps relevant to cryptographic schemes.",
+    "DeepMind noted that these guardrails are carefully designed to minimize disruption to defensive security and academic research. Cyberdefenders can still use Gemini to migrate code to post-quantum cryptography and conduct routine security reviews."
+   ],
+   "why": "It highlights how frontier model providers are actively hardening safety boundaries around dual-use capabilities like advanced code analysis.",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published": "2026-12-27T14:50:31+00:00",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C1",
+   "section": "india",
+   "company": "",
+   "category": "Chips and hardware",
+   "headline": "Rigetti Installs 108-Qubit Quantum Computer at C-DAC in Bengaluru",
+   "dek": "The Bengaluru deployment marks a milestone for India's quantum programme, with C-DAC accepting the system for operational use.",
+   "detail": [
+    "The Bengaluru deployment marks a milestone for India's quantum programme, with C-DAC accepting the system for operational use."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/rigetti-installs-108-qubit-quantum-computer-at-c-dac-in-bengaluru",
+   "published": "2026-12-30T09:37:48+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C9",
+   "section": "india",
+   "company": "",
+   "category": "Policy and regulation",
+   "headline": "After Cybersecurity Gaps, RBI Raises Concerns Over Agentic AI Liability in Finance",
+   "dek": "In its Report on Trend and Progress of Banking in India 2025-26, the RBI raised questions about who owns the responsibility when an agent acts improperly.",
+   "detail": [
+    "In its Report on Trend and Progress of Banking in India 2025-26, the RBI raised questions about who owns the responsibility when an agent acts improperly."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance",
+   "published": "2026-12-30T07:34:05+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C15",
+   "section": "india",
+   "company": "Nvidia",
+   "category": "Cloud and GPU access",
+   "headline": "Andhra Pradesh offers Nvidia H100 GPUs for Rs 100 per hour",
+   "dek": "The state government launched its AI Living Labs platform, offering affordable access to high-end Nvidia hardware and free school AI education.",
+   "detail": [
+    "The Andhra Pradesh government has launched the AI Living Labs platform, offering access to powerful Nvidia H100 GPUs for just Rs 100 an hour. Unveiled by Chief Minister N Chandrababu Naidu, the initiative aims to make advanced AI infrastructure accessible to students, startups, and researchers without the burden of expensive hardware purchases.",
+    "The platform provides access to Nvidia's Hopper architecture H100 GPUs, which feature 80GB of high-bandwidth memory for training large AI models. Alongside computing power, developers can use models like Google's Gemma, Alibaba's Qwen, and India's Sarvam, alongside 28 documented government data APIs.",
+    "Additionally, the state plans to introduce free AI education starting from Class 6 across schools, colleges, and polytechnics. The government is also developing an application marketplace and a secure data clean room for handling sensitive administrative datasets."
+   ],
+   "why": "This gives you local, highly affordable access to elite cloud infrastructure like the Nvidia H100 right in India to train your computer vision models.",
+   "source": "News search",
+   "url": "https://www.businesstoday.in/india/story/ai-should-not-be-a-privilege-andhra-pradesh-offers-nvidia-h100-gpu-at-just-rs-100-an-hour-576392-2026-12-30",
+   "published": "2026-12-30T00:33:00+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "update": "AWS published detailed architecture and workflow steps for its new Amazon Bedrock Managed Agents for OpenAI.",
+   "since": "2026-12-29",
+   "earlier": "AWS Introduces Amazon Bedrock Managed Agents for OpenAI",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "story": "C62"
+  },
+  {
+   "headline": "Mistral AI discloses Vibe sandbox breach and urges users to rotate credentials",
+   "update": "Mistral AI formally disclosed details regarding the Vibe sandbox security breach impacting early November workspaces.",
+   "since": "2026-12-29",
+   "earlier": "Mistral AI confirms security breach that may have exposed users’ private files and source code",
+   "source": "News search",
+   "url": "https://www.online-tech-tips.com/mistral-ai-discloses-vibe-sandbox-breach-and-urges-users-to-rotate-credentials/",
+   "story": "C67"
+  }
+ ],
+ "question": "How can open-weight code models balance low-cost agentic utility with secure guardrails against cyber misuse?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 9 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

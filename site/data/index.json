@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2026-12-31",
+   "headline": "FBI investigates breach of Google Gemini 4 model code",
+   "publishedAt": "2026-12-31T09:42:44.807396+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2026-12-31T09:42:45.947552+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-30",
    "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
    "publishedAt": "2026-12-30T09:44:58.738539+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-12-18T08:39:49.868557+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-12-18T08:39:50.967294+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "DeepSeek’s V4.1 Flash Update Improves Coding and Computer Use",
-   "publishedAt": "2026-12-17T08:43:38.780090+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-12-17T08:43:39.820202+00:00",
    "test": false,
    "version": 2
   }

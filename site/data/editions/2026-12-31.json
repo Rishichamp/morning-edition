@@ -1,0 +1,296 @@
+{
+ "date": "2026-12-31",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "AI security and privacy",
+  "headline": "FBI investigates breach of Google Gemini 4 model code",
+  "dek": "Hackers accessed code for Gemini 4 Hydrogen and Carbon from a testing environment using employee credentials."
+ },
+ "brief": [
+  "Google works with the FBI after attackers stole Gemini 4 code using compromised employee credentials.",
+  "India identifies six domestic open-weight models for government use to avoid foreign data-handling risks.",
+  "Alibaba released Qwen-Audio-4 with full-duplex conversational Live, 153-language ASR, and benchmark-leading TTS."
+ ],
+ "stories": [
+  {
+   "id": "C36",
+   "section": "world",
+   "company": "Google / DeepMind",
+   "category": "AI security and privacy",
+   "headline": "FBI investigates breach of Google Gemini 4 model code",
+   "dek": "Hackers accessed code for Gemini 4 Hydrogen and Carbon from a testing environment using employee credentials.",
+   "detail": [
+    "The Federal Bureau of Investigation is investigating a cyberattack against Google in which hackers stole code associated with two newly released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The incident occurred on 24 and 25 December in a standalone cloud testing environment hosting Gemini models, according to a disclosure blog post from Google. Google reported the intrusion as material cybersecurity incidents in an SEC filing.",
+    "Google stated that the infiltrator accessed the testing environment by exploiting a vulnerability using compromised employee credentials. Security teams subsequently blocked the attacker's access. The company reported that there are no indications of model tampering, insider involvement, or unauthorised access to customer, user, or training data, nor any sign that unreleased next-generation models were compromised.",
+    "While unconfirmed speculation on social media platforms suggested model weights might have been taken, the full scope of the exfiltrated material remains unconfirmed. Both affected models were released in November 2026, with Gemini 4 Hydrogen serving as a general model for everyday tasks and Gemini 4 Carbon providing Google's strongest cybersecurity capabilities to date."
+   ],
+   "why": "This breach highlights growing operational security risks around frontier AI codebases and the persistent threats targeting proprietary model development environments.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "published": "2026-12-30T09:28:47-05:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C43",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Computer vision",
+   "headline": "Alibaba introduces Qwen-Image-3.5 generative model",
+   "dek": "The model features multi-turn image editing, native transparency, and support for up to ten reference inputs.",
+   "detail": [
+    "Alibaba has announced Qwen-Image-3.5, a generative AI model tailored for advanced image processing and editing workflows. The release incorporates multi-turn editing capabilities alongside native support for transparency.",
+    "The system also accepts up to 10 reference images simultaneously to streamline visual design across product and advertising pipelines. The full article contains further technical benchmarks and deployment information."
+   ],
+   "why": "The support for multi-image references and native transparency provides new practical capabilities for computer vision and generative image pipelines.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-in/news/other/alibaba-launches-qwen-image-35-for-advanced-generative-ai-capabilities/ar-AA2kCQWz",
+   "published": "2026-12-30T08:00:07+00:00",
+   "full_article": false,
+   "n": 2
+  },
+  {
+   "id": "C12",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Model launches",
+   "headline": "Alibaba launches Qwen-Audio-4 voice, transcription and speech models",
+   "dek": "The trio includes full-duplex conversational Live, ASR covering 153 languages, and TTS leading independent benchmarks.",
+   "detail": [
+    "Alibaba's Qwen team has released Qwen-Audio-4, a suite of three hosted API speech models comprising Qwen-Audio-4-Live, Qwen-Audio-4-ASR, and Qwen-Audio-4-TTS. The models are available via QwenCloud's international service without downloadable open weights, preventing local deployment or quantization on private hardware.",
+    "Qwen-Audio-4-Live supports native full-duplex conversations with a 64K maximum context window, listening and speaking concurrently. It routes simple queries to a foreground model while offloading complex reasoning to a background model such as qwen4-max. The Live service costs $0.00065 per second ($0.039 per active minute) compared to $0.05 per minute for GPT-Live-1.2, and includes an idle standby mode that halves the session rate.",
+    "Qwen-Audio-4-TTS provides 1M context across 138 languages and 24 dialects, scoring 1,370 Elo on Artificial Analysis's Provider Voice board to secure first place. The ASR model covers 153 languages with speaker labelling and visual context, achieving a 42.2% lower average error rate across 16 major languages relative to its predecessor. Alibaba stated that part of the post-training ran on its proprietary Zhenwu 810 chip."
+   ],
+   "why": "It introduces competitive full-duplex speech and transcription APIs, showing state-of-the-art TTS results alongside low-cost conversational streaming architectures.",
+   "source": "News search",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "published": "2026-12-31T00:32:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C35",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "Safety and alignment",
+   "headline": "Tesla signs Anthropic deal following reports of SpaceX training Grok",
+   "dek": "The agreement follows an internal restriction triggered by SpaceX using Anthropic models to train rival AI.",
+   "detail": [
+    "Elon Musk has revealed a long-term agreement between Tesla and AI laboratory Anthropic. The development follows reports that engineers at SpaceX and Tesla were instructed last month to halt the use of Anthropic's Claude models.",
+    "The internal prohibition was introduced after Anthropic discovered that SpaceX personnel had secretly used its proprietary systems to train rival model Grok. Additional context and terms are detailed in the full article."
+   ],
+   "why": "It highlights legal and competitive tensions surrounding distillation and using proprietary frontier models to train external architectures.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/news/other/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok/ar-AA2kDyIV",
+   "published": "2026-12-30T10:50:00+00:00",
+   "full_article": false,
+   "n": 4
+  },
+  {
+   "id": "C41",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "Chips and hardware",
+   "headline": "Oracle arranges $15.7 billion loan for OpenAI Jalapeño chips",
+   "dek": "The funding supports Broadcom-partnered inference silicon unveiled by OpenAI earlier this year.",
+   "detail": [
+    "Oracle has lined up a $15.7 billion loan from Broadcom to support OpenAI's custom AI chip, named Jalapeño. First unveiled by OpenAI and Broadcom in June, Jalapeño is an in-house inference chip.",
+    "The silicon initiative is designed to advance OpenAI's ongoing internal semiconductor hardware roadmap. More details are available in the full report."
+   ],
+   "why": "This signals significant infrastructure capital moving toward bespoke inference chips to scale serving capacity alongside standard GPUs.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report",
+   "published": "2026-12-30T08:05:14+00:00",
+   "full_article": false,
+   "n": 5
+  },
+  {
+   "id": "C90",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "Robotics and embodied AI",
+   "headline": "WoRV-0 brings native memory and reasoning to robot control",
+   "dek": "A compact 9B vision-language model achieves resilient robotic manipulation from simulated demonstrations.",
+   "detail": [
+    "Researchers have introduced WoRV-0, a compact 9-billion-parameter vision-language model (VLM) engineered to perform native robot control through a text interface. The system is designed to overcome historical deficiencies in open-weight models regarding long-horizon memory and multi-step physical reasoning.",
+    "On the RoboMME benchmark, frontier proprietary models such as GPT-6 Astra achieve a zero-shot success rate of 92.1%, whereas evaluated open-weight robotic VLMs previously recorded between 2.6% and 18.5%. WoRV-0 bridges this gap by learning in simulation to recall visual cues that are no longer in frame, deduce physical rules from previous actions, and output control commands directly."
+   ],
+   "why": "For vision researchers, this 9B model demonstrates how simulation pretraining can instill persistent visual memory and reasoning into compact robot controllers.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.47164",
+   "published": "2026-12-28T19:00:00.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C99",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "Benchmarks and leaderboards",
+   "headline": "DeepSeek-V4.1-Flash takes second place on Agent Arena Index",
+   "dek": "The open-weight model recorded 1,154 points at a median evaluation cost of $0.16 per task.",
+   "detail": [
+    "The DeepSeek-V4.1-Flash model has risen to second position on Arena's Agent Arena Index, scoring 1,154 points. This marks an improvement from an earlier December evaluation of the same DeepSeek-V4.1-Flash-20261214 variant, which sat third with 1,152 points.",
+    "Evaluated across thousands of real multi-step workflows rather than synthetic benchmarks, the model saw its median task cost climb slightly from $0.15 to $0.16. The benchmark tracks an agent's ability to plan, invoke tools, and complete multi-step objectives with minimal human oversight.",
+    "Arena noted that DeepSeek-V4.1-Flash represents the sole open-weight entry on the index's Pareto frontier, meaning no competing system matches its score at the same cost. Unlike proprietary offerings from closed providers, its released parameters allow practitioners to host the model directly on their own compute infrastructure."
+   ],
+   "why": "It validates an open-weight model as a top-performing, cost-effective option for developers building self-hosted autonomous agent pipelines.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/deepseek-v4-1-flash-agent-arena-index-2/",
+   "published": "2026-12-28T09:43:00+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C46",
+   "section": "world",
+   "company": "Intel",
+   "category": "Chips and hardware",
+   "headline": "Intel projects AI agent workloads could require double the CPUs",
+   "dek": "Task-oriented agents may reshape data-centre architecture by shifting computing requirements outside GPUs.",
+   "detail": [
+    "Intel has stated that the industry transition from traditional conversational AI models to multi-step agentic systems could alter standard data-centre designs. Karin Eibschitz Segal of Intel noted that autonomous agents may demand twice as many CPUs as GPUs.",
+    "The projection is driven by the growing computational load situated outside model inference, including environment interaction and tooling workflows. The full article provides broader technical analysis."
+   ],
+   "why": "This highlights how orchestrating multi-step agent environments can shift hardware bottlenecks from pure GPU matrix math to CPU-heavy processing.",
+   "source": "News search",
+   "url": "https://www.calcalistech.com/ctechnews/article/b1icq00mg7x",
+   "published": "2026-12-30T06:40:00+00:00",
+   "full_article": false,
+   "n": 8
+  },
+  {
+   "id": "C69",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "Recursive Diffusion Transformers introduce recursion depth compute scaling",
+   "dek": "R-DiT refines hidden representations through shared layers to curb parameter growth in diffusion models.",
+   "detail": [
+    "A research team has proposed Recursive Diffusion Transformers (R-DiT), presenting a new scaling axis for generative diffusion architectures. Diffusion scaling has typically relied either on expanding the number of estimation steps or enlarging the parameter capacity of the denoiser, both of which face diminishing returns or severe memory bottlenecks.",
+    "R-DiT addresses these limitations by introducing recursion depth as an alternative compute-scaling parameter. The model repeatedly refines its internal hidden representations through shared architecture layers, enhancing generative fidelity without proportionally bloating the overall parameter footprint or memory requirements."
+   ],
+   "why": "This architecture offers a path to scale diffusion model performance during training and sampling while avoiding large GPU memory footprints.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.48479",
+   "published": "2026-12-29T19:00:00.000Z",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C66",
+   "section": "world",
+   "company": "",
+   "category": "AI agents and coding tools",
+   "headline": "Youtu-VL-GUI presents compact open agent for computer use",
+   "dek": "The model operates macOS, Windows, and Ubuntu environments purely via screenshots and mouse-keyboard actions.",
+   "detail": [
+    "Researchers have introduced Youtu-VL-GUI, an open, compact computer-use agent capable of operating macOS, Windows, and Ubuntu operating systems. The system executes complex tasks exclusively through visual perception of screen captures paired with mouse and keyboard commands.",
+    "The work addresses two divergent development paths in automated computer interaction: command-line agents operating via shells and scripts, and GUI agents simulating human interaction. Youtu-VL-GUI adopts the GUI route to deliver broad operating system coverage without requiring underlying shell access."
+   ],
+   "why": "This open model offers computer vision practitioners a lightweight framework to study screenshot-based perception and mouse-keyboard action spaces.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "published": "2026-12-29T19:00:00.000Z",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C4",
+   "section": "india",
+   "company": "Nvidia",
+   "category": "Cloud and GPU access",
+   "headline": "Andhra Pradesh offers Nvidia H100 GPU compute at subsidised rates",
+   "dek": "Students and startups can access high-performance AI infrastructure at ₹100 per hour.",
+   "detail": [
+    "The state government of Andhra Pradesh has launched an initiative providing students and startups access to Nvidia H100 GPUs at ₹100 per hour. The programme aims to lower financial barriers for developers requiring high-performance computing infrastructure for AI development.",
+    "By offering access at this rate, smaller engineering teams can avoid the prohibitive upfront capital expenditure of acquiring dedicated hardware. The full article provides further operational and access details regarding the programme."
+   ],
+   "why": "This state programme offers an affordable pathway to rent enterprise-grade Nvidia H100 GPUs for compute-intensive deep learning projects.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
+   "published": "2026-12-31T06:50:43+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C2",
+   "section": "india",
+   "company": "",
+   "category": "Policy and regulation",
+   "headline": "India flags foreign AI risks and approves six domestic models",
+   "dek": "MeitY recommends locally hosted open-weight alternatives to process sensitive government documentation securely.",
+   "detail": [
+    "The Ministry of Electronics and Information Technology informed the Lok Sabha that government departments can use homegrown AI models on state-owned infrastructure to draft, summarise, and translate official documents. The Centre warned that relying on foreign-hosted AI models risks exposing sensitive information to external storage and processing outside government oversight.",
+    "Minister of State Jitin Prasada identified open-weight models from six Indian developers—Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ, and GnAI—which can be obtained from the government's AIKosh platform. Open weights allow departments to download parameters and run them on secure internal infrastructure, ensuring adherence to the Official Secrets Act and Central Civil Services Conduct Rules.",
+    "The initiatives operate under the IndiaAI Mission, approved in March 2024 with an outlay of ₹10,371 crore. Beyond sovereign models like Soket's EKA-1 and ZenteiQ's Dhīr, the government has approved 13 safety projects covering medical bias, privacy-preserving architectures, and machine unlearning across various Indian Institutes of Technology, while seeking public consultation on potential AI-specific legislation through January 2027."
+   ],
+   "why": "This initiative provides locally deployable, open-weight Indian models via AIKosh, directly supporting secure on-premises machine learning implementations.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+   "published": "2026-12-31T08:35:49+00:00",
+   "full_article": true,
+   "n": 12
+  },
+  {
+   "id": "C21",
+   "section": "india",
+   "company": "Amazon / AWS",
+   "category": "Events and conferences",
+   "headline": "AWS conducts inaugural Quick agentic AI meetup in Bengaluru",
+   "dek": "Ninety-nine participants gathered to build automated workflows and custom research agents without writing code.",
+   "detail": [
+    "On 13 October 2026, Bengaluru hosted the inaugural AWS Quick User Group meetup in India and the Asia-Pacific region, gathering 99 attendees comprising students, developers, founders, and enterprise engineers. AWS Quick is an AI service that consolidates multi-step research, automated data analysis, no-code applications, and task automation directly over an organisation's existing data.",
+    "Amazon AI Marketing Lead Balram R demonstrated core components of the platform, including context-grounded agents, citation-backed deep research reports, and automated Quick Flows. Abhishek Rane of Podium Labs presented practical business applications, noting that automated client review reporting reduced preparation time by more than 60 percent while highlighting the necessity of human verification of output data.",
+    "During a hands-on workshop using the free web version of AWS Quick, attendees created functional applications such as event feedback systems through natural language prompts. AWS framed the initiative around closing the gap between sign-in and production deployment within an afternoon without local coding requirements."
+   ],
+   "why": "It showcases how enterprise agent platforms are expanding locally in India to automate data analysis and multi-step workflows without dedicated engineering overhead.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "published": "2026-12-30T16:30:52+00:00",
+   "full_article": true,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "DeepSeek-V4.1-Flash takes second place on Agent Arena Index",
+   "update": "DeepSeek-V4.1-Flash rose to second place on the Agent Arena Index with 1,154 points and a $0.16 median cost.",
+   "since": "2026-12-29",
+   "earlier": "DeepSeek-V4.1-Flash Ranks Second on Agent Arena Index",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/deepseek-v4-1-flash-agent-arena-index-2/",
+   "story": "C99"
+  },
+  {
+   "headline": "Alibaba launches Qwen-Audio-4 voice, transcription and speech models",
+   "update": "Alibaba released the full Qwen-Audio-4 family, adding the Live conversational and ASR models alongside TTS.",
+   "since": "2026-12-30",
+   "earlier": "Alibaba’s Qwen-Audio-4-TTS tops both Artificial Analysis English speech leaderboards",
+   "source": "News search",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "story": "C12"
+  },
+  {
+   "headline": "Andhra Pradesh offers Nvidia H100 GPU compute at subsidised rates",
+   "update": "Andhra Pradesh launched its subsidised compute initiative offering Nvidia H100 GPUs at ₹100 per hour for startups and students.",
+   "since": "2026-12-30",
+   "earlier": "Andhra Pradesh offers Nvidia H100 GPUs for Rs 100 per hour",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
+   "story": "C4"
+  }
+ ],
+ "question": "As sovereign governments mandate on-premises open-weight models for sensitive data, will enterprise AI development permanently diverge from centralized proprietary APIs?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.8-flash. 8 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

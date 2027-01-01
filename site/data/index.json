@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2027-01-01",
+   "headline": "Grok 5 Takes Top Spot on FrontierRSI Self-Improvement Benchmark",
+   "publishedAt": "2027-01-01T10:01:44.875477+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2027-01-01T10:01:45.897911+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2026-12-31",
    "headline": "FBI investigates breach of Google Gemini 4 model code",
    "publishedAt": "2026-12-31T09:42:44.807396+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-12-19T08:18:52.855390+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-12-19T08:18:53.899036+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Google launches Titanium frontier model dedicated to cybersecurity",
-   "publishedAt": "2026-12-18T08:39:49.868557+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-12-18T08:39:50.967294+00:00",
    "test": false,
    "version": 2
   }

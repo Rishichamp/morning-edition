@@ -1,0 +1,270 @@
+{
+ "date": "2027-01-01",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Benchmarks and leaderboards",
+  "headline": "Grok 5 Takes Top Spot on FrontierRSI Self-Improvement Benchmark",
+  "dek": "xAI's newest 1.8-trillion parameter model ranks first on the FrontierRSI v1.2 benchmark, which evaluates AI agents on open-ended research tasks to improve AI systems."
+ },
+ "brief": [
+  "xAI's Grok 5 ranked first on the FrontierRSI v1.2 benchmark for AI self-improvement with a score of 83.44.",
+  "Alibaba released Qwen-Audio-4, offering hosted real-time conversation, ASR, and TTS APIs without open weights.",
+  "TechInsights acquired Huawei's Ascend 950PR and AMD's 2 nm EPYC 9006 server chips for hardware reverse engineering."
+ ],
+ "stories": [
+  {
+   "id": "C16",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "Benchmarks and leaderboards",
+   "headline": "Grok 5 Takes Top Spot on FrontierRSI Self-Improvement Benchmark",
+   "dek": "xAI's newest 1.8-trillion parameter model ranks first on the FrontierRSI v1.2 benchmark, which evaluates AI agents on open-ended research tasks to improve AI systems.",
+   "detail": [
+    "xAI's Grok 5 has secured the top position on FrontierRSI v1.2, scoring 83.44 out of a possible 150 points. The benchmark measures how effectively AI agents handle open-ended research and engineering tasks aimed at improving AI itself, covering areas like pre-training, post-training, inference optimizations, and kernel improvements.",
+    "The model led across a set of 24 distinct tasks. OpenAI's GPT-6.3 Astra placed second with 80.41 points, while Anthropic's Claude Opus 5.6 ranked third with 63.45 points, improving upon earlier rankings led by Google's Gemini 4 Neon.",
+    "Built with 1.8 trillion parameters and trained on 100 trillion tokens, Grok 5's performance was confirmed by Elon Musk. Musk noted that the model is designed to assist users with AI and self-improvement work without traditional restrictions, differing from labs that enforce tighter guardrails."
+   ],
+   "why": "As a researcher training models on a single GPU, tracking how top labs evaluate agentic self-improvement and kernel-level optimization provides valuable insight into where model architectures are heading.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/grok-5-ranks-first-frontierrsi-benchmark/",
+   "published": "2026-12-31T14:10:00+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C89",
+   "section": "world",
+   "company": "OpenAI",
+   "category": "Robotics and embodied AI",
+   "headline": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "dek": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5",
+   "detail": [
+    "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adapt"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.47164",
+   "published": "2026-12-28T19:00:00.000Z",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C34",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Image, video and audio AI",
+   "headline": "Alibaba Releases Qwen-Audio-4 Hosted Speech and Voice Models",
+   "dek": "Alibaba's Qwen team introduces three hosted speech models for real-time conversation, transcription, and speech generation, backed by API pricing and performance scores.",
+   "detail": [
+    "Alibaba has released Qwen-Audio-4, a series of three hosted speech models comprising Qwen-Audio-4-Live, Qwen-Audio-4-ASR, and Qwen-Audio-4-TTS. The Live model supports real-time full-duplex conversations, pairing a foreground speech model with a background reasoning model to handle complex requests.",
+    "The ASR model covers 153 languages with speaker labels and visual context, reporting a 42.2% lower average error rate across 16 major languages compared to its predecessor. The TTS model covers 138 languages and 24 dialects, leading independent Artificial Analysis boards with a 1,370 Elo score.",
+    "The models are available exclusively via QwenCloud's international service and domestic APIs, with no downloadable weights provided. Active Live sessions cost $0.039 per minute, and part of the post-training process utilised Alibaba's in-house Zhenwu 810 chip."
+   ],
+   "why": "Understanding closed API speech stacks with integrated background reasoning helps you evaluate multimodal deployment patterns when designing voice-enabled AI applications.",
+   "source": "News search",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "published": "2026-12-31T00:32:00+00:00",
+   "full_article": true,
+   "n": 3
+  },
+  {
+   "id": "C72",
+   "section": "world",
+   "company": "",
+   "category": "AI agents and coding tools",
+   "headline": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "dek": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action pr",
+   "detail": [
+    "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast pol"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.48821",
+   "published": "2026-12-29T19:00:00.000Z",
+   "full_article": true,
+   "n": 4
+  },
+  {
+   "id": "C74",
+   "section": "world",
+   "company": "",
+   "category": "Research papers",
+   "headline": "R-DiT: Recursive Diffusion Transformers",
+   "dek": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the la",
+   "detail": [
+    "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints. We introduce Recursive Diffusion Transformer (R-DiT), which introduces recursion depth as an additional compute-scaling axis. R-DiT repeatedly refines its hidden representation through sha"
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.48479",
+   "published": "2026-12-29T19:00:00.000Z",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C42",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "APIs, pricing and developer updates",
+   "headline": "Protoface Engineers Achieve the Cheapest DeepSeek V4.1 Flash API Through Inference Optimization",
+   "dek": "New DeepSeek V4.1 Flash API rates are $0.044 input, $0.0012 cached input and $0.22 output per million tokens, with ...",
+   "detail": [
+    "New DeepSeek V4.1 Flash API rates are $0.044 input, $0.0012 cached input and $0.22 output per million tokens, with ..."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.freep.com/press-release/story/287080/protoface-engineers-achieve-the-cheapest-deepseek-v4-1-flash-api-through-inference-optimization/",
+   "published": "2026-12-30T16:00:00+00:00",
+   "full_article": false,
+   "n": 6
+  },
+  {
+   "id": "C67",
+   "section": "world",
+   "company": "",
+   "category": "Open-source models",
+   "headline": "Hugging Face Introduces Banyan and ARD 1.0 for Agent Data Discovery",
+   "dek": "Agentic Resource Discovery 1.0 and Banyan connect AI agents to over 125,000 public variables from publishers like the SEC and World Bank using standard open formats.",
+   "detail": [
+    "Hugging Face has launched Agentic Resource Discovery (ARD) 1.0 alongside the Open Knowledge Format (OKF) to provide agents with a standard method for finding and using structured data. Banyan, a discovery service built on these standards, indexes over 125,000 public variables from sources such as the SEC, World Bank, Eurostat, and US Census.",
+    "Instead of copying underlying tables or scraping web pages, Banyan returns concise variable cards containing source-level access templates and caveats. This allows language models to fetch live numbers directly from publishers without requiring hardcoded connectors or custom prompts.",
+    "Tests across multi-step public-data questions showed that providing agents with live discovery cut average wall time by 65%, reduced context and output tokens by 56%, and lowered average inference cost by 50% while matching or improving accuracy."
+   ],
+   "why": "As a researcher building AI systems, leveraging standard discovery protocols and open formats can significantly reduce token overhead and retrieval latency for agentic workflows.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "published": "2026-12-30T00:00:00+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C22",
+   "section": "world",
+   "company": "AMD",
+   "category": "Chips and hardware",
+   "headline": "TechInsights Acquires Huawei Ascend 950PR and AMD EPYC 9006 Chips",
+   "dek": "Semiconductor intelligence firm TechInsights obtains Huawei's flagship AI accelerator and AMD's 2 nm server processor for detailed reverse engineering and teardowns.",
+   "detail": [
+    "Semiconductor intelligence firm TechInsights has announced the acquisition of Huawei’s Ascend 950PR AI accelerator and AMD’s Venice-family EPYC 9006 server processor for teardown and reverse engineering. The analyses will detail architectural floorplans, benchmarking metrics, and supply-chain characteristics.",
+    "The Huawei Ascend 950PR is rated at 1.56 PFLOPS of FP4 performance with a 600 W thermal design power and 112 GB of HiBL 1.0 memory delivering 1.4 TB/s of bandwidth. Built for inference workloads, the chip was previously claimed by Huawei to deliver nearly 2.8 times the FP4 throughput of Nvidia's restricted H20 accelerator.",
+    "AMD's EPYC 9006 server processor is built on TSMC's 2 nm process node, scaling up to 256 cores and 512 threads with 1,024 MB of L3 cache. TechInsights will publish findings on both processors to provide vendor-neutral hardware intelligence for high-performance computing and AI markets."
+   ],
+   "why": "Keeping track of hardware teardowns, low-precision FP4 performance claims, and advanced packaging gives you practical perspective on the physical silicon constraints shaping modern AI workloads.",
+   "source": "News search",
+   "url": "https://cryptobriefing.com/techinsights-huawei-ascend-950pr-amd-epyc-9006/",
+   "published": "2026-12-31T08:53:00+00:00",
+   "full_article": true,
+   "n": 8
+  },
+  {
+   "id": "C79",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "AI security and privacy",
+   "headline": "Amazon Bedrock Introduces Governed M2M Access for Unattended Agents",
+   "dek": "Amazon Bedrock AgentCore gateway inference targets now support machine-to-machine OAuth client credentials grants for secure, headless agent access.",
+   "detail": [
+    "Running coding agents unattended in remote environments like CI pipelines requires secure, headless model access without browser-based sign-ins or embedded AWS credentials. Amazon Bedrock AgentCore gateway inference targets now support the OAuth 2.0 client credentials grant to authenticate agents via short-lived JSON Web Tokens.",
+    "In this architecture, each agent is registered as an OAuth client in an identity provider such as Amazon Cognito or Okta. The agent exchanges its client credentials for a token, which it includes in API requests sent to the AgentCore gateway.",
+    "The gateway validates the token signature and forwards requests to Amazon Bedrock using its own IAM role. This design limits exposure to individual client scopes, centralises auditing, and allows operators to revoke agent access at the identity provider without altering IAM policies."
+   ],
+   "why": "Learning how enterprise platforms manage headless authentication and gateway routing for unattended agents helps you design secure deployment pipelines for autonomous code generation tools.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "published": "2026-12-29T16:50:05+00:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C80",
+   "section": "world",
+   "company": "DeepSeek",
+   "category": "Safety and alignment",
+   "headline": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in",
+   "dek": "The winning score was 33 out of 100, and the runner-up may not be far behind ...",
+   "detail": [
+    "The winning score was 33 out of 100, and the runner-up may not be far behind ..."
+   ],
+   "why": "",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/news/other/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in/ar-AA2kzVBU",
+   "published": "2026-12-29T16:35:00+00:00",
+   "full_article": false,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C26",
+   "section": "india",
+   "company": "Nvidia",
+   "category": "Cloud and GPU access",
+   "headline": "Andhra Pradesh Offers Students, Startups NVIDIA H100 GPUs at ₹100 an Hour",
+   "dek": "The initiative gives smaller developers access to high-performance AI computing infrastructure without the upfront cost of acquiring GPUs.",
+   "detail": [
+    "The initiative gives smaller developers access to high-performance AI computing infrastructure without the upfront cost of acquiring GPUs."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
+   "published": "2026-12-31T06:50:43+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C2",
+   "section": "india",
+   "company": "",
+   "category": "AI agents and coding tools",
+   "headline": "The Coming of Age for AI Coding Agents",
+   "dek": "In 2025, AI tools struggled to perform complex software tasks reliably and work independently across large codebases. All that changed this year.",
+   "detail": [
+    "In 2025, AI tools struggled to perform complex software tasks reliably and work independently across large codebases. All that changed this year."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents",
+   "published": "2027-01-01T05:30:00+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C18",
+   "section": "india",
+   "company": "",
+   "category": "India AI and startups",
+   "headline": "AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model",
+   "dek": "An IT stocks rout that began with the threat of new AI tools turned into a year-long argument over who gets to keep the savings when work is faster.",
+   "detail": [
+    "An IT stocks rout that began with the threat of new AI tools turned into a year-long argument over who gets to keep the savings when work is faster."
+   ],
+   "why": "",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model",
+   "published": "2026-12-31T13:00:00+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "Alibaba Releases Qwen-Audio-4 Hosted Speech and Voice Models",
+   "update": "Alibaba officially released the Qwen-Audio-4 model series, detailing API pricing, multilingual performance metrics, and hosted deployment options.",
+   "since": "2026-12-31",
+   "earlier": "Alibaba launches Qwen-Audio-4 voice, transcription and speech models",
+   "source": "News search",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "story": "C34"
+  }
+ ],
+ "question": "How can you adapt your model evaluation pipelines to test agentic reasoning and self-improvement capabilities within the limits of a single cloud GPU?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.5-flash-lite. 8 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

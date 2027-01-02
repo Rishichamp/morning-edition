@@ -1,0 +1,279 @@
+{
+ "date": "2027-01-02",
+ "version": 2,
+ "sample": false,
+ "front": {
+  "kicker": "Model launches",
+  "headline": "SpaceXSI releases Grok 5 in beta with lower inference costs",
+  "dek": "SpaceX's AI unit has launched Grok 5 in beta, achieving fourth place on Artificial Analysis benchmarks at lower operating costs."
+ },
+ "brief": [
+  "SpaceXSI launched Grok 5 in beta, claiming top-tier coding performance at roughly one-third the cost of competitors.",
+  "Anthropic revealed Claude apps unintentionally sent user chat titles and location data to fraud vendor Sift for two years.",
+  "Open-source Rust engine Dyalith ran DeepSeek V4.1 Flash on 2017 Volta GPUs at 284 tokens per second without CUDA."
+ ],
+ "stories": [
+  {
+   "id": "C9",
+   "section": "world",
+   "company": "xAI",
+   "category": "Model launches",
+   "headline": "SpaceXSI releases Grok 5 in beta with lower inference costs",
+   "dek": "SpaceX's AI unit has launched Grok 5 in beta, achieving fourth place on Artificial Analysis benchmarks at lower operating costs.",
+   "detail": [
+    "SpaceX Super Intelligence has released Grok 5 in beta for coding, engineering, and knowledge work, following an announcement by Elon Musk on X. The model represents the division's major release following SpaceX's 2026 acquisition of xAI. The system aims to compete directly with leading frontier models from Anthropic, OpenAI, and Google.",
+    "In independent evaluations by Artificial Analysis, Grok 5 achieved fourth place overall with an Intelligence Index score of 60 points, trailing Claude Opus 5.6, Claude Fable 5.2, and GPT-6.3 Astra. At high effort, Grok 5 completed benchmark tasks at $2.98 each, compared to $9.33 for GPT-6.3 Astra and $11.54 for Claude Opus 5.6. SpaceXSI has set standard API rates at $2 per million input tokens and $6 per million output tokens, halved during the beta period.",
+    "Internal benchmark data published by the company shows Grok 5 scoring 85.3% on TeslaBench and topping the FrontierRSI research benchmark with 83.4 points out of 150. However, the model lagged behind Claude Opus 5.6 on the HLE-Diamond academic reasoning test and Terminal-Bench 4.1 command-line coding. SpaceXSI stated that Grok 5 was trained on 220,000 Nvidia GPUs over 11 days, though an official model card was not published at launch."
+   ],
+   "why": "Grok 5 provides a significantly cheaper frontier-tier API option for automated coding and research workflows on a limited student compute budget.",
+   "source": "News search",
+   "url": "https://www.latintimes.com/grok-5-beta-ai-model-cost-performance-603819",
+   "published": "2027-01-01T15:29:00+00:00",
+   "full_article": true,
+   "n": 1
+  },
+  {
+   "id": "C16",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Cloud and GPU access",
+   "headline": "Rust inference engine runs DeepSeek V4.1 Flash on Volta GPUs without CUDA",
+   "dek": "A Rust-based engine called Dyalith runs DeepSeek V4.1 Flash on 2017 Nvidia Volta GPUs using direct kernel instructions.",
+   "detail": [
+    "An open-source AI inference engine named Dyalith enables Nvidia Volta architecture GPUs from 2017 to run modern large language models without using Nvidia's CUDA platform. Written entirely in Rust, the low-level engine interacts directly with Linux kernel drivers to execute native GPU Streaming Assembler machine instructions.",
+    "The developer achieved generation speeds of up to 284.1 tokens per second with DeepSeek V4.1 Flash on a setup consisting of four 32 GB Volta GPUs over PCIe 3.0, two Intel Xeon Gold 6240R CPUs, and 640 GB of system RAM. Dyalith implements custom kernels for MXFP4, FP8, and BF16 numerical formats, and supports context windows up to 10.5 million tokens via TurboQuant KV cache compression. These results depend on substantial host RAM and expert caching rather than fitting the full 476 GiB model into VRAM.",
+    "Dyalith also includes a Blackwell backend supporting modern hardware, clocking 103.66 tokens per second on a GeForce RTX 5080 running Llama 3 8B in Q8 precision. The project incorporates an OpenAI-compatible API, a real-time GPU monitor, prompt-injection defenses, and an embedded web interface under a modified MIT licence excluding Anthropic and OpenAI."
+   ],
+   "why": "This project illustrates how bare-metal GPU programming and custom numerical kernels can extract massive inference throughput from older, accessible accelerator hardware.",
+   "source": "News search",
+   "url": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/",
+   "published": "2027-01-01T10:07:00+00:00",
+   "full_article": true,
+   "n": 2
+  },
+  {
+   "id": "C38",
+   "section": "world",
+   "company": "Alibaba Qwen",
+   "category": "Image, video and audio AI",
+   "headline": "Alibaba launches Qwen-Image-3.5 with opt-in multi-edit consistency",
+   "dek": "Alibaba has released the Qwen-Image-3.5 hosted image editor, providing stable multi-turn edits through an explicit parameter.",
+   "detail": [
+    "Alibaba released Qwen Image 3.5 on 30 December as a hosted artificial intelligence image editor. The system keeps untouched image regions stable across edit chains of up to 100 turns, but only when developers explicitly enable the consistent_edit option, which cannot share a request. The provided text is a short snippet, and the full article has more."
+   ],
+   "why": "The release introduces explicit control over multi-turn consistency, which is a key technical requirement when building iterative computer vision pipelines.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-us/technology/tech-companies/alibaba-launches-qwen-image-3-5-ai-image-editor-100-edit-stability-is-opt-in-excludes-transparency/ar-AA2kGASv",
+   "published": "2026-12-31T06:04:29+00:00",
+   "full_article": false,
+   "n": 3
+  },
+  {
+   "id": "C27",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "Benchmarks and leaderboards",
+   "headline": "SpaceXSI opens Grok 5 beta citing engineering benchmark leads",
+   "dek": "SpaceXSI has introduced its Grok 5 beta, claiming performance advantages over Claude Opus 5.6 on internal engineering tests.",
+   "detail": [
+    "SpaceXSI has launched the beta release of Grok 5, with Elon Musk asserting that the artificial intelligence model outperforms competitors including Claude Opus 5.6 on internal Tesla and SpaceX engineering benchmarks. The provided text is a short snippet, and the full article has more."
+   ],
+   "why": "The launch underscores the growing industry focus on domain-specific engineering evaluations when comparing frontier AI systems.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-in/news/other/spacexsi-launches-grok-5-beta-elon-musk-claims-ai-model-beats-claude-opus-56-in-tesla-and-spacex-engineering-tests/ar-AA2kHHNL",
+   "published": "2026-12-31T19:14:55+00:00",
+   "full_article": false,
+   "n": 4
+  },
+  {
+   "id": "C42",
+   "section": "world",
+   "company": "",
+   "category": "AI agents and coding tools",
+   "headline": "Hugging Face and Banyan introduce ARD 1.0 for agent data discovery",
+   "dek": "Hugging Face has released Agentic Resource Discovery 1.0 and connected Banyan to give autonomous agents direct access to public datasets.",
+   "detail": [
+    "Hugging Face has published version 1.0 of the Agentic Resource Discovery protocol alongside the Open Knowledge Format to provide autonomous agents with a standard method for locating external data. In parallel, Hugging Face hosted Banyan, a discovery service covering more than 125,000 public variables from organisations including the SEC, Eurostat, and the World Bank.",
+    "Rather than scraping web pages or ingesting static database dumps, Banyan provides concise Markdown cards detailing source schemas, access templates, and caveats so agents can query publisher APIs directly for live statistics. Across 18 multi-step test queries, ARD-based discovery reduced agent context and output tokens by 56%, decreased average wall time by 65%, and cut inference costs by half.",
+    "The ARD 1.0 specification standardises AI Catalog entries using publisher-bound identifiers and JSON-LD vocabularies. The full 125,000-document index runs self-contained on a standard Hugging Face CPU Space using the BAAI/bge-small-en-v1.5 model over memory-mapped float16 vectors, serving queries through an open MCP endpoint without requiring API keys."
+   ],
+   "why": "This standard demonstrates how AI agents can access live external databases without overloading context windows or incurring heavy API costs.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "published": "2026-12-31T00:00:00+00:00",
+   "full_article": true,
+   "n": 5
+  },
+  {
+   "id": "C45",
+   "section": "world",
+   "company": "",
+   "category": "Robotics and embodied AI",
+   "headline": "DreamOne framework uses video imagination to improve robot action models",
+   "dek": "Researchers introduce DreamOne, an approach that adapts world-action models to imagine video futures to enhance robotic control.",
+   "detail": [
+    "A research paper presents DreamOne, a framework designed to unlock the potential of unified world-action models by transferring video knowledge of physical interactions to robotic actions. The method relies on adapting models to imagine successful video futures to improve action predictions, exploiting the fact that imagined visual outcomes can be evaluated directly via multimodal understanding. The provided text is a short snippet, and the full article has more."
+   ],
+   "why": "The paper presents an architectural approach linking generative video modeling directly to robotic decision-making and spatial interaction.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.51192",
+   "published": "2026-12-30T19:00:00.000Z",
+   "full_article": true,
+   "n": 6
+  },
+  {
+   "id": "C44",
+   "section": "world",
+   "company": "Amazon / AWS",
+   "category": "APIs, pricing and developer updates",
+   "headline": "Senpex builds natural language logistics server on Amazon Bedrock AgentCore",
+   "dek": "Logistics platform Senpex deployed an MCP server on Bedrock AgentCore, providing dispatchers with natural language queries in under 60 seconds.",
+   "detail": [
+    "Last-mile delivery firm Senpex has deployed an operational intelligence agent using the Model Context Protocol on Amazon Bedrock AgentCore. Designed by AWS partner New Math Data, the platform enables dispatchers across the United States and Canada to ask natural language operational questions and receive database answers in under 60 seconds.",
+    "Previously, operations staff relied on manual SQL requests submitted to developers to inspect their Amazon Redshift warehouse, resulting in delays of minutes to hours. The new architecture uses FastMCP in Python to expose tools that convert natural language into Redshift SQL queries and generate automated driver performance reports.",
+    "The system runs Anthropic Claude on Amazon Bedrock for SQL generation and reporting, with Amazon Bedrock Guardrails filtering outputs and Auth0 managing authentication via AgentCore Identity. The entire stack is provisioned as infrastructure as code via Terraform and connects with AWS services including Lambda, EventBridge, and CloudWatch."
+   ],
+   "why": "The project serves as an end-to-end case study for implementing enterprise MCP servers that translate natural language queries into verified database operations.",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "published": "2026-12-30T19:26:23+00:00",
+   "full_article": true,
+   "n": 7
+  },
+  {
+   "id": "C57",
+   "section": "world",
+   "company": "Nvidia",
+   "category": "Funding, deals and acquisitions",
+   "headline": "Hugging Face co-founder secures 12.9 billion dollar acquisition from Nvidia",
+   "dek": "Hugging Face co-founder Julien Chaumond, formerly an Infosys intern, is set for a $12.9 billion buyout by Nvidia.",
+   "detail": [
+    "Hugging Face co-founder Julien Chaumond, who previously worked as an intern at Infosys in Bengaluru, is poised to complete the acquisition of his artificial intelligence startup by Nvidia for $12.9 billion. The provided text is a short snippet, and the full article has more."
+   ],
+   "why": "The acquisition highlights how engineering leadership rooted in Indian tech internships has shaped foundational AI platforms acquired by major chipmakers.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-in/news/other/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-129b-buyout-from-nvidia/ar-AA2kCInb",
+   "published": "2026-12-30T09:53:37+00:00",
+   "full_article": false,
+   "n": 8
+  },
+  {
+   "id": "C14",
+   "section": "world",
+   "company": "Anthropic",
+   "category": "AI security and privacy",
+   "headline": "Anthropic admits Claude unintentionally sent chat titles and locations to Sift",
+   "dek": "Anthropic disclosed that Claude apps sent user chat titles and location data to fraud vendor Sift over a two-year period.",
+   "detail": [
+    "Anthropic has confirmed that Claude web, desktop, and mobile applications unintentionally transmitted user chat titles and location data to third-party fraud prevention platform Sift for more than two years. The data sharing affected users across all subscription tiers between June 2024 and December 2026, as well as users of Claude Code and Claude Duet during 2026.",
+    "The company noted that while chat titles are often automated summaries, they can quote user prompts word-for-word. In addition, Claude's mobile app transmitted location information between September 2025 and July 2026 when granted permissions, and web addresses for pre-filled prompts were also shared. Anthropic stated that Sift gave assurances that the data was not used for model training, and both companies are working to delete the records.",
+    "The admission follows Anthropic's recent removal of undocumented background telemetry modules named Umber Finch and Glistening Summit from the Claude desktop application. Chief Technology Officer Rahul Patil announced that Anthropic is reviewing its anti-fraud systems, drafting formal privacy principles, and conducting an audit of vendor relationships."
+   ],
+   "why": "Data exposure disclosures from major frontier labs highlight the privacy and confidentiality risks of feeding proprietary code or research notes into commercial AI clients.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "published": "2027-01-01T11:56:47-05:00",
+   "full_article": true,
+   "n": 9
+  },
+  {
+   "id": "C63",
+   "section": "world",
+   "company": "",
+   "category": "NLP and language models",
+   "headline": "SkyCUA proposes dual-speed architecture for real-time computer use",
+   "dek": "Researchers present SkyCUA to accelerate computer-use agents by combining fast action prediction with distilled reasoning traces.",
+   "detail": [
+    "A new research paper introduces SkyCUA, a dual-speed framework designed to enable real-time execution for vision-language computer-use agents. To bypass latency caused by generating explicit reasoning chains prior to every interface action, SkyCUA predicts clicks in a single forward pass while distilling a slow teacher model's hidden states into a shared frozen backbone. The provided text is a short snippet, and the full article has more."
+   ],
+   "why": "SkyCUA addresses execution latency in vision-language models, an essential consideration when deploying visual agents for computer interface tasks.",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.48821",
+   "published": "2026-12-29T19:00:00.000Z",
+   "full_article": true,
+   "n": 10
+  }
+ ],
+ "india": [
+  {
+   "id": "C35",
+   "section": "india",
+   "company": "Nvidia",
+   "category": "Cloud and GPU access",
+   "headline": "Andhra Pradesh offers Nvidia H100 GPU compute at subsidised rates",
+   "dek": "Andhra Pradesh has introduced access to Nvidia H100 GPUs for students and startups priced at ₹100 per hour.",
+   "detail": [
+    "The state government of Andhra Pradesh has launched an initiative providing students and startups with access to Nvidia H100 GPUs at ₹100 per hour. The program aims to give smaller developers access to high-performance AI infrastructure without the significant upfront expense of acquiring hardware. The provided text is a short snippet, and the full article has more."
+   ],
+   "why": "This government subsidy offers an affordable high-performance GPU option in India for training demanding deep learning and computer vision models.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
+   "published": "2026-12-31T06:50:43+00:00",
+   "full_article": false,
+   "n": 11
+  },
+  {
+   "id": "C5",
+   "section": "india",
+   "company": "",
+   "category": "India AI and startups",
+   "headline": "IIT Kharagpur tops IIRF 2026 artificial intelligence institutional rankings",
+   "dek": "IIT Kharagpur took first place in the IIRF AI Rankings 2026, with BITS Pilani and IIT Ropar in the top five.",
+   "detail": [
+    "IIT Kharagpur has achieved the top rank in the IIRF AI Institutions Rankings 2026, followed by BITS Pilani and IIT Ropar in the top five institutions. The ranking framework evaluates academic institutions on readiness across research output, teaching quality, placements, infrastructure, and industry collaboration. The provided text is a short snippet, and the full article has more."
+   ],
+   "why": "The ranking provides an academic benchmark of institutional AI research, infrastructure quality, and industry placement strength across Indian technical institutes.",
+   "source": "News search",
+   "url": "https://www.msn.com/en-in/news/other/iit-kharagpur-ranks-first-in-ai-rankings-bits-pilani-and-iit-ropar-in-top-5/ar-AA2kMwwO",
+   "published": "2027-01-01T21:01:46+00:00",
+   "full_article": false,
+   "n": 12
+  },
+  {
+   "id": "C1",
+   "section": "india",
+   "company": "",
+   "category": "AI agents and coding tools",
+   "headline": "Bengaluru citizens deploy autonomous AI agents to report civic issues",
+   "dek": "Residents in Bengaluru are using autonomous AI assistants to file complaints and call municipal authorities regarding civic infrastructure.",
+   "detail": [
+    "Residents in Bengaluru have begun utilizing artificial intelligence assistants to contact municipal officials and register complaints regarding civic problems such as potholes, garbage disposal, and broken streetlights with the BBMP. The provided text is a short snippet, and the full article has more."
+   ],
+   "why": "The deployment demonstrates practical, local use cases of voice-enabled autonomous agents interacting directly with municipal public services.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp",
+   "published": "2027-01-02T08:43:47+00:00",
+   "full_article": false,
+   "n": 13
+  }
+ ],
+ "changes": [
+  {
+   "headline": "Anthropic admits Claude unintentionally sent chat titles and locations to Sift",
+   "update": "Anthropic admitted Claude apps sent chat titles and location data to Sift following earlier removals of background desktop modules.",
+   "since": "2026-12-30",
+   "earlier": "Anthropic Removes Undocumented Claude Desktop Device Scanning Module",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "story": "C14"
+  },
+  {
+   "headline": "SpaceXSI releases Grok 5 in beta with lower inference costs",
+   "update": "SpaceXSI formally launched Grok 5 in beta, revealing Artificial Analysis index scores and half-price beta API rates.",
+   "since": "2027-01-01",
+   "earlier": "Grok 5 Takes Top Spot on FrontierRSI Self-Improvement Benchmark",
+   "source": "News search",
+   "url": "https://www.latintimes.com/grok-5-beta-ai-model-cost-performance-603819",
+   "story": "C9"
+  }
+ ],
+ "question": "As low-level engines like Dyalith bypass CUDA on older hardware, how might non-CUDA runtime compilation reshape access to enterprise AI models on student budgets?",
+ "record": {
+  "window": "Stories published in the last 72 hours, gathered at 08:00 IST",
+  "privacy": "Built only from public news, company blogs and papers. No personal mail, chats or calendar are read.",
+  "verification": "Every story links to its original page. Detailed summaries are written only from that page's text.",
+  "unverified": [
+   "Picked and written by gemini-3.8-flash. 7 of 13 stories were read in full; the rest are from the feed's summary only."
+  ]
+ }
+}

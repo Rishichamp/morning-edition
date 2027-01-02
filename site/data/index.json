@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "date": "2027-01-02",
+   "headline": "SpaceXSI releases Grok 5 in beta with lower inference costs",
+   "publishedAt": "2027-01-02T09:32:40.354788+00:00",
+   "emailStatus": "sent",
+   "emailedAt": "2027-01-02T09:32:41.240080+00:00",
+   "test": false,
+   "version": 2
+  },
+  {
    "date": "2027-01-01",
    "headline": "Grok 5 Takes Top Spot on FrontierRSI Self-Improvement Benchmark",
    "publishedAt": "2027-01-01T10:01:44.875477+00:00",
@@ -114,15 +123,6 @@
    "publishedAt": "2026-12-20T08:34:09.750871+00:00",
    "emailStatus": "sent",
    "emailedAt": "2026-12-20T08:34:10.691774+00:00",
-   "test": false,
-   "version": 2
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Google releases Gemini Helium model to replace Gemini 4 Hydrogen",
-   "publishedAt": "2026-12-19T08:18:52.855390+00:00",
-   "emailStatus": "sent",
-   "emailedAt": "2026-12-19T08:18:53.899036+00:00",
    "test": false,
    "version": 2
   }
